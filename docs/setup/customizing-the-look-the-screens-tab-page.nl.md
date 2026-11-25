@@ -20,6 +20,16 @@ Met het gedeelte ‘Schermresolutie’ bepaalt u met welke resolutie het systeem
 
 In het gedeelte ‘Standaard window mode’ geeft u aan hoe en waar het programma start. Het kan starten op volledig scherm of in een venster (let op: u kunt dit altijd wisselen met de M-toets of met de knop rechtsboven in het venster van de quizspeler). U kunt ook de monitor kiezen waarop het programma start.
 
+Het gedeelte ‘Tweetalig’ is bedoeld voor [tweetalige quizzen](../studio/dual-language-quizzes.md). Bij ‘Taal tonen’ kiest u wat de quizspeler van zo’n quiz laat zien:
+
+- Beide (standaard): de dia’s van beide talen naast elkaar, de primaire taal links en de secundaire taal rechts.
+- Primair: alleen de primaire taal, op het volledige scherm.
+- Secundair: alleen de secundaire taal, op het volledige scherm.
+
+![Het gedeelte Tweetalig op het tabblad Schermen](../assets/images/setup-dual-language.webp){ width="593" loading=lazy }
+
+De instelling wordt in de configuratie opgeslagen, zodat u bijvoorbeeld per taal een configuratie kunt bewaren. Quizzen in één taal veranderen niet.
+
 De quizspeler wordt geleverd met meerdere ‘skins’ (uiterlijken of thema’s). Elk thema heeft eigen kleuren, muziek, afbeeldingen enzovoort die bij uw show passen.
 
 U kunt tussen de beschikbare skins wisselen in het gedeelte Weergave:

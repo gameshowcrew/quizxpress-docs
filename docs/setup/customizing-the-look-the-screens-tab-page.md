@@ -20,6 +20,16 @@ The ‘Screen Resolution’ section lets you specify the resolution at which the
 
 In the ‘Default window mode’ section, you specify how and where the program starts. It can start in full-screen mode or windowed mode (note: you can always toggle this with the M key, or by clicking the button in the top-right corner of the quiz player form). You can also specify the monitor to start on.
 
+The ‘Dual Language’ section is for [quizzes in two languages](../studio/dual-language-quizzes.md). In ‘Show language’ you choose what the quiz player shows of such a quiz:
+
+- Both (the default): the slides of both languages side by side, the Primary language on the left and the Secondary language on the right.
+- Primary: only the Primary language, using the full screen.
+- Secondary: only the Secondary language, using the full screen.
+
+![The Dual Language section of the Screens tab](../assets/images/setup-dual-language.webp){ width="593" loading=lazy }
+
+The setting is stored in the configuration, so you can, for example, keep a configuration for each language. Quizzes in one language are not affected.
+
 The quiz player comes with multiple ‘skins’ (appearances or themes). Each theme has its own colors, music, images, etc. to match your show.
 
 You can switch between the available skins in the Appearance section:

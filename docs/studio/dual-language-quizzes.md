@@ -22,7 +22,9 @@ In QuizXpress Live!, the slides of both languages are presented on screen at the
 
 !!! note
 
-    if you have created a bilingual quiz, you can still run it as a single-language quiz. To do this, pass the -language=0\|1\|2 command line argument to Quiz Show.exe (the quiz player): 0 runs bilingual, 1 runs in the primary language, and 2 runs in the secondary language. The easiest way to do this is by creating a Windows shortcut and setting the correct **-language** argument there.*
+    You can still run a bilingual quiz in one language: in Quiz Setup, open the ‘Screens’ tab and set ‘Show language’ in the ‘Dual Language’ section to Primary or Secondary (see [Customizing the look – the Screens tab page](../setup/customizing-the-look-the-screens-tab-page.md)). The quiz player then shows that language only, using the full screen.
+
+    The -language=0\|1\|2 command line argument of Quiz Show.exe (the quiz player) still works and overrides this setting: 0 runs bilingual, 1 runs in the primary language, and 2 runs in the secondary language, for example from a Windows shortcut.
 
 If you want to remove the secondary language from a slide, right-click the slide and choose Language > Reset.
 

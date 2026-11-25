@@ -22,7 +22,9 @@ Dans QuizXpress Live!, les diapositives des deux langues sont présentées à l�
 
 !!! note
 
-    si vous avez créé un quiz bilingue, vous pouvez quand même le jouer en une seule langue. Pour cela, transmettez l’argument de ligne de commande -language=0\|1\|2 à Quiz Show.exe (le lecteur de quiz) : 0 lance le quiz en mode bilingue, 1 dans la langue principale et 2 dans la langue secondaire. Le plus simple est de créer un raccourci Windows et d’y définir le bon argument **-language**.*
+    Vous pouvez quand même jouer un quiz bilingue en une seule langue : dans Quiz Setup, ouvrez l'onglet « Screens » et choisissez Principale ou Secondaire dans « Langue affichée » de la section « Bilingue » (voir [Personnaliser l'apparence – l'onglet Screens](../setup/customizing-the-look-the-screens-tab-page.md)). Le quiz player montre alors uniquement cette langue, en plein écran.
+
+    L'argument de ligne de commande -language=0\|1\|2 de Quiz Show.exe (le lecteur de quiz) fonctionne toujours et l'emporte sur ce réglage : 0 lance le quiz en mode bilingue, 1 dans la langue principale et 2 dans la langue secondaire, par exemple depuis un raccourci Windows.
 
 Si vous souhaitez supprimer la langue secondaire d’une diapositive, cliquez avec le bouton droit sur la diapositive et choisissez Language > Reset.
 

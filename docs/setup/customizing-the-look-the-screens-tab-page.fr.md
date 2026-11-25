@@ -20,6 +20,16 @@ La section « Screen Resolution » vous permet de spécifier la résolution avec
 
 Dans la section « Default window mode », vous indiquez comment et où le programme démarre. Il peut démarrer en mode plein écran ou en mode fenêtré (remarque : vous pouvez toujours basculer avec la touche M, ou en cliquant sur le bouton en haut à droite du formulaire du quiz player). Vous pouvez également indiquer le moniteur sur lequel démarrer.
 
+La section « Bilingue » concerne les [quiz bilingues](../studio/dual-language-quizzes.md). Dans « Langue affichée », vous choisissez ce que le quiz player montre d'un tel quiz :
+
+- Les deux (par défaut) : les diapositives des deux langues côte à côte, la langue principale à gauche et la langue secondaire à droite.
+- Principale : uniquement la langue principale, en plein écran.
+- Secondaire : uniquement la langue secondaire, en plein écran.
+
+![La section Bilingue de l'onglet Screens](../assets/images/setup-dual-language.webp){ width="593" loading=lazy }
+
+Le réglage est enregistré dans la configuration : vous pouvez par exemple garder une configuration par langue. Les quiz en une seule langue ne sont pas concernés.
+
 Le quiz player propose plusieurs « skins » (apparences ou thèmes). Chaque thème a ses propres couleurs, musiques, images, etc. pour s'accorder à votre show.
 
 Vous pouvez passer d'un skin disponible à un autre dans la section Appearance :

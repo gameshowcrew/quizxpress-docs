@@ -20,6 +20,16 @@ La sezione «Risoluzione Schermo» consente di specificare la risoluzione con cu
 
 Nella sezione «Modalità Finestra Predefinita» si specifica come e dove si avvia il programma. Può avviarsi a schermo intero o in modalità finestra (nota: è sempre possibile passare da una modalità all'altra con il tasto M, oppure facendo clic sul pulsante in alto a destra nel modulo del quiz player). È inoltre possibile specificare il monitor su cui avviarsi.
 
+La sezione «Due lingue» riguarda i [quiz bilingue](../studio/dual-language-quizzes.md). In «Lingua mostrata» si sceglie che cosa il quiz player mostra di un quiz di questo tipo:
+
+- Entrambe (predefinito): le diapositive delle due lingue affiancate, la lingua principale a sinistra e quella secondaria a destra.
+- Principale: solo la lingua principale, a schermo intero.
+- Secondaria: solo la lingua secondaria, a schermo intero.
+
+![La sezione Due lingue della scheda Screens](../assets/images/setup-dual-language.webp){ width="593" loading=lazy }
+
+L'impostazione viene salvata nella configurazione, quindi puoi ad esempio tenere una configurazione per ogni lingua. I quiz in una sola lingua non cambiano.
+
 Il quiz player include più «skin» (aspetti o temi). Ogni tema ha propri colori, musica, immagini ecc. per adattarsi al proprio show.
 
 È possibile passare da una skin disponibile all'altra nella sezione Appearance:

@@ -22,7 +22,9 @@ In QuizXpress Live! worden de dia’s van beide talen tegelijk op het scherm get
 
 !!! note
 
-    als u een tweetalige quiz hebt gemaakt, kunt u deze nog steeds als eentalige quiz uitvoeren. Geef hiervoor het opdrachtregelargument -language=0\|1\|2 door aan Quiz Show.exe (de quizspeler): 0 voert de quiz tweetalig uit, 1 in de primaire taal en 2 in de secundaire taal. Het gemakkelijkst doet u dit door een Windows-snelkoppeling te maken en daar het juiste **-language**-argument in te stellen.*
+    U kunt een tweetalige quiz nog steeds in één taal spelen: open in Quiz Setup het tabblad ‘Schermen’ en kies in het gedeelte ‘Tweetalig’ bij ‘Taal tonen’ Primair of Secundair (zie [De look aanpassen – het tabblad ‘Schermen’](../setup/customizing-the-look-the-screens-tab-page.md)). De quizspeler toont dan alleen die taal, op het volledige scherm.
+
+    Het opdrachtregelargument -language=0\|1\|2 van Quiz Show.exe (de quizspeler) werkt nog steeds en gaat voor deze instelling: 0 speelt de quiz tweetalig, 1 in de primaire taal en 2 in de secundaire taal, bijvoorbeeld vanuit een Windows-snelkoppeling.
 
 Als u de secundaire taal van een dia wilt verwijderen, klikt u met de rechtermuisknop op de dia en kiest u Taal > Resetten.
 

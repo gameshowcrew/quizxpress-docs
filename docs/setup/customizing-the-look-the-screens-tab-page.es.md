@@ -20,6 +20,16 @@ La sección ‘Screen Resolution’ le permite especificar la resolución con la
 
 En la sección ‘Default window mode’ se especifica cómo y dónde se inicia el programa. Puede iniciarse en modo de pantalla completa o en modo ventana (nota: siempre puede alternar entre ambos con la tecla M, o haciendo clic en el botón de la esquina superior derecha del formulario del reproductor del quiz). También puede especificar el monitor en el que se iniciará.
 
+La sección ‘Dos idiomas’ sirve para los [quizzes bilingües](../studio/dual-language-quizzes.md). En ‘Idioma mostrado’ eliges lo que el reproductor del quiz muestra de un quiz así:
+
+- Ambos (predeterminado): las diapositivas de los dos idiomas una al lado de la otra, el idioma principal a la izquierda y el secundario a la derecha.
+- Principal: solo el idioma principal, a pantalla completa.
+- Secundario: solo el idioma secundario, a pantalla completa.
+
+![La sección Dos idiomas de la pestaña Screens](../assets/images/setup-dual-language.webp){ width="593" loading=lazy }
+
+El ajuste se guarda en la configuración, así que puedes, por ejemplo, tener una configuración para cada idioma. Los quizzes en un solo idioma no se ven afectados.
+
 El reproductor del quiz incluye varios ‘skins’ (aspectos o temas). Cada tema tiene sus propios colores, música, imágenes, etc. para adaptarse a su espectáculo.
 
 Puede cambiar entre los skins disponibles en la sección Appearance:

@@ -82,7 +82,9 @@ De knop **…** in de rechterbovenhoek van het paneel bevat de instellingen voor
 
 ![](../../assets/images/properties-panel-dark-theme.webp){ width="333" loading=lazy }
 
-*Donker thema* in het optiesmenu geeft het paneel een donker kleurenschema, dat prettiger is voor de ogen als u lichte dia’s ontwerpt of in een schemerig verlichte ruimte werkt. De keuze wordt onthouden de volgende keer dat u QuizXpress Studio start en is alleen van invloed op het eigenschappenpaneel.
+*Donker thema* in het optiesmenu geeft QuizXpress Studio een donker kleurenschema, dat prettiger is voor de ogen als u lichte dia’s ontwerpt of in een schemerig verlichte ruimte werkt. Niet alleen het eigenschappenpaneel wordt donker, maar de hele werkruimte: het lint, het menu Bestand (backstage), de miniaturen van de dia’s, het gebied rond de dia, de quizmasternotities, de tabelweergave en de meldingsbalken onder het lint. Dialoogvensters houden hun lichte uiterlijk. Kies opnieuw *Donker thema* om terug te gaan naar de lichte kleuren. De keuze wordt onthouden de volgende keer dat u QuizXpress Studio start.
+
+![QuizXpress Studio met het donkere thema](../../assets/images/studio-dark-workspace.webp){ loading=lazy }
 
 ## Het klassieke eigenschappenraster
 

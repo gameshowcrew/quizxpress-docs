@@ -82,7 +82,9 @@ Le bouton **…** dans le coin supérieur droit du panneau contient les réglage
 
 ![](../../assets/images/properties-panel-dark-theme.webp){ width="333" loading=lazy }
 
-*Dark theme* dans le menu d’options donne au panneau une palette de couleurs sombres, plus reposante pour les yeux lorsque vous concevez des diapositives claires ou que vous travaillez dans une pièce peu éclairée. Le choix est mémorisé au prochain démarrage de QuizXpress Studio et n’affecte que le panneau des propriétés.
+*Dark theme* dans le menu d’options donne à QuizXpress Studio une palette de couleurs sombres, plus reposante pour les yeux lorsque vous concevez des diapositives claires ou que vous travaillez dans une pièce peu éclairée. Ce n’est pas seulement le panneau des propriétés qui devient sombre, mais tout l’espace de travail : le ruban, le menu Fichier (backstage), les miniatures des diapositives, la zone autour de la diapositive, les notes du quizmaster, la vue tableau et les barres de message sous le ruban. Les fenêtres de dialogue gardent leur aspect clair. Choisissez à nouveau *Dark theme* pour revenir aux couleurs claires. Le choix est mémorisé au prochain démarrage de QuizXpress Studio.
+
+![QuizXpress Studio avec le thème sombre](../../assets/images/studio-dark-workspace.webp){ loading=lazy }
 
 ## La grille de propriétés classique
 

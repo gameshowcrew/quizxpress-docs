@@ -82,7 +82,9 @@ El botón **…** de la esquina superior derecha del panel contiene los ajustes 
 
 ![](../../assets/images/properties-panel-dark-theme.webp){ width="333" loading=lazy }
 
-*Dark theme* en el menú de opciones da al panel un esquema de colores oscuro, que cansa menos la vista cuando diseña diapositivas claras o trabaja en una habitación con poca luz. La elección se recuerda la próxima vez que inicie QuizXpress Studio y solo afecta al panel de propiedades.
+*Dark theme* en el menú de opciones da a QuizXpress Studio un esquema de colores oscuro, que cansa menos la vista cuando diseña diapositivas claras o trabaja en una habitación con poca luz. No solo se oscurece el panel de propiedades, sino todo el espacio de trabajo: la cinta de opciones, el menú Archivo (backstage), las miniaturas de las diapositivas, la zona alrededor de la diapositiva, las notas del presentador, la vista de tabla y las barras de mensajes bajo la cinta. Las ventanas de diálogo mantienen su aspecto claro. Elija de nuevo *Dark theme* para volver a los colores claros. La elección se recuerda la próxima vez que inicie QuizXpress Studio.
+
+![QuizXpress Studio con el tema oscuro](../../assets/images/studio-dark-workspace.webp){ loading=lazy }
 
 ## La cuadrícula de propiedades clásica
 

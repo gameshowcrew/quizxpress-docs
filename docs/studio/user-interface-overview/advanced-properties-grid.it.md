@@ -82,7 +82,9 @@ Il pulsante **…** nell’angolo in alto a destra del pannello contiene le impo
 
 ![](../../assets/images/properties-panel-dark-theme.webp){ width="333" loading=lazy }
 
-*Tema scuro* nel menu delle opzioni assegna al pannello una combinazione di colori scuri, più riposante per gli occhi quando si progettano diapositive chiare o si lavora in una stanza poco illuminata. La scelta viene ricordata al successivo avvio di QuizXpress Studio e riguarda solo il pannello delle proprietà.
+*Tema scuro* nel menu delle opzioni assegna a QuizXpress Studio una combinazione di colori scuri, più riposante per gli occhi quando si progettano diapositive chiare o si lavora in una stanza poco illuminata. Non diventa scuro solo il pannello delle proprietà, ma tutta l’area di lavoro: la barra multifunzione, il menu File (backstage), le miniature delle diapositive, l’area intorno alla diapositiva, le note del quizmaster, la vista tabella e le barre dei messaggi sotto la barra multifunzione. Le finestre di dialogo mantengono il loro aspetto chiaro. Scegli di nuovo *Tema scuro* per tornare ai colori chiari. La scelta viene ricordata al successivo avvio di QuizXpress Studio.
+
+![QuizXpress Studio con il tema scuro](../../assets/images/studio-dark-workspace.webp){ loading=lazy }
 
 ## La griglia delle proprietà classica
 

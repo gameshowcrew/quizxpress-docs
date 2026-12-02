@@ -82,7 +82,9 @@ The **…** button in the top right corner of the panel holds the settings for t
 
 ![](../../assets/images/properties-panel-dark-theme.webp){ width="333" loading=lazy }
 
-*Dark theme* in the options menu gives the panel a dark colour scheme, which is easier on the eyes when you are designing light slides or working in a dimly lit room. The choice is remembered the next time you start QuizXpress Studio, and only affects the properties panel.
+*Dark theme* in the options menu gives QuizXpress Studio a dark colour scheme, which is easier on the eyes when you are designing light slides or working in a dimly lit room. Not only the properties panel turns dark, but the whole workspace: the ribbon, the File menu (backstage), the slide thumbnails, the area around the slide, the quizmaster notes, the table view and the message bars below the ribbon. Dialog windows keep their light look. Choose *Dark theme* again to go back to the light colours. The choice is remembered the next time you start QuizXpress Studio.
+
+![QuizXpress Studio with the dark theme](../../assets/images/studio-dark-workspace.webp){ loading=lazy }
 
 ## The classic property grid
 

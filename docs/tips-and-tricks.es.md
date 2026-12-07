@@ -32,7 +32,7 @@ Con QX4, puede mantener externos tanto sus archivos de sonido como de vídeo. Es
 
 **Disponga de un sistema de respaldo**
 
-Para un evento crítico, quizá desee plantearse montar un entorno de respaldo. Esto significa tener un segundo ordenador y/o un segundo receptor de RF y cable, programado con el mismo ID que su receptor principal. Esto es necesario porque cada mando está emparejado con un único receptor, por lo que normalmente no puede simplemente cambiar su receptor. Sin embargo, podemos proporcionarle un receptor con exactamente el mismo ID que su receptor principal. De este modo, puede simplemente cambiar el receptor si se avería, o pasar a otro ordenador sin reprogramar sus mandos. Póngase en contacto con nosotros para más detalles.
+Para un evento crítico, quizá desee plantearse montar un entorno de respaldo. Esto significa tener un segundo ordenador y/o un segundo receptor de RF y cable, programado con el mismo ID que su receptor principal. Esto es necesario porque cada mando está emparejado con un único receptor, por lo que normalmente no puede simplemente cambiar su receptor. Sin embargo, podemos proporcionarle un receptor con exactamente el mismo ID que su receptor principal. De este modo, puede simplemente cambiar el receptor si se avería, o pasar a otro ordenador sin reprogramar sus mandos. Póngase en contacto con nosotros para más detalles. Para continuar un quiz en curso en el segundo ordenador conservando todas las puntuaciones, utilice una [memoria USB para los datos de recuperación](advanced/quizxpress-live-recovery-mode.md#continuar-en-otro-ordenador-con-una-memoria-usb).
 
 **Conozca su dispositivo de destino**
 

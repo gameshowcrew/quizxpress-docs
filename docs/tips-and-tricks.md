@@ -32,7 +32,7 @@ With QX4, you can keep both your sound and video files external. This keeps your
 
 **Have a backup system**
 
-For a critical event, you may want to consider setting up a backup environment. This means having a second computer and/or a second RF receiver and cable, programmed with the identical ID as your main receiver. This is needed because each keypad is paired with a single receiver, so normally you cannot simply swap your receiver. However, we can provide you with a receiver that has the exact same ID as your main receiver. This way, you can simply swap the receiver if it breaks, or move to another computer without reprogramming your keypads. Please contact us for more details.
+For a critical event, you may want to consider setting up a backup environment. This means having a second computer and/or a second RF receiver and cable, programmed with the identical ID as your main receiver. This is needed because each keypad is paired with a single receiver, so normally you cannot simply swap your receiver. However, we can provide you with a receiver that has the exact same ID as your main receiver. This way, you can simply swap the receiver if it breaks, or move to another computer without reprogramming your keypads. Please contact us for more details. To continue a running quiz on the second computer with all scores intact, use a [USB stick for the recovery data](advanced/quizxpress-live-recovery-mode.md#continuing-on-another-computer-with-a-usb-stick).
 
 **Know your target device**
 

@@ -32,7 +32,7 @@ Avec QX4, vous pouvez conserver vos fichiers son et vidéo en externe. Cela gard
 
 **Prévoyez un système de secours**
 
-Pour un événement critique, vous pouvez envisager de mettre en place un environnement de secours. Cela signifie disposer d’un second ordinateur et/ou d’un second récepteur RF avec son câble, programmé avec le même ID que votre récepteur principal. C’est nécessaire car chaque télécommande est appairée à un seul récepteur ; normalement, vous ne pouvez donc pas simplement échanger votre récepteur. Nous pouvons toutefois vous fournir un récepteur ayant exactement le même ID que votre récepteur principal. Ainsi, vous pouvez simplement échanger le récepteur s’il tombe en panne, ou passer sur un autre ordinateur sans reprogrammer vos télécommandes. Contactez-nous pour plus de détails.
+Pour un événement critique, vous pouvez envisager de mettre en place un environnement de secours. Cela signifie disposer d’un second ordinateur et/ou d’un second récepteur RF avec son câble, programmé avec le même ID que votre récepteur principal. C’est nécessaire car chaque télécommande est appairée à un seul récepteur ; normalement, vous ne pouvez donc pas simplement échanger votre récepteur. Nous pouvons toutefois vous fournir un récepteur ayant exactement le même ID que votre récepteur principal. Ainsi, vous pouvez simplement échanger le récepteur s’il tombe en panne, ou passer sur un autre ordinateur sans reprogrammer vos télécommandes. Contactez-nous pour plus de détails. Pour poursuivre un quiz en cours sur le second ordinateur en conservant tous les scores, utilisez une [clé USB pour les données de récupération](advanced/quizxpress-live-recovery-mode.md#continuer-sur-un-autre-ordinateur-avec-une-cle-usb).
 
 **Connaissez votre appareil cible**
 

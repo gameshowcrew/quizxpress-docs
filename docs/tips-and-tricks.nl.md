@@ -32,7 +32,7 @@ Met QX4 kunt u zowel uw geluids- als uw videobestanden extern houden. Zo blijven
 
 **Zorg voor een back-upsysteem**
 
-Voor een kritiek evenement kunt u overwegen een back-upomgeving op te zetten. Dat betekent een tweede computer en/of een tweede RF-ontvanger en kabel, geprogrammeerd met dezelfde ID als uw hoofdontvanger. Dit is nodig omdat elk keypad aan één ontvanger is gekoppeld, waardoor u uw ontvanger normaal gesproken niet zomaar kunt vervangen. Wij kunnen u echter een ontvanger leveren met exact dezelfde ID als uw hoofdontvanger. Zo kunt u de ontvanger eenvoudig vervangen als deze kapotgaat, of overstappen op een andere computer zonder uw keypads opnieuw te programmeren. Neem contact met ons op voor meer informatie.
+Voor een kritiek evenement kunt u overwegen een back-upomgeving op te zetten. Dat betekent een tweede computer en/of een tweede RF-ontvanger en kabel, geprogrammeerd met dezelfde ID als uw hoofdontvanger. Dit is nodig omdat elk keypad aan één ontvanger is gekoppeld, waardoor u uw ontvanger normaal gesproken niet zomaar kunt vervangen. Wij kunnen u echter een ontvanger leveren met exact dezelfde ID als uw hoofdontvanger. Zo kunt u de ontvanger eenvoudig vervangen als deze kapotgaat, of overstappen op een andere computer zonder uw keypads opnieuw te programmeren. Neem contact met ons op voor meer informatie. Om een lopende quiz met behoud van alle scores op de tweede computer voort te zetten, gebruikt u een [USB-stick voor de herstelgegevens](advanced/quizxpress-live-recovery-mode.md#verdergaan-op-een-andere-computer-met-een-usb-stick).
 
 **Ken uw doelapparaat**
 

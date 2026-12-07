@@ -32,7 +32,7 @@ Con QX4 è possibile mantenere esterni sia i file audio sia i file video. In que
 
 **Avere un sistema di riserva**
 
-Per un evento critico, può essere opportuno predisporre un ambiente di riserva. Ciò significa avere un secondo computer e/o un secondo ricevitore RF con relativo cavo, programmato con lo stesso ID del ricevitore principale. Questo è necessario perché ogni pulsantiera è associata a un solo ricevitore, quindi normalmente non è possibile sostituire semplicemente il ricevitore. Possiamo però fornire un ricevitore con esattamente lo stesso ID del ricevitore principale. In questo modo si può semplicemente sostituire il ricevitore se si guasta, o passare a un altro computer senza riprogrammare i telecomandi. Contattateci per maggiori dettagli.
+Per un evento critico, può essere opportuno predisporre un ambiente di riserva. Ciò significa avere un secondo computer e/o un secondo ricevitore RF con relativo cavo, programmato con lo stesso ID del ricevitore principale. Questo è necessario perché ogni pulsantiera è associata a un solo ricevitore, quindi normalmente non è possibile sostituire semplicemente il ricevitore. Possiamo però fornire un ricevitore con esattamente lo stesso ID del ricevitore principale. In questo modo si può semplicemente sostituire il ricevitore se si guasta, o passare a un altro computer senza riprogrammare i telecomandi. Contattateci per maggiori dettagli. Per continuare un quiz in corso sul secondo computer mantenendo tutti i punteggi, utilizzare una [chiavetta USB per i dati di ripristino](advanced/quizxpress-live-recovery-mode.md#continuare-su-un-altro-computer-con-una-chiavetta-usb).
 
 **Conoscere il dispositivo di destinazione**
 

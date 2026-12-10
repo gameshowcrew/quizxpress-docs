@@ -1,6 +1,6 @@
 # Ronda de Bingo
 
-Este tipo de diapositiva inicia una partida normal de Number Bingo, Emoji Bingo, Music Bingo o Trivia Bingo. Actualmente, este tipo de juego solo se puede jugar cuando el público utiliza la app Smart Buzzer para dispositivos móviles.
+Este tipo de diapositiva inicia una partida normal de Number Bingo, Emoji Bingo, Music Bingo o Trivia Bingo. Los jugadores juegan con la app Smart Buzzer para dispositivos móviles o con cartones impresos (consulte [Cartones de Bingo en papel](#cartones-de-bingo-en-papel)).
 
 ![](../../assets/images/image99.webp){ width="518" loading=lazy }
 
@@ -172,6 +172,21 @@ El quiz wizard incluye compatibilidad específica con Music Bingo. Le permite se
 
 ![](../../assets/images/image125.webp){ width="585" loading=lazy }
 
+### Ampliar el cartón
+
+En un teléfono pequeño, el texto y las imágenes de un cartón de Bingo pueden ser difíciles de leer. Los jugadores tocan dos veces la casilla central del cartón para pasar al modo ampliado, en el que pueden desplazarse por el cartón y hacer zoom. Al tocar de nuevo la casilla central se vuelve a la vista normal.
+
+![Cartón de Bingo ampliado en la app Smart Buzzer](../../assets/images/bingo-mobile-zoom.webp){ width="300" loading=lazy }
+
+!!! note
+    En el modo ampliado los jugadores no pueden marcar casillas: la app no distingue un toque para desplazarse de un toque para marcar una casilla. Para marcar casillas vuelven a la vista normal.
+
+### Bolas jugadas en el cartón
+
+En el Number Bingo, la app muestra encima del cartón las últimas bolas jugadas, para que los jugadores puedan comprobar lo que se ha cantado sin mirar la pantalla grande.
+
+![Bolas jugadas encima del cartón de Bingo en la app Smart Buzzer](../../assets/images/bingo-mobile-played-balls.webp){ width="300" loading=lazy }
+
 ### Reclamar Bingo
 
 Cuando un jugador ha marcado suficientes celdas para completar un patrón, hace una reclamación pulsando el botón Bingo de la app móvil. Esto hace que el nombre del jugador aparezca en pantalla y comience una cuenta atrás de 3 segundos mientras el sistema valida la reclamación. No es necesaria ninguna comprobación manual.
@@ -205,3 +220,31 @@ Para mostrar el cartón de un jugador, seleccione al jugador y pulse el botón �
 En QuizXpress Director, ahora es posible cambiar los patrones de una ronda de Bingo junto con algunos de los demás ajustes de Bingo durante un quiz (antes de que comience la ronda). Para ello, haga doble clic en la diapositiva de Bingo en la pestaña Questions para abrir los ajustes de una ronda de Bingo.
 
 ![](../../assets/images/image131.webp){ width="605" loading=lazy }
+
+## Cartones de Bingo en papel
+
+No todo el público tiene un teléfono a mano. Puede imprimir cartones de Bingo directamente desde su quiz y jugar una ronda de Bingo completamente en papel, sin dispositivos ni mandos para esa ronda. Los cartones en papel funcionan con Number Bingo, Emoji Bingo y Trivia Bingo.
+
+### Crear cartones en papel
+
+1. En Quiz Studio, haga clic con el botón derecho en la diapositiva Bingo de la ronda y elija ‘Crear cartones de Bingo en papel’.
+2. Introduzca un nombre para la ronda. Se imprime en cada cartón.
+3. Elija cuántos cartones necesita.
+4. Ajuste los colores de la cuadrícula y de las casillas a su espectáculo.
+5. Confirme. QuizXpress crea un PDF listo para imprimir con un cartón por página.
+
+Cada cartón recibe su propia distribución generada al azar.
+
+### Números de cartón
+
+Cada cartón se imprime con el nombre de la ronda y su propio número, por ejemplo 03-0042. La primera parte identifica la ronda y la segunda el cartón. Los montones de cartones de distintas rondas de Bingo del mismo quiz nunca se pueden mezclar.
+
+### Comprobar una reclamación
+
+Durante el espectáculo, el panel Bingo de QuizXpress Director comprueba los cartones en papel por usted. Cuando un jugador reclame Bingo, escriba el número impreso en su cartón. El Director muestra exactamente ese cartón, con todas las bolas cantadas hasta el momento ya marcadas, y un claro ‘BINGO’ o ‘No Bingo’.
+
+Si el cartón pertenece a otra ronda de Bingo, el Director le indica a qué ronda pertenece en lugar de darle una respuesta equivocada.
+
+### Imprimir más cartones
+
+¿Se está quedando sin cartones durante la velada? Cree otro lote para la misma ronda. La numeración continúa a partir del último cartón del lote anterior, así que todos los cartones ya repartidos siguen siendo válidos.

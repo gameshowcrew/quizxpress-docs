@@ -223,28 +223,67 @@ Dans QuizXpress Director, il est désormais possible de modifier les motifs d'un
 
 ## Cartes de Bingo papier
 
-Tout le public n'a pas un téléphone en main. Vous pouvez imprimer des cartes de Bingo directement depuis votre quiz et jouer une manche de Bingo entièrement sur papier, sans appareils ni boîtiers pour cette manche. Les cartes papier fonctionnent pour le Number Bingo, l'Emoji Bingo et le Trivia Bingo.
+Tout le monde n'a pas un téléphone à la main. Vous pouvez imprimer des cartes de Bingo directement depuis votre quiz et jouer un tour de Bingo entièrement sur papier, sans téléphones ni boîtiers de vote pour ce tour. Les cartes papier fonctionnent pour le Bingo des nombres, l'Emoji Bingo et le Trivia Bingo (y compris le Bingo musical).
+
+!!! warning "Les cartes sont enregistrées dans votre quiz"
+    Lorsque vous créez des cartes papier, QuizXpress enregistre chaque carte, avec toutes ses cases et son numéro, dans le fichier du quiz, sur la diapositive Bingo. Le PDF n'est qu'une impression de ces cartes. Quand un joueur crie Bingo, le Director recherche le numéro de la carte dans le quiz en cours. Les cartes imprimées ne fonctionnent donc qu'avec le quiz dans lequel elles ont été créées : **gardez ensemble le fichier du quiz, le PDF et les cartes imprimées.** Voir [Garder les cartes et le quiz ensemble](#garder-les-cartes-et-le-quiz-ensemble).
 
 ### Créer des cartes papier
 
-1. Dans Quiz Studio, faites un clic droit sur la diapositive Bingo de la manche et choisissez ‘Créer des cartes de Bingo papier’.
-2. Saisissez un nom pour la manche. Il est imprimé sur chaque carte.
-3. Choisissez le nombre de cartes nécessaires.
-4. Réglez les couleurs de la grille et des cases selon votre show.
-5. Confirmez. QuizXpress crée un PDF prêt à imprimer avec une carte par page.
+1. Dans Quiz Studio, faites un clic droit sur les boules de Bingo de la diapositive Bingo du tour et choisissez « Créer des cartes en papier ».
+2. Saisissez le « Nom du tour ». Il est imprimé sur chaque carte, afin qu'une pile se distingue toujours des cartes d'un autre tour. QuizXpress vous avertit si un autre tour de Bingo du quiz porte déjà le même nom.
+3. Réglez le « Nombre de cartes » et les « Cartes par page » : 1, 2 ou 4. Avec 2 ou 4 cartes par page, des repères de coupe sont imprimés sur la feuille.
+4. Sous « Possibilités », choisissez la « Couleur de la grille » et la « Couleur des cellules » assorties à votre spectacle, le nombre de cases vides par ligne et la « Taille de police » des réponses sur les cartes de Trivia Bingo. L'aperçu de la fenêtre montre une carte d'exemple pendant vos réglages.
+5. Vérifiez le « Fichier PDF cible ». QuizXpress propose un nom composé du nom du quiz, du nom du tour et de la série de cartes, par exemple *Quiz du bar - Tour Bingo 1 - 03.pdf*. Enregistrez-le dans le même dossier que le quiz.
+6. Cliquez sur « OK ». QuizXpress crée les cartes, écrit le PDF et l'ouvre, prêt à imprimer.
+7. **Enregistrez le quiz.** Les cartes font maintenant partie du quiz, mais tant que vous ne l'avez pas enregistré, elles n'existent que dans le PDF.
 
-Chaque carte reçoit sa propre disposition générée aléatoirement.
+Chaque carte reçoit sa propre disposition aléatoire. Les cases vides fonctionnent comme sur le téléphone : elles comptent comme déjà cochées.
+
+Dès qu'un tour a des cartes papier, sa diapositive Bingo affiche un éventail de cartes derrière les boules de Bingo, pour distinguer d'un coup d'œil un tour papier d'un tour sur téléphone. Le volet des propriétés de la diapositive Bingo affiche alors « Cartes papier » (combien), « Série de cartes », « Plage de cartes imprimées » (par exemple 03-0001 ... 03-0050) et « État des cartes imprimées ».
+
+!!! note
+    Sans licence Bingo, vous pouvez créer jusqu'à 4 cartes papier, pour essayer.
 
 ### Numéros de carte
 
-Chaque carte est imprimée avec le nom de la manche et son propre numéro, par exemple 03-0042. La première partie identifie la manche, la seconde la carte. Les piles de cartes de différentes manches de Bingo d'un même quiz ne peuvent jamais être mélangées.
+Chaque carte est imprimée avec le nom du tour et son propre numéro, par exemple 03-0042. La première partie est la série de cartes du tour, la seconde le numéro de la carte. Chaque tour de Bingo du quiz reçoit sa propre série lorsque ses cartes sont créées, de sorte que des piles de cartes de tours différents ne peuvent jamais être confondues. Une série n'est jamais attribuée deux fois dans le même quiz, même après avoir remplacé ou réinitialisé les cartes d'un tour.
 
-### Vérifier une déclaration
+### Garder les cartes et le quiz ensemble
 
-Pendant le show, le panneau Bingo de QuizXpress Director vérifie les cartes papier pour vous. Lorsqu'un joueur déclare un Bingo, saisissez le numéro imprimé sur sa carte. Le Director affiche exactement cette carte, avec toutes les boules tirées jusqu'ici déjà cochées, ainsi qu'un ‘BINGO’ ou ‘No Bingo’ bien visible.
+Une carte imprimée n'est qu'un numéro et une grille. C'est la copie de cette carte enregistrée dans le quiz qui décide si elle a un Bingo. Le fichier du quiz, le PDF et la pile de cartes imprimées vont donc ensemble, comme une serrure et ses clés :
 
-Si la carte appartient à une autre manche de Bingo, le Director vous indique à quelle manche elle appartient au lieu de vous donner une mauvaise réponse.
+- **Enregistrez le quiz juste après avoir créé les cartes.** Si vous fermez Studio sans enregistrer, les cartes du PDF ne sont enregistrées dans aucun quiz et ne pourront jamais être vérifiées.
+- **Jouez le spectacle avec le fichier du quiz dans lequel vous avez créé les cartes**, ou avec une copie enregistrée après leur création. « Enregistrer sous », la copie du fichier sur un autre PC et [l'empaquetage du quiz](../other-functionality/packing-and-unpacking-a-quiz.md) emportent tous les cartes. Une copie plus ancienne, antérieure à la création des cartes, ne les connaît pas : le Director indique « Carte inconnue ».
+- **Créez les cartes dans une seule copie du quiz.** Si vous créez des cartes pour le même tour dans deux copies d'un quiz (par exemple sur votre portable et sur le PC du spectacle), les deux reçoivent la même série. Les numéros se ressemblent, mais les cartes sont différentes, et une carte d'une copie est vérifiée par rapport à la mauvaise carte dans l'autre. Créez les cartes une seule fois, enregistrez, et emportez ce fichier de quiz au spectacle.
+- **Conservez le PDF avec le quiz.** QuizXpress ne peut pas imprimer une seconde fois les mêmes cartes : « Créer des cartes en papier » distribue toujours de nouvelles cartes. Le PDF est le seul moyen de réimprimer une carte perdue ou abîmée.
+- **Ne modifiez plus un tour de Trivia Bingo après avoir imprimé ses cartes.** Modifier, ajouter ou supprimer une question change les réponses qui peuvent figurer sur une carte, et les cartes imprimées ne correspondent plus au tour. « État des cartes imprimées » indique alors « Tour modifié depuis l'impression des cartes », le vérificateur de règles vous avertit à l'enregistrement et le Director affiche un avertissement pendant le spectacle. Créez alors de nouvelles cartes. Les choix de mise en page, comme les couleurs et les cases vides, ne comptent pas : ils ne changent pas ce qu'un joueur coche.
+- **Jetez les cartes remplacées.** Après avoir remplacé ou réinitialisé les cartes d'un tour, l'ancienne pile imprimée ne vaut plus rien. Le Director refuse ces cartes comme « Carte inconnue », personne ne peut donc gagner avec, mais elles sèment la confusion aux tables.
 
 ### Imprimer des cartes supplémentaires
 
-Vous manquez de cartes pendant la soirée ? Créez un nouveau lot pour la même manche. La numérotation reprend après la dernière carte du lot précédent, de sorte que toutes les cartes déjà distribuées restent valables.
+Plus assez de cartes en cours de soirée ? Faites à nouveau un clic droit sur les boules de Bingo et choisissez « Créer des cartes en papier ». Comme le tour a déjà des cartes, QuizXpress vous demande quoi faire :
+
+- « Oui » ajoute des cartes à la même série. La numérotation reprend après la dernière carte (03-0051, 03-0052, ...), de sorte que toutes les cartes déjà distribuées restent valables. Le nouveau PDF ne contient que les nouvelles cartes : donnez-lui son propre nom, sinon il écrase le PDF du premier lot.
+- « Non » remplace toutes les cartes par un nouveau jeu dans une nouvelle série. Toutes les cartes imprimées auparavant ne sont plus valables.
+- « Annuler » ne change rien.
+
+Enregistrez ensuite le quiz à nouveau.
+
+« Réinitialiser les cartes papier », dans le même menu contextuel, supprime toutes les cartes du tour. Le tour se joue alors à nouveau sur téléphones et boîtiers.
+
+### Jouer un tour sur papier
+
+Lorsque Quiz Show atteint une diapositive Bingo qui a des cartes papier, le tour se joue sur papier : aucune carte n'est envoyée aux téléphones ou aux boîtiers, et QuizXpress Director s'ouvre avec le panneau Bingo. Les boules sont tirées et affichées sur le grand écran comme d'habitude, et le Director affiche les boules jouées. Si le lecteur de quiz plante, redémarrez le quiz et restaurez à partir de l'instantané : les boules déjà jouées sont rétablies.
+
+### Vérifier une déclaration
+
+Quand un joueur crie Bingo, saisissez le numéro imprimé sur sa carte dans « Carte papier n° » et cliquez sur « Valider la carte ». Vous pouvez le saisir sous la forme 03-0042, 03 0042, 030042 ou 3-42 ; le seul numéro de carte (42) désigne une carte du tour en cours.
+
+Le Director affiche exactement cette carte, dans les couleurs de son impression et avec toutes les boules tirées jusqu'ici déjà cochées, ainsi qu'un « BINGO » ou « Pas de Bingo » bien visible. Tant qu'une carte avec un Bingo est affichée, le tirage est en pause. Cliquez sur « BINGO ! » pour l'accorder : le numéro de la carte apparaît sur le grand écran, comme le nom d'un joueur lors d'une déclaration par téléphone, et le tour passe au motif suivant.
+
+Si la carte appartient à un autre tour de Bingo, le Director vous indique lequel au lieu de la vérifier avec les mauvaises cartes. Un numéro qui n'appartient à aucun tour du quiz (« Carte inconnue ») est généralement une carte d'un ancien jeu qui a été remplacé, ou une carte créée dans une autre copie du quiz.
+
+« Proches du Bingo » montre combien de cartes ont un Bingo, ou sont à une ou deux cases d'un Bingo. Cliquez dessus pour voir ces cartes et cliquez sur une carte pour la vérifier : pratique pour savoir quelles tables surveiller, ou pour trouver un gagnant qui ne s'en est pas encore rendu compte.
+
+Avec plus d'un motif, « Modèle suivant » fait avancer le tour à la main, et « Suspendre l'avance automatique » arrête le tirage automatique jusqu'à ce que vous le repreniez.

@@ -223,28 +223,67 @@ En QuizXpress Director, ahora es posible cambiar los patrones de una ronda de Bi
 
 ## Cartones de Bingo en papel
 
-No todo el público tiene un teléfono a mano. Puede imprimir cartones de Bingo directamente desde su quiz y jugar una ronda de Bingo completamente en papel, sin dispositivos ni mandos para esa ronda. Los cartones en papel funcionan con Number Bingo, Emoji Bingo y Trivia Bingo.
+No todo el público tiene un teléfono a mano. Puedes imprimir cartones de Bingo directamente desde tu quiz y jugar una ronda de Bingo totalmente en papel, sin teléfonos ni mandos para esa ronda. Los cartones en papel funcionan para el Bingo de números, el Emoji Bingo y el Trivia Bingo (incluido el Bingo musical).
+
+!!! warning "Los cartones se guardan en tu quiz"
+    Cuando creas cartones en papel, QuizXpress guarda cada cartón, con todas sus casillas y su número, en el archivo del quiz, en la diapositiva de Bingo. El PDF es solo una impresión de esos cartones. Cuando un jugador canta Bingo, el Director busca el número del cartón en el quiz que se está ejecutando. Por eso los cartones impresos solo funcionan con el quiz en el que se crearon: **mantén juntos el archivo del quiz, el PDF y los cartones impresos.** Consulta [Mantener juntos los cartones y el quiz](#mantener-juntos-los-cartones-y-el-quiz).
 
 ### Crear cartones en papel
 
-1. En Quiz Studio, haga clic con el botón derecho en la diapositiva Bingo de la ronda y elija ‘Crear cartones de Bingo en papel’.
-2. Introduzca un nombre para la ronda. Se imprime en cada cartón.
-3. Elija cuántos cartones necesita.
-4. Ajuste los colores de la cuadrícula y de las casillas a su espectáculo.
-5. Confirme. QuizXpress crea un PDF listo para imprimir con un cartón por página.
+1. En Quiz Studio, haz clic derecho en las bolas de Bingo de la diapositiva de Bingo de la ronda y elige ‘Crear cartones de papel’.
+2. Escribe el ‘Nombre de la ronda’. Se imprime en cada cartón, para que un montón siempre se distinga de los cartones de otra ronda. QuizXpress te avisa si otra ronda de Bingo del quiz ya tiene el mismo nombre.
+3. Ajusta el ‘Número de cartones’ y los ‘Cartones por página’: 1, 2 o 4. Con 2 o 4 cartones por página se imprimen guías de corte en la hoja.
+4. En ‘Opciones’, elige el ‘Color de la cuadrícula’ y el ‘Color de la celda’ a juego con tu show, las ‘Celdas vacías por fila’ y el ‘Tamaño de fuente’ de las respuestas en los cartones de Trivia Bingo. La vista previa de la ventana muestra un cartón de ejemplo mientras los cambias.
+5. Comprueba el ‘Archivo PDF de destino’. QuizXpress propone un nombre formado por el nombre del quiz, el nombre de la ronda y la serie de cartones, por ejemplo *Quiz del bar - Ronda de Bingo 1 - 03.pdf*. Guárdalo en la misma carpeta que el quiz.
+6. Haz clic en ‘OK’. QuizXpress crea los cartones, escribe el PDF y lo abre, listo para imprimir.
+7. **Guarda el quiz.** Los cartones ya forman parte del quiz, pero hasta que lo guardes solo existen en el PDF.
 
-Cada cartón recibe su propia distribución generada al azar.
+Cada cartón recibe su propia distribución aleatoria. Las celdas vacías funcionan igual que en el teléfono: cuentan como ya marcadas.
+
+En cuanto una ronda tiene cartones en papel, su diapositiva de Bingo muestra un abanico de cartones detrás de las bolas, para que distingas de un vistazo una ronda en papel de una ronda en el teléfono. El panel de propiedades de la diapositiva de Bingo muestra entonces ‘Cartones de papel’ (cuántos), ‘Serie de cartones’, ‘Intervalo de cartones impresos’ (por ejemplo 03-0001 ... 03-0050) y ‘Estado de los cartones impresos’.
+
+!!! note
+    Sin licencia de Bingo puedes crear como máximo 4 cartones en papel, para probarlo.
 
 ### Números de cartón
 
-Cada cartón se imprime con el nombre de la ronda y su propio número, por ejemplo 03-0042. La primera parte identifica la ronda y la segunda el cartón. Los montones de cartones de distintas rondas de Bingo del mismo quiz nunca se pueden mezclar.
+Cada cartón se imprime con el nombre de la ronda y su propio número, por ejemplo 03-0042. La primera parte es la serie de cartones de la ronda, la segunda el número del cartón. Cada ronda de Bingo del quiz recibe su propia serie al crear sus cartones, así que los montones de cartones de rondas distintas nunca se pueden mezclar. Una serie nunca se asigna dos veces en el mismo quiz, ni siquiera después de sustituir o restablecer los cartones de una ronda.
 
-### Comprobar una reclamación
+### Mantener juntos los cartones y el quiz
 
-Durante el espectáculo, el panel Bingo de QuizXpress Director comprueba los cartones en papel por usted. Cuando un jugador reclame Bingo, escriba el número impreso en su cartón. El Director muestra exactamente ese cartón, con todas las bolas cantadas hasta el momento ya marcadas, y un claro ‘BINGO’ o ‘No Bingo’.
+Un cartón impreso no es más que un número y una cuadrícula. Si tiene Bingo lo decide la copia de ese cartón guardada en el quiz. Así que el archivo del quiz, el PDF y el montón de cartones impresos van juntos, como una cerradura y sus llaves:
 
-Si el cartón pertenece a otra ronda de Bingo, el Director le indica a qué ronda pertenece en lugar de darle una respuesta equivocada.
+- **Guarda el quiz justo después de crear los cartones.** Si cierras Studio sin guardar, los cartones del PDF no están guardados en ningún quiz y nunca se podrán comprobar.
+- **Juega el show con el archivo del quiz en el que creaste los cartones**, o con una copia guardada después de crearlos. ‘Guardar como’, copiar el archivo a otro PC y [empaquetar el quiz](../other-functionality/packing-and-unpacking-a-quiz.md) se llevan todos los cartones. Una copia más antigua, de antes de crear los cartones, no los conoce: el Director indica ‘Cartón desconocido’.
+- **Crea los cartones en una sola copia del quiz.** Si creas cartones para la misma ronda en dos copias de un quiz (por ejemplo en tu portátil y en el PC del show), las dos reciben la misma serie. Los números parecen iguales, pero los cartones son distintos, y un cartón de una copia se comprueba con el cartón equivocado en la otra. Crea los cartones una sola vez, guarda y lleva ese archivo del quiz al show.
+- **Guarda el PDF junto al quiz.** QuizXpress no puede imprimir los mismos cartones una segunda vez: ‘Crear cartones de papel’ siempre reparte cartones nuevos. El PDF es la única forma de volver a imprimir un cartón perdido o estropeado.
+- **No modifiques una ronda de Trivia Bingo después de imprimir sus cartones.** Cambiar, añadir o eliminar una pregunta cambia las respuestas que pueden aparecer en un cartón, y los cartones impresos dejan de coincidir con la ronda. ‘Estado de los cartones impresos’ indica entonces ‘La ronda se ha editado desde que se imprimieron los cartones’, el comprobador de reglas te avisa al guardar y el Director muestra un aviso durante el show. En ese caso, crea cartones nuevos. Las opciones de diseño, como los colores y las celdas vacías, no cuentan: no cambian lo que marca un jugador.
+- **Tira los cartones sustituidos.** Después de sustituir o restablecer los cartones de una ronda, el montón impreso antiguo ya no vale nada. El Director rechaza esos cartones como ‘Cartón desconocido’, así que nadie puede ganar con ellos, pero crean confusión en las mesas.
 
 ### Imprimir más cartones
 
-¿Se está quedando sin cartones durante la velada? Cree otro lote para la misma ronda. La numeración continúa a partir del último cartón del lote anterior, así que todos los cartones ya repartidos siguen siendo válidos.
+¿Te quedas sin cartones durante la noche? Haz clic derecho de nuevo en las bolas de Bingo y elige ‘Crear cartones de papel’. Como la ronda ya tiene cartones, QuizXpress te pregunta qué hacer:
+
+- ‘Sí’ añade cartones a la misma serie. La numeración continúa desde el último cartón (03-0051, 03-0052, ...), así que todos los cartones ya repartidos siguen siendo válidos. El nuevo PDF solo contiene los cartones nuevos: dale un nombre propio, o sobrescribirá el PDF del primer lote.
+- ‘No’ sustituye todos los cartones por un juego nuevo en una serie nueva. Todos los cartones impresos antes dejan de ser válidos.
+- ‘Cancelar’ no cambia nada.
+
+Después, vuelve a guardar el quiz.
+
+‘Restablecer los cartones de papel’, en el mismo menú del clic derecho, elimina todos los cartones de la ronda. La ronda vuelve a jugarse en teléfonos y mandos.
+
+### Jugar una ronda en papel
+
+Cuando Quiz Show llega a una diapositiva de Bingo con cartones en papel, la ronda se juega en papel: no se envía ningún cartón a teléfonos ni mandos, y QuizXpress Director se abre con el panel de Bingo. Las bolas se sacan y se muestran en la pantalla grande como siempre, y el Director muestra las bolas jugadas. Si el reproductor del quiz se bloquea, reinicia el quiz y recupéralo desde la instantánea: las bolas ya jugadas se restauran.
+
+### Comprobar una reclamación
+
+Cuando un jugador canta Bingo, escribe el número impreso en su cartón en ‘Cartón de papel n.º’ y haz clic en ‘Validar el cartón’. Puedes escribirlo como 03-0042, 03 0042, 030042 o 3-42; solo el número del cartón (42) indica un cartón de la ronda en curso.
+
+El Director muestra exactamente ese cartón, con los colores con los que se imprimió y con todas las bolas sacadas hasta ahora ya marcadas, además de un claro ‘BINGO’ o ‘Sin bingo’. Mientras se muestra un cartón con Bingo, el sorteo se detiene. Haz clic en ‘BINGO!’ para concederlo: el número del cartón aparece en la pantalla grande, como el nombre de un jugador en una reclamación desde el teléfono, y la ronda pasa al siguiente patrón.
+
+Si el cartón pertenece a otra ronda de Bingo, el Director te dice a cuál en lugar de comprobarlo con los cartones equivocados. Un número que no pertenece a ninguna ronda del quiz (‘Cartón desconocido’) suele ser un cartón de un juego antiguo que se sustituyó, o un cartón creado en otra copia del quiz.
+
+‘Cerca de bingo’ muestra cuántos cartones tienen Bingo o están a una o dos casillas de él. Haz clic para ver esos cartones y haz clic en un cartón para comprobarlo: útil para saber qué mesas vigilar, o para encontrar a un ganador que aún no se ha dado cuenta.
+
+Con más de un patrón, ‘Next pattern’ hace avanzar la ronda a mano, y ‘Pausar avance automático’ detiene el sorteo automático hasta que lo reanudes.

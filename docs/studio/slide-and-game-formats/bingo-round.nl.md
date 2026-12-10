@@ -223,28 +223,67 @@ In QuizXpress Director is het nu mogelijk om tijdens een quiz (voordat de ronde 
 
 ## Papieren Bingokaarten
 
-Niet elk publiek heeft een telefoon bij de hand. U kunt Bingokaarten rechtstreeks vanuit uw quiz printen en een Bingoronde volledig op papier spelen, zonder apparaten of keypads voor die ronde. Papieren kaarten werken voor Nummerbingo, Emoji Bingo en Triviabingo.
+Niet elk publiek heeft een telefoon bij de hand. U kunt Bingokaarten rechtstreeks vanuit uw quiz printen en een Bingoronde volledig op papier spelen, zonder telefoons of keypads voor die ronde. Papieren kaarten werken voor Nummerbingo, Emoji Bingo en Triviabingo (ook Muziekbingo).
+
+!!! warning "De kaarten worden in uw quiz opgeslagen"
+    Wanneer u papieren kaarten maakt, slaat QuizXpress elke kaart, met al haar vakjes en haar nummer, op in het quizbestand, bij de Bingodia. De PDF is alleen een afdruk van die kaarten. Roept een speler Bingo, dan zoekt de Director het kaartnummer op in de quiz die op dat moment draait. Geprinte kaarten werken dus alleen met de quiz waarin ze zijn gemaakt: **houd het quizbestand, de PDF en de geprinte kaarten bij elkaar.** Zie [Kaarten en quiz bij elkaar houden](#kaarten-en-quiz-bij-elkaar-houden).
 
 ### Papieren kaarten maken
 
-1. Klik in Quiz Studio met de rechtermuisknop op de Bingodia van de ronde en kies ‘Papieren Bingokaarten maken’.
-2. Voer een naam voor de ronde in. Die wordt op elke kaart geprint.
-3. Kies hoeveel kaarten u nodig hebt.
-4. Stem de kleuren van het raster en de cellen af op uw show.
-5. Bevestig. QuizXpress maakt een printklare PDF met één kaart per pagina.
+1. Klik in Quiz Studio met de rechtermuisknop op de Bingoballen op de Bingodia van de ronde en kies ‘Maak papieren kaarten’.
+2. Vul de ‘Rondenaam’ in. Die wordt op elke kaart geprint, zodat een stapel altijd te onderscheiden is van de kaarten van een andere ronde. QuizXpress waarschuwt u als een andere Bingoronde in de quiz al dezelfde naam heeft.
+3. Stel het ‘Aantal kaarten’ en de ‘Kaarten per pagina’ in: 1, 2 of 4. Bij 2 of 4 kaarten per pagina worden snijlijnen op het vel geprint.
+4. Kies onder ‘Opties’ de ‘Raster kleur’ en ‘Cel kleur’ die bij uw show passen, het aantal lege cellen per rij, en de ‘Lettertypegrootte’ van de antwoorden op Triviabingokaarten. Het voorbeeld in het venster toont een voorbeeldkaart terwijl u dit aanpast.
+5. Controleer het ‘Doel-PDF-bestand’. QuizXpress stelt een naam voor die bestaat uit de naam van de quiz, de naam van de ronde en de kaartenreeks, bijvoorbeeld *Kroegquiz - Bingoronde 1 - 03.pdf*. Bewaar het in dezelfde map als de quiz.
+6. Klik op ‘OK’. QuizXpress maakt de kaarten, schrijft de PDF en opent die, klaar om te printen.
+7. **Sla de quiz op.** De kaarten horen nu bij de quiz, maar zolang u niet opslaat, bestaan ze alleen in de PDF.
 
-Elke kaart krijgt een eigen, willekeurig gegenereerde indeling.
+Elke kaart krijgt een eigen, willekeurige indeling. Lege cellen werken net als op de telefoon: ze tellen als al gemarkeerd.
+
+Zodra een ronde papieren kaarten heeft, toont haar Bingodia een waaier kaarten achter de Bingoballen, zodat u een papieren ronde in één oogopslag van een telefoonronde onderscheidt. Het eigenschappenvenster van de Bingodia toont dan ‘Papieren kaarten’ (hoeveel), ‘Kaartenreeks’, ‘Afgedrukte kaartnummers’ (bijvoorbeeld 03-0001 ... 03-0050) en ‘Status afgedrukte kaarten’.
+
+!!! note
+    Zonder Bingolicentie kunt u maximaal 4 papieren kaarten maken, om het uit te proberen.
 
 ### Kaartnummers
 
-Elke kaart wordt geprint met de naam van de ronde en een eigen nummer, bijvoorbeeld 03-0042. Het eerste deel geeft de ronde aan, het tweede deel de kaart. Stapels kaarten van verschillende Bingorondes in dezelfde quiz kunnen zo nooit door elkaar raken.
+Elke kaart wordt geprint met de naam van de ronde en een eigen nummer, bijvoorbeeld 03-0042. Het eerste deel is de kaartenreeks van de ronde, het tweede deel het nummer van de kaart. Elke Bingoronde in de quiz krijgt een eigen reeks wanneer haar kaarten worden gemaakt, zodat stapels kaarten van verschillende rondes nooit door elkaar kunnen raken. Een reeks wordt in dezelfde quiz nooit twee keer uitgegeven, ook niet nadat u de kaarten van een ronde hebt vervangen of gereset.
 
-### Een claim controleren
+### Kaarten en quiz bij elkaar houden
 
-Tijdens de show controleert het Bingopaneel in QuizXpress Director de papieren kaarten voor u. Roept een speler Bingo, typ dan het nummer in dat op zijn of haar kaart staat. De Director toont precies die kaart, met alle tot nu toe getrokken ballen al gemarkeerd, en een duidelijke ‘BINGO’ of ‘No Bingo’.
+Een geprinte kaart is niet meer dan een nummer en een raster. Of er Bingo op staat, bepaalt de kopie van die kaart die in de quiz is opgeslagen. Het quizbestand, de PDF en de stapel geprinte kaarten horen dus bij elkaar, zoals een slot en zijn sleutels:
 
-Hoort de kaart bij een andere Bingoronde, dan vertelt de Director bij welke ronde de kaart hoort, in plaats van u een verkeerd antwoord te geven.
+- **Sla de quiz op direct nadat u de kaarten hebt gemaakt.** Sluit u Studio zonder op te slaan, dan staan de kaarten uit de PDF in geen enkele quiz en kunnen ze nooit gecontroleerd worden.
+- **Speel de show met het quizbestand waarin u de kaarten hebt gemaakt**, of met een kopie die is opgeslagen nadat de kaarten zijn gemaakt. ‘Opslaan als’, het bestand naar een andere pc kopiëren en [de quiz inpakken](../other-functionality/packing-and-unpacking-a-quiz.md) nemen de kaarten allemaal mee. Een oudere kopie, van voordat de kaarten werden gemaakt, kent ze niet: de Director meldt ‘Onbekende kaart’.
+- **Maak de kaarten in slechts één kopie van de quiz.** Maakt u kaarten voor dezelfde ronde in twee kopieën van een quiz (bijvoorbeeld op uw laptop en op de show-pc), dan krijgen beide dezelfde reeks. De nummers lijken gelijk, maar de kaarten verschillen, en een kaart uit de ene kopie wordt in de andere tegen de verkeerde kaart gecontroleerd. Maak de kaarten één keer, sla op en neem dat quizbestand mee naar de show.
+- **Bewaar de PDF bij de quiz.** QuizXpress kan dezelfde kaarten geen tweede keer printen: ‘Maak papieren kaarten’ deelt altijd nieuwe kaarten. De PDF is de enige manier om een kwijtgeraakte of beschadigde kaart opnieuw te printen.
+- **Pas een Triviabingoronde niet meer aan nadat de kaarten zijn geprint.** Een vraag wijzigen, toevoegen of verwijderen verandert welke antwoorden op een kaart kunnen staan, zodat de geprinte kaarten niet meer bij de ronde passen. ‘Status afgedrukte kaarten’ meldt dan ‘Ronde aangepast sinds de kaarten zijn afgedrukt’, de regelcontrole waarschuwt u bij het opslaan en de Director toont tijdens de show een waarschuwing. Maak in dat geval nieuwe kaarten. Opmaakkeuzes zoals kleuren en lege cellen tellen niet mee: die veranderen niet wat een speler afstreept.
+- **Gooi vervangen kaarten weg.** Nadat u de kaarten van een ronde hebt vervangen of gereset, is de oude geprinte stapel waardeloos. De Director weigert die kaarten als ‘Onbekende kaart’, zodat niemand ermee kan winnen, maar aan de tafels zorgen ze voor verwarring.
 
 ### Extra kaarten printen
 
-Raken de kaarten op tijdens de avond? Maak een nieuwe reeks voor dezelfde ronde. De nummering gaat verder vanaf de laatste kaart van de vorige reeks, zodat elke kaart die al is uitgedeeld geldig blijft.
+Raken de kaarten op tijdens de avond? Klik opnieuw met de rechtermuisknop op de Bingoballen en kies ‘Maak papieren kaarten’. Omdat de ronde al kaarten heeft, vraagt QuizXpress wat u wilt doen:
+
+- ‘Ja’ voegt kaarten toe aan dezelfde reeks. De nummering gaat verder vanaf de laatste kaart (03-0051, 03-0052, ...), zodat elke kaart die al is uitgedeeld geldig blijft. De nieuwe PDF bevat alleen de nieuwe kaarten: geef hem een eigen naam, anders overschrijft hij de PDF van de eerste reeks.
+- ‘Nee’ vervangt alle kaarten door een nieuwe set in een nieuwe reeks. Elke eerder geprinte kaart is dan niet meer geldig.
+- ‘Annuleren’ verandert niets.
+
+Sla de quiz daarna opnieuw op.
+
+‘Papieren kaarten resetten’, in hetzelfde rechtermuisknopmenu, verwijdert alle kaarten uit de ronde. De ronde wordt dan weer op telefoons en keypads gespeeld.
+
+### Een papieren ronde spelen
+
+Wanneer Quiz Show een Bingodia met papieren kaarten bereikt, wordt de ronde op papier gespeeld: er gaan geen kaarten naar telefoons of keypads, en QuizXpress Director opent met het Bingopaneel. Ballen worden zoals gewoonlijk getrokken en op het grote scherm getoond, en de Director toont de gespeelde ballen. Mocht de quizspeler crashen, start de quiz dan opnieuw en herstel vanaf de snapshot: de al gespeelde ballen worden teruggezet.
+
+### Een claim controleren
+
+Roept een speler Bingo, typ dan het nummer dat op de kaart staat in bij ‘Papieren kaart nr.’ en klik op ‘Kaart controleren’. U kunt het typen als 03-0042, 03 0042, 030042 of 3-42; alleen het kaartnummer (42) betekent een kaart van de ronde die op dat moment draait.
+
+De Director toont precies die kaart, in de kleuren waarmee ze is geprint en met alle tot nu toe getrokken ballen al gemarkeerd, en een duidelijke ‘BINGO’ of ‘Geen Bingo’. Zolang een kaart met Bingo in beeld is, pauzeert de trekking. Klik op ‘BINGO!’ om de Bingo toe te kennen: het kaartnummer verschijnt op het grote scherm, zoals de naam van een speler bij een claim via de telefoon, en de ronde gaat door naar het volgende patroon.
+
+Hoort de kaart bij een andere Bingoronde, dan vertelt de Director bij welke ronde, in plaats van de kaart tegen de verkeerde kaarten te controleren. Een kaartnummer dat bij geen enkele ronde in de quiz hoort (‘Onbekende kaart’), is meestal een kaart uit een oudere set die is vervangen, of een kaart die in een andere kopie van de quiz is gemaakt.
+
+‘Bijna Bingo’ toont hoeveel kaarten Bingo hebben, of nog één of twee vakjes van Bingo af zijn. Klik erop om die kaarten te zien en klik op een kaart om haar te controleren: handig om te weten welke tafels u in de gaten moet houden, of om een winnaar te vinden die het zelf nog niet doorheeft.
+
+Bij meer dan één patroon zet ‘Volgend patroon’ de ronde met de hand door, en ‘Automatisch doorgaan pauzeren’ stopt de automatische trekking tot u die hervat.

@@ -223,28 +223,67 @@ In QuizXpress Director, it is now possible to change the patterns of a Bingo rou
 
 ## Paper Bingo cards
 
-Not every audience has a phone in hand. You can print Bingo cards straight from your quiz and run a Bingo round entirely on paper, without devices or keypads for that round. Paper cards work for Number Bingo, Emoji Bingo and Trivia Bingo.
+Not every audience has a phone in hand. You can print Bingo cards straight from your quiz and run a Bingo round entirely on paper, without phones or keypads for that round. Paper cards work for Number Bingo, Emoji Bingo and Trivia Bingo (including Music Bingo).
+
+!!! warning "The cards are stored in your quiz"
+    When you make paper cards, QuizXpress stores every card, with all its squares and its number, in the quiz file, on the Bingo slide. The PDF is only a printout of those cards. When a player calls Bingo, the Director looks the card number up in the quiz that is running. Printed cards therefore only work with the quiz they were made in: **keep the quiz file, the PDF and the printed cards together.** See [Keep the cards and the quiz together](#keep-the-cards-and-the-quiz-together).
 
 ### Making paper cards
 
-1. In Quiz Studio, right-click the Bingo slide of the round and choose ‘Make Paper Bingo Cards’.
-2. Enter a name for the round. It is printed on every card.
-3. Choose how many cards you need.
-4. Set the grid and cell colours to match your show.
-5. Confirm. QuizXpress creates a print-ready PDF with one card per page.
+1. In Quiz Studio, right-click the Bingo balls on the Bingo slide of the round and choose ‘Make paper cards’.
+2. Enter the ‘Round name’. It is printed on every card, so a stack can always be told apart from the cards of another round. QuizXpress warns you when another Bingo round in the quiz already has the same name.
+3. Set the ‘Number of cards’ and the ‘Cards per page’: 1, 2 or 4. With 2 or 4 cards per page, cut guides are printed on the sheet.
+4. Under ‘Options’, choose the ‘Grid color’ and ‘Cell color’ to match your show, the number of ‘Blank cells per row’, and the ‘Font size’ of the answers on Trivia Bingo cards. The preview in the dialog shows a sample card while you change them.
+5. Check the ‘Target PDF file’. QuizXpress suggests a name made of the quiz name, the round name and the card series, for example *Pub Quiz - Bingo round 1 - 03.pdf*. Store it in the same folder as the quiz.
+6. Click ‘OK’. QuizXpress creates the cards, writes the PDF and opens it, ready to print.
+7. **Save the quiz.** The cards are now part of the quiz, but until you save it they exist only in the PDF.
 
-Every card gets its own randomly generated layout.
+Every card gets its own random layout. Blank cells work as they do on the phone: they count as already marked.
+
+Once a round has paper cards, its Bingo slide shows a fan of cards behind the Bingo balls, so you can tell a paper round from a phone round at a glance. The properties pane of the Bingo slide then shows ‘Paper cards’ (how many), ‘Card series’, ‘Printed card range’ (for example 03-0001 ... 03-0050) and ‘Printed cards status’.
+
+!!! note
+    Without a Bingo license you can make up to 4 paper cards, to try it out.
 
 ### Card numbers
 
-Each card is printed with the round name and its own number, for example 03-0042. The first part identifies the round, the second part the card. Stacks of cards from different Bingo rounds in the same quiz can never get mixed up.
+Each card is printed with the round name and its own number, for example 03-0042. The first part is the card series of the round, the second part the number of the card. Every Bingo round in the quiz gets its own series when its cards are made, so stacks of cards from different rounds can never get mixed up. A series is never handed out twice in the same quiz, not even after you replace or reset the cards of a round.
 
-### Checking a claim
+### Keep the cards and the quiz together
 
-During the show, the Bingo panel in QuizXpress Director checks paper cards for you. When a player claims Bingo, type in the number printed on their card. The Director shows that exact card with every ball called so far already marked off, plus a clear ‘BINGO’ or ‘No Bingo’.
+A printed card is just a number and a grid. Whether it has a Bingo is decided by the copy of that card stored in the quiz. So the quiz file, the PDF and the stack of printed cards belong together, like a lock and its keys:
 
-If the card belongs to a different Bingo round, the Director tells you which round it belongs to instead of giving you a wrong answer.
+- **Save the quiz right after making the cards.** If you close Studio without saving, the cards in the PDF are not stored in any quiz and can never be checked.
+- **Play the show from the quiz file you made the cards in**, or from a copy of it saved after the cards were made. ‘Save As’, copying the file to another PC and [packing the quiz](../other-functionality/packing-and-unpacking-a-quiz.md) all take the cards along. An older copy, from before the cards were made, doesn't know them: the Director reports ‘Unknown card’.
+- **Make the cards in one copy of the quiz only.** If you make cards for the same round in two copies of a quiz (say, on your laptop and on the show PC), both get the same series. The numbers look alike, but the cards are different, and a card from one copy is checked against the wrong card in the other. Make the cards once, save, and take that quiz file to the show.
+- **Keep the PDF with the quiz.** QuizXpress can't print the same cards a second time: ‘Make paper cards’ always deals new cards. The PDF is the only way to reprint a card that got lost or damaged.
+- **Don't edit a Trivia Bingo round after printing its cards.** Changing, adding or removing a question changes which answers can be on a card, so the printed cards no longer match the round. ‘Printed cards status’ then says ‘Round edited since cards were printed’, the rules checker warns you when you save, and the Director shows a warning during the show. Make new cards when that happens. Layout choices such as colours and blank cells don't count: they don't change what a player marks.
+- **Throw away replaced cards.** After you replace or reset the cards of a round, the old printed stack is worthless. The Director rejects those cards as ‘Unknown card’, so nobody can win with them, but they will cause confusion at the tables.
 
 ### Printing extra cards
 
-Running low on cards during the evening? Make another batch for the same round. The numbering carries on from the last card of the previous batch, so every card already handed out stays valid.
+Running low on cards during the evening? Right-click the Bingo balls again and choose ‘Make paper cards’. As the round already has cards, QuizXpress asks what to do:
+
+- ‘Yes’ adds more cards to the same series. The numbering carries on from the last card (03-0051, 03-0052, ...), so every card already handed out stays valid. The new PDF holds only the new cards: give it a name of its own, or it overwrites the PDF of the first batch.
+- ‘No’ replaces all cards with a new set in a new series. Every card printed before is no longer valid.
+- ‘Cancel’ changes nothing.
+
+Save the quiz again afterwards.
+
+‘Reset paper cards’, on the same right-click menu, removes all cards from the round. The round is then played on phones and keypads again.
+
+### Playing a paper round
+
+When Quiz Show reaches a Bingo slide that has paper cards, the round is played on paper: no cards are sent to phones or keypads, and QuizXpress Director opens with the Bingo panel. Balls are drawn and shown on the big screen as usual, and the Director lists the balls played. Should the quiz player crash, restart the quiz and recover from the snapshot: the balls already played are restored.
+
+### Checking a claim
+
+When a player calls Bingo, type the number printed on their card in ‘Paper card #’ and click ‘Validate card’. You can type it as 03-0042, 03 0042, 030042 or 3-42; just the card number (42) means a card of the round that is running.
+
+The Director shows that exact card, in the colours it was printed with and with every ball called so far marked off, plus a clear ‘BINGO’ or ‘No Bingo’. While a card with a Bingo is shown, the draw pauses. Click ‘BINGO!’ to award it: the card number appears on the big screen, as a player's name does with a phone claim, and the round moves on to the next pattern.
+
+If the card belongs to another Bingo round, the Director tells you which round instead of checking it against the wrong cards. A card number that belongs to no round in the quiz (‘Unknown card’) is usually a card from an older set that was replaced, or a card made in another copy of the quiz.
+
+‘Close to Bingo’ shows how many cards have a Bingo, or are one or two squares away from one. Click it to see those cards and click a card to check it: handy to know which tables to watch, or to find a winner who hasn't noticed yet.
+
+With more than one pattern, ‘Next pattern’ moves the round on by hand, and ‘Pause auto advance’ stops the automatic draw until you resume it.

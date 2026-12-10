@@ -1,6 +1,6 @@
 # Bingoronde
 
-Met dit diatype start u een gewone Nummerbingo, Emoji Bingo, Muziekbingo of Triviabingo. Dit soort spel kan momenteel alleen worden gespeeld wanneer het publiek de Smart Buzzer-app voor mobiele apparaten gebruikt.
+Met dit diatype start u een gewone Nummerbingo, Emoji Bingo, Muziekbingo of Triviabingo. Spelers spelen met de Smart Buzzer-app voor mobiele apparaten of op geprinte kaarten (zie [Papieren Bingokaarten](#papieren-bingokaarten)).
 
 ![](../../assets/images/image99.webp){ width="518" loading=lazy }
 
@@ -172,6 +172,21 @@ De Quiz Wizard biedt specifieke ondersteuning voor Muziekbingo. Hiermee kunt u e
 
 ![](../../assets/images/image125.webp){ width="585" loading=lazy }
 
+### Inzoomen op de kaart
+
+Op een kleine telefoon zijn de tekst en afbeeldingen op een Bingokaart soms lastig te lezen. Spelers tikken twee keer op de middelste cel van de kaart om naar de zoomweergave te gaan. Daarin kunnen ze over de kaart schuiven en in- en uitzoomen. Opnieuw op de middelste cel tikken brengt ze terug naar de normale weergave.
+
+![Ingezoomde Bingokaart in de Smart Buzzer-app](../../assets/images/bingo-mobile-zoom.webp){ width="300" loading=lazy }
+
+!!! note
+    In de zoomweergave kunnen spelers geen cellen markeren: de app kan een tik om te schuiven niet onderscheiden van een tik om een cel te markeren. Om cellen te markeren gaan ze terug naar de normale weergave.
+
+### Gespeelde ballen bij de kaart
+
+Bij Nummerbingo toont de app de laatst gespeelde ballen boven de kaart, zodat spelers kunnen nakijken wat er is getrokken zonder naar het grote scherm te kijken.
+
+![Gespeelde ballen boven de Bingokaart in de Smart Buzzer-app](../../assets/images/bingo-mobile-played-balls.webp){ width="300" loading=lazy }
+
 ### Bingo claimen
 
 Wanneer een speler genoeg cellen heeft gemarkeerd om een patroon te voltooien, doet hij of zij een claim door op de knop Bingo in de mobiele app te drukken. Daardoor verschijnt de naam van de speler op het scherm en loopt er een aftelling van 3 seconden terwijl het systeem de claim valideert. Handmatig controleren is niet nodig.
@@ -205,3 +220,31 @@ Om de kaart van een speler te tonen, selecteert u de speler en drukt u op de kno
 In QuizXpress Director is het nu mogelijk om tijdens een quiz (voordat de ronde start) de patronen van een Bingoronde te wijzigen, samen met enkele andere Bingo-instellingen. Dubbelklik hiervoor op de Bingodia op het tabblad Vragen om de instellingen voor een Bingoronde te openen.
 
 ![](../../assets/images/image131.webp){ width="605" loading=lazy }
+
+## Papieren Bingokaarten
+
+Niet elk publiek heeft een telefoon bij de hand. U kunt Bingokaarten rechtstreeks vanuit uw quiz printen en een Bingoronde volledig op papier spelen, zonder apparaten of keypads voor die ronde. Papieren kaarten werken voor Nummerbingo, Emoji Bingo en Triviabingo.
+
+### Papieren kaarten maken
+
+1. Klik in Quiz Studio met de rechtermuisknop op de Bingodia van de ronde en kies ‘Papieren Bingokaarten maken’.
+2. Voer een naam voor de ronde in. Die wordt op elke kaart geprint.
+3. Kies hoeveel kaarten u nodig hebt.
+4. Stem de kleuren van het raster en de cellen af op uw show.
+5. Bevestig. QuizXpress maakt een printklare PDF met één kaart per pagina.
+
+Elke kaart krijgt een eigen, willekeurig gegenereerde indeling.
+
+### Kaartnummers
+
+Elke kaart wordt geprint met de naam van de ronde en een eigen nummer, bijvoorbeeld 03-0042. Het eerste deel geeft de ronde aan, het tweede deel de kaart. Stapels kaarten van verschillende Bingorondes in dezelfde quiz kunnen zo nooit door elkaar raken.
+
+### Een claim controleren
+
+Tijdens de show controleert het Bingopaneel in QuizXpress Director de papieren kaarten voor u. Roept een speler Bingo, typ dan het nummer in dat op zijn of haar kaart staat. De Director toont precies die kaart, met alle tot nu toe getrokken ballen al gemarkeerd, en een duidelijke ‘BINGO’ of ‘No Bingo’.
+
+Hoort de kaart bij een andere Bingoronde, dan vertelt de Director bij welke ronde de kaart hoort, in plaats van u een verkeerd antwoord te geven.
+
+### Extra kaarten printen
+
+Raken de kaarten op tijdens de avond? Maak een nieuwe reeks voor dezelfde ronde. De nummering gaat verder vanaf de laatste kaart van de vorige reeks, zodat elke kaart die al is uitgedeeld geldig blijft.

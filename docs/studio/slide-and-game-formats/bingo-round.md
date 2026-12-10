@@ -1,6 +1,6 @@
 # Bingo round
 
-This slide type starts a regular Number Bingo, Emoji Bingo, Music Bingo, or Trivia Bingo game. This type of game can currently only be played when the audience is using the Smart Buzzer app for mobile devices.
+This slide type starts a regular Number Bingo, Emoji Bingo, Music Bingo, or Trivia Bingo game. Players play on the Smart Buzzer app for mobile devices, or on printed cards (see [Paper Bingo cards](#paper-bingo-cards)).
 
 ![](../../assets/images/image99.webp){ width="518" loading=lazy }
 
@@ -172,6 +172,21 @@ The quiz wizard contains specific support for Music Bingo. It allows you to sele
 
 ![](../../assets/images/image125.webp){ width="585" loading=lazy }
 
+### Zooming in on the card
+
+On a small phone, the text and pictures on a Bingo card can be hard to read. Players double-tap the center cell of the card to switch to zoomed mode, in which they can pan and zoom over the card. Tapping the center cell again switches back to the normal view.
+
+![Zoomed Bingo card in the Smart Buzzer app](../../assets/images/bingo-mobile-zoom.webp){ width="300" loading=lazy }
+
+!!! note
+    Players can't mark cells while zoomed in: the app can't tell a tap to pan from a tap to mark a cell. They switch back to the normal view to mark cells.
+
+### Played balls on the card
+
+In Number Bingo, the app shows the balls played most recently above the card, so players can check what has been called without looking at the big screen.
+
+![Played balls above the Bingo card in the Smart Buzzer app](../../assets/images/bingo-mobile-played-balls.webp){ width="300" loading=lazy }
+
 ### Claiming Bingo
 
 When a player has marked enough cells to complete a pattern, he or she makes a claim by hitting the Bingo button on the mobile app. This results in the player’s name showing on screen and a 3-second countdown while the system validates the claim. There is no need for manual checking.
@@ -205,3 +220,31 @@ To show the card of a player, select the player and press the ‘Show bingo card
 In QuizXpress Director, it is now possible to change the patterns of a Bingo round along with some of the other Bingo settings during a quiz (before the round is started). To do so, double-click the Bingo slide on the Questions tab to open the settings for a Bingo round.
 
 ![](../../assets/images/image131.webp){ width="605" loading=lazy }
+
+## Paper Bingo cards
+
+Not every audience has a phone in hand. You can print Bingo cards straight from your quiz and run a Bingo round entirely on paper, without devices or keypads for that round. Paper cards work for Number Bingo, Emoji Bingo and Trivia Bingo.
+
+### Making paper cards
+
+1. In Quiz Studio, right-click the Bingo slide of the round and choose ‘Make Paper Bingo Cards’.
+2. Enter a name for the round. It is printed on every card.
+3. Choose how many cards you need.
+4. Set the grid and cell colours to match your show.
+5. Confirm. QuizXpress creates a print-ready PDF with one card per page.
+
+Every card gets its own randomly generated layout.
+
+### Card numbers
+
+Each card is printed with the round name and its own number, for example 03-0042. The first part identifies the round, the second part the card. Stacks of cards from different Bingo rounds in the same quiz can never get mixed up.
+
+### Checking a claim
+
+During the show, the Bingo panel in QuizXpress Director checks paper cards for you. When a player claims Bingo, type in the number printed on their card. The Director shows that exact card with every ball called so far already marked off, plus a clear ‘BINGO’ or ‘No Bingo’.
+
+If the card belongs to a different Bingo round, the Director tells you which round it belongs to instead of giving you a wrong answer.
+
+### Printing extra cards
+
+Running low on cards during the evening? Make another batch for the same round. The numbering carries on from the last card of the previous batch, so every card already handed out stays valid.

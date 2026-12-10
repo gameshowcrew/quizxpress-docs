@@ -1,6 +1,6 @@
 # Round Bingo
 
-Questo tipo di diapositiva avvia una normale partita di Bingo Numerico, Emoji Bingo, Music Bingo o Trivia Bingo. Questo tipo di gioco può attualmente essere giocato solo quando il pubblico utilizza l'app Smart Buzzer per dispositivi mobili.
+Questo tipo di diapositiva avvia una normale partita di Bingo Numerico, Emoji Bingo, Music Bingo o Trivia Bingo. I giocatori giocano con l'app Smart Buzzer per dispositivi mobili oppure con cartelle stampate (vedi [Cartelle di Bingo cartacee](#cartelle-di-bingo-cartacee)).
 
 ![](../../assets/images/image99.webp){ width="518" loading=lazy }
 
@@ -172,6 +172,21 @@ Il Quiz Wizard include un supporto specifico per il Music Bingo. Consente di sel
 
 ![](../../assets/images/image125.webp){ width="585" loading=lazy }
 
+### Ingrandire la cartella
+
+Su un telefono piccolo, il testo e le immagini di una cartella di Bingo possono essere difficili da leggere. I giocatori toccano due volte la casella centrale della cartella per passare alla modalità zoom, in cui possono spostarsi sulla cartella e ingrandirla. Toccando di nuovo la casella centrale si torna alla vista normale.
+
+![Cartella di Bingo ingrandita nell'app Smart Buzzer](../../assets/images/bingo-mobile-zoom.webp){ width="300" loading=lazy }
+
+!!! note
+    In modalità zoom i giocatori non possono segnare le caselle: l'app non distingue un tocco per spostarsi da un tocco per segnare una casella. Per segnare le caselle tornano alla vista normale.
+
+### Palline estratte sulla cartella
+
+Nel Bingo Numerico, l'app mostra sopra la cartella le ultime palline estratte, così i giocatori possono controllare cosa è stato chiamato senza guardare il grande schermo.
+
+![Palline estratte sopra la cartella di Bingo nell'app Smart Buzzer](../../assets/images/bingo-mobile-played-balls.webp){ width="300" loading=lazy }
+
 ### Dichiarare il Bingo
 
 Quando un giocatore ha segnato abbastanza celle da completare uno schema, effettua la dichiarazione premendo il pulsante Bingo nell'app mobile. Il nome del giocatore compare così sullo schermo, con un conto alla rovescia di 3 secondi mentre il sistema convalida la dichiarazione. Non è necessario alcun controllo manuale.
@@ -205,3 +220,31 @@ Per mostrare la cartella di un giocatore, selezionare il giocatore e premere il 
 In QuizXpress Director è ora possibile modificare gli schemi di un round di Bingo, insieme ad alcune altre impostazioni del Bingo, durante un quiz (prima dell'avvio del round). A tale scopo, fare doppio clic sulla diapositiva Bingo nella scheda ‘Domande’ per aprire le impostazioni di un round Bingo.
 
 ![](../../assets/images/image131.webp){ width="605" loading=lazy }
+
+## Cartelle di Bingo cartacee
+
+Non tutto il pubblico ha un telefono in mano. Puoi stampare le cartelle di Bingo direttamente dal tuo quiz e giocare un round di Bingo interamente su carta, senza dispositivi né tastierini per quel round. Le cartelle cartacee funzionano per il Bingo Numerico, l'Emoji Bingo e il Trivia Bingo.
+
+### Creare le cartelle cartacee
+
+1. In Quiz Studio, fai clic con il tasto destro sulla diapositiva Bingo del round e scegli ‘Crea cartelle di Bingo cartacee’.
+2. Inserisci un nome per il round. Viene stampato su ogni cartella.
+3. Scegli quante cartelle ti servono.
+4. Imposta i colori della griglia e delle caselle in base al tuo show.
+5. Conferma. QuizXpress crea un PDF pronto per la stampa con una cartella per pagina.
+
+Ogni cartella riceve una propria disposizione generata casualmente.
+
+### Numeri delle cartelle
+
+Ogni cartella viene stampata con il nome del round e un proprio numero, ad esempio 03-0042. La prima parte identifica il round, la seconda la cartella. Le pile di cartelle di round di Bingo diversi nello stesso quiz non possono mai essere confuse.
+
+### Verificare una dichiarazione
+
+Durante lo show, il pannello Bingo di QuizXpress Director verifica le cartelle cartacee per te. Quando un giocatore dichiara Bingo, digita il numero stampato sulla sua cartella. Il Director mostra esattamente quella cartella, con tutte le palline estratte finora già segnate, e un chiaro ‘BINGO’ o ‘No Bingo’.
+
+Se la cartella appartiene a un altro round di Bingo, il Director ti dice a quale round appartiene invece di darti una risposta sbagliata.
+
+### Stampare altre cartelle
+
+Stai finendo le cartelle durante la serata? Crea un altro lotto per lo stesso round. La numerazione riprende dall'ultima cartella del lotto precedente, quindi tutte le cartelle già distribuite restano valide.

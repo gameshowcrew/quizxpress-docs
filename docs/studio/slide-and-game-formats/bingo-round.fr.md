@@ -1,6 +1,6 @@
 # Bingo round
 
-Ce type de diapositive lance une partie classique de Number Bingo, Emoji Bingo, Music Bingo ou Trivia Bingo. Ce type de jeu ne peut actuellement être joué que lorsque le public utilise l'application Smart Buzzer pour appareils mobiles.
+Ce type de diapositive lance une partie classique de Number Bingo, Emoji Bingo, Music Bingo ou Trivia Bingo. Les joueurs jouent sur l'application Smart Buzzer pour appareils mobiles ou sur des cartes imprimées (voir [Cartes de Bingo papier](#cartes-de-bingo-papier)).
 
 ![](../../assets/images/image99.webp){ width="518" loading=lazy }
 
@@ -172,6 +172,21 @@ Le Quiz Wizard offre une prise en charge spécifique du Music Bingo. Il vous per
 
 ![](../../assets/images/image125.webp){ width="585" loading=lazy }
 
+### Zoomer sur la carte
+
+Sur un petit téléphone, le texte et les images d'une carte de Bingo peuvent être difficiles à lire. Les joueurs touchent deux fois la case centrale de la carte pour passer en mode zoom, dans lequel ils peuvent se déplacer sur la carte et zoomer. Toucher à nouveau la case centrale ramène à l'affichage normal.
+
+![Carte de Bingo zoomée dans l'application Smart Buzzer](../../assets/images/bingo-mobile-zoom.webp){ width="300" loading=lazy }
+
+!!! note
+    Les joueurs ne peuvent pas marquer de cases en mode zoom : l'application ne peut pas distinguer un toucher pour se déplacer d'un toucher pour marquer une case. Ils reviennent à l'affichage normal pour marquer des cases.
+
+### Boules jouées sur la carte
+
+En Number Bingo, l'application affiche au-dessus de la carte les dernières boules jouées, afin que les joueurs puissent vérifier ce qui a été tiré sans regarder le grand écran.
+
+![Boules jouées au-dessus de la carte de Bingo dans l'application Smart Buzzer](../../assets/images/bingo-mobile-played-balls.webp){ width="300" loading=lazy }
+
 ### Déclarer un Bingo
 
 Lorsqu'un joueur a marqué suffisamment de cases pour compléter un motif, il fait une déclaration en appuyant sur le bouton Bingo de l'application mobile. Le nom du joueur s'affiche alors à l'écran avec un compte à rebours de 3 secondes pendant que le système valide la déclaration. Aucune vérification manuelle n'est nécessaire.
@@ -205,3 +220,31 @@ Pour afficher la carte d'un joueur, sélectionnez le joueur et appuyez sur le bo
 Dans QuizXpress Director, il est désormais possible de modifier les motifs d'une manche de Bingo, ainsi que certains autres paramètres de Bingo, pendant un quiz (avant le début de la manche). Pour cela, double-cliquez sur la diapositive Bingo dans l'onglet Questions afin d'ouvrir les paramètres d'une manche de Bingo.
 
 ![](../../assets/images/image131.webp){ width="605" loading=lazy }
+
+## Cartes de Bingo papier
+
+Tout le public n'a pas un téléphone en main. Vous pouvez imprimer des cartes de Bingo directement depuis votre quiz et jouer une manche de Bingo entièrement sur papier, sans appareils ni boîtiers pour cette manche. Les cartes papier fonctionnent pour le Number Bingo, l'Emoji Bingo et le Trivia Bingo.
+
+### Créer des cartes papier
+
+1. Dans Quiz Studio, faites un clic droit sur la diapositive Bingo de la manche et choisissez ‘Créer des cartes de Bingo papier’.
+2. Saisissez un nom pour la manche. Il est imprimé sur chaque carte.
+3. Choisissez le nombre de cartes nécessaires.
+4. Réglez les couleurs de la grille et des cases selon votre show.
+5. Confirmez. QuizXpress crée un PDF prêt à imprimer avec une carte par page.
+
+Chaque carte reçoit sa propre disposition générée aléatoirement.
+
+### Numéros de carte
+
+Chaque carte est imprimée avec le nom de la manche et son propre numéro, par exemple 03-0042. La première partie identifie la manche, la seconde la carte. Les piles de cartes de différentes manches de Bingo d'un même quiz ne peuvent jamais être mélangées.
+
+### Vérifier une déclaration
+
+Pendant le show, le panneau Bingo de QuizXpress Director vérifie les cartes papier pour vous. Lorsqu'un joueur déclare un Bingo, saisissez le numéro imprimé sur sa carte. Le Director affiche exactement cette carte, avec toutes les boules tirées jusqu'ici déjà cochées, ainsi qu'un ‘BINGO’ ou ‘No Bingo’ bien visible.
+
+Si la carte appartient à une autre manche de Bingo, le Director vous indique à quelle manche elle appartient au lieu de vous donner une mauvaise réponse.
+
+### Imprimer des cartes supplémentaires
+
+Vous manquez de cartes pendant la soirée ? Créez un nouveau lot pour la même manche. La numérotation reprend après la dernière carte du lot précédent, de sorte que toutes les cartes déjà distribuées restent valables.

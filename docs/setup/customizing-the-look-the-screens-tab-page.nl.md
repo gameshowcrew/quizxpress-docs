@@ -4,15 +4,17 @@ Het tabblad ‘Schermen’ bevat diverse instellingen waarmee u het welkomstsche
 
 ![Het tabblad Schermen](../assets/images/setup-screens-tab.webp){ width="593" loading=lazy }
 
+‘Toon het QuizXpress welkom scherm’ bepaalt of Quiz Show met het welkomstscherm start. Vink dit uit om direct naar de quiz te gaan.
+
 De volgende instellingen gelden voor het welkomstscherm:
 
 - Titel welkomstscherm, boven en onder: tekst die boven en onder aan het scherm wordt getoond.
 
 - Map met diashow voor welkomstscherm: map met de afbeeldingen die in de diashow op het welkomstscherm worden afgespeeld. Bij de installatie van QuizXpress wordt een standaardset diashowafbeeldingen meegeleverd.
 
-- Logo op welkomstscherm: logo dat boven aan het scherm wordt getoond. Dit logo staat naast de ‘Toptekst’ van het welkomstscherm (optioneel; met ‘Wissen’ wordt geen logo getoond).
+- Logo op welkomstscherm: logo dat boven aan het scherm wordt getoond. Dit logo staat naast de ‘Toptekst’ van het welkomstscherm (optioneel; met ‘Geen’ wordt geen logo getoond).
 
-- Animatie (film)/afbeelding naast de diashow (optioneel; met ‘Wissen’ wordt geen film/afbeelding naast de diashow getoond).
+- Animatie (film)/afbeelding naast de diashow (optioneel; met ‘Geen’ wordt geen film/afbeelding naast de diashow getoond).
 
 Bekijk [De startcontrole](../live/starting-a-quiz/the-launch-checker.md) om de instellingen voor het welkomstscherm in actie te zien.
 
@@ -32,7 +34,9 @@ De instelling wordt in de configuratie opgeslagen, zodat u bijvoorbeeld per taal
 
 De quizspeler wordt geleverd met meerdere ‘skins’ (uiterlijken of thema’s). Elk thema heeft eigen kleuren, muziek, afbeeldingen enzovoort die bij uw show passen.
 
-U kunt tussen de beschikbare skins wisselen in het gedeelte Weergave:
+U kunt tussen de beschikbare skins wisselen met ‘Geselecteerde skin’ in het gedeelte Weergave. QuizXpress wordt geleverd met de skins QuizXpress Classic, QuizXpress 2022, Dark Theme, TV Show en Techno; skins die u zelf hebt gemaakt, staan in de lijst met ‘User.’ voor hun naam.
+
+Kies ‘Quiz Show laten kiezen’ om de keuze aan de quiz over te laten: een quiz kan een voorkeursskin hebben (in Studio: quizeigenschappen, tabblad Metadata) en Quiz Show gebruikt dan die skin, ook wanneer u de quiz direct in Quiz Show opent. Een quiz zonder voorkeursskin draait met de standaardskin. Een skin die u hier in Quiz Setup kiest, gaat altijd voor de voorkeursskin van de quiz.
 
 ![De lijst met skins](../assets/images/setup-skin-list.webp){ width="431" loading=lazy }
 

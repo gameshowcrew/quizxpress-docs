@@ -10,13 +10,17 @@ A continuación puede ver la pestaña Teams utilizada cuando se seleccionan puls
 
 - Indicar si un equipo participa en el quiz.
 
-- Asignar avatares a los equipos. En la parte inferior de la página de ajustes de equipos, puede indicar en qué carpeta se encuentran los avatares utilizados.
+- Asignar avatares a los equipos. En la parte inferior de la página de ajustes de equipos, haz clic en ‘Seleccionar el directorio de avatares...’ para elegir la carpeta con las imágenes de los avatares.
+
+- Hacer una foto del equipo: ‘Webcam’ abre una ventana de cámara web; haz clic en ‘Capturar’ y ‘Aceptar’ para guardar la foto en la carpeta de avatares, de modo que puedas elegirla como avatar del equipo.
+
+- ‘Restablecer 'Juega también'’ desmarca la casilla ‘Juega también’ de todos los equipos.
 
 En la parte superior de la página puede ver cuántos juegos de pulsadores son necesarios según el número de equipos de la lista que participan.
 
 Otra función es la posibilidad de utilizar equipos anónimos. En este caso, se ignora la lista de equipos/avatares y el proceso de registro se asemeja al de los pulsadores Fleetwood Reply. Esto se utiliza normalmente cuando se emplean grandes cantidades de pulsadores Sony, ya que el procedimiento de registro normal para los pulsadores Sony, que asocia cada pulsador con un equipo de uno en uno, tardaría demasiado.
 
-![](../assets/images/image330.webp){ width="605" loading=lazy }
+![La pestaña Equipos con pulsadores Sony seleccionados](../assets/images/setup-teams-sony-tab.webp){ width="605" loading=lazy }
 
 ## Pestaña Teams – mandos QuizXpress
 
@@ -28,7 +32,7 @@ Como se explicó anteriormente, si desea cambiar el número de equipos, modifiqu
 
 !!! note
 
-    es posible utilizar avatares en combinación con pulsadores Reply/QuizXpress. Para ello, cree imágenes (.jpg o .gif) en la carpeta de avatares predeterminada (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) con los nombres de los equipos. Por ejemplo, para Team A, cree una imagen llamada ‘Team A.jpg’.
+    Es posible utilizar avatares en combinación con pulsadores Reply/QuizXpress. Para ello, cree imágenes (.jpg o .gif) en la carpeta de avatares predeterminada (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) con los nombres de los equipos. Por ejemplo, para Team A, cree una imagen llamada ‘Team A.jpg’. Los jugadores con mandos móviles pueden añadir su propia imagen de perfil (consulta [Configuración de la compatibilidad con mandos móviles](setting-up-mobile-keypad-support.md#modo-de-servidor)).
 
 Como se puede ver en la imagen siguiente, hay disponibles otros comandos:
 
@@ -40,7 +44,7 @@ Como se puede ver en la imagen siguiente, hay disponibles otros comandos:
 
 - Groups: es posible dividir los equipos en grupos. Puede obtener más información al respecto en la siguiente sección.
 
-> ![](../assets/images/image331.webp){ width="605" loading=lazy }
+> ![La pestaña Equipos con los nombres de los equipos y los grupos](../assets/images/setup-teams-tab.webp){ width="605" loading=lazy }
 
 ### Agrupación de mandos
 
@@ -48,9 +52,11 @@ Es posible dividir los equipos en grupos en Quiz Setup (alternativamente, tambi�
 
 Al hacer clic en el botón ‘Groups’, se muestra una lista donde puede introducir los nombres de los grupos y su conjunto de mandos correspondiente. Vea la imagen siguiente:
 
-![](../assets/images/image332.webp){ width="605" loading=lazy }
+![La lista de grupos](../assets/images/setup-teams-groups-view.webp){ width="605" loading=lazy }
 
-Al pulsar el botón ‘Add’, aparece una ventana donde puede introducir tanto el nombre del grupo como los mandos correspondientes (introduciendo una cadena de mandos). También puede eliminar grupos.
+Al pulsar el botón ‘Agregar grupo’, aparece una ventana donde puede introducir tanto el nombre del grupo como los mandos correspondientes (introduciendo una cadena de mandos). También puede eliminar grupos.
+
+![Añadir un grupo](../assets/images/setup-add-group-dialog.webp){ width="400" loading=lazy }
 
 Al introducir el intervalo de mandos de un grupo (por ejemplo, ‘1, 2, 3, 10-20’), se comprueba que el intervalo esté dentro del intervalo de mandos definido en la pestaña ‘Buzzers’. Si no es así, se muestra un mensaje de error.
 
@@ -85,10 +91,10 @@ Al final de la cuenta atrás, se muestran por grupo el número de respuestas cor
 
 Cuando su licencia de QuizXpress incluye compatibilidad con dispositivos Galaxy o marcadores, verá las siguientes opciones en la pestaña Buzzers de QuizXpress Setup:
 
-![](../assets/images/image335.webp){ width="234" loading=lazy }
+![Las opciones de Galaxy y de marcadores en la pestaña Buzzers](../assets/images/setup-galaxy-checkboxes.webp){ width="234" loading=lazy }
 
 Al habilitar la compatibilidad con Galaxy o con marcadores, aparecen columnas adicionales en la lista de la pestaña Teams.
 
-![](../assets/images/image336.webp){ width="504" loading=lazy }
+![La lista de equipos con las columnas Dispositivo Galaxy y Marcador](../assets/images/setup-teams-galaxy-columns.webp){ width="504" loading=lazy }
 
 Cada dispositivo Galaxy o marcador tiene un ID. En esta lista puede indicar qué ID de dispositivo Galaxy y/o ID de marcador se utiliza para cada jugador.

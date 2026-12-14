@@ -4,15 +4,15 @@ QuizXpress is ontworpen om met verschillende typen invoerapparaten te werken. Hi
 
 U kunt ook mobiele apparaten gebruiken met QuizXpress. Mobiele apparaten kunt u gebruiken als uitbreiding van uw bestaande buzzer- of keypadsysteem. Meer over ondersteuning voor mobiele keypads leest u in [Ondersteuning voor mobiele keypads instellen](setting-up-mobile-keypad-support.md).
 
-Wanneer u Quiz Setup voor het eerst start na de installatie van QuizXpress, is ‘Geen’ gekozen als buzzersysteem. Voordat u een quiz in QuizXpress Live uitvoert, moet in Quiz Setup een buzzersysteem worden gekozen. Dit wordt ook aangegeven door de hulpballon die de eerste keer dat u Quiz Setup start wordt getoond, zoals hieronder te zien is.
+Wanneer u Quiz Setup voor het eerst start na de installatie van QuizXpress, is ‘Geen’ gekozen als buzzersysteem. Voordat u een quiz in QuizXpress Live uitvoert, moet in Quiz Setup een buzzersysteem worden gekozen. Quiz Setup herinnert u hieraan de eerste keer dat u het start, zoals hieronder te zien is.
 
 ![Het tabblad Buzzers zonder buzzers](../assets/images/setup-buzzers-none-tab.webp){ width="460" loading=lazy }
 
-In de hulpballon staat ook dat ‘Hints voor de quizmaster’ standaard worden getoond wanneer u een quizshow uitvoert in QuizXpress Live. Dit is een leerfunctie die u moet uitschakelen wanneer u een echte show uitvoert.
+Het quizmastermenu (het overzicht van de beschikbare opdrachten) kan tijdens een quiz worden getoond terwijl u leert QuizXpress te bedienen. Dit stelt u in met ‘Toon het quizmaster help menu na 5 seconden’ op het [tabblad Geavanceerd](other-settings-the-advanced-tab-page.md#toon-het-quizmaster-help-menu-na-5-seconden).
 
 !!! note
 
-    nadat u uw hardwareconfiguratie hebt geselecteerd, kunt u op de knop ‘Test’ klikken om de verbinding met de aangesloten apparaten te testen. Als de verbinding slaagt, wordt voor elk apparaat dat succesvol verbinding heeft gemaakt een groen vinkje getoond.*
+    Nadat u uw hardwareconfiguratie hebt geselecteerd, kunt u op de knop ‘Test’ klikken om de verbinding met de aangesloten apparaten te testen. Als de verbinding slaagt, wordt voor elk apparaat dat succesvol verbinding heeft gemaakt een groen vinkje getoond.
 
 ## Meerkeuzebuzzersystemen
 
@@ -34,7 +34,7 @@ Zie [QuizXpress keypads en buzzers](../hardware-installation/quizxpress-keypads-
 
 !!! note
 
-    bij het spelen van de quiz hoeven niet alle in Quiz Setup aangegeven keypads te worden gebruikt. Voordat de quiz begint, wordt een aanmeldscherm voor keypads getoond. Deelnemende spelers maken zich bekend door tijdens dit aanmeldscherm op een toets van hun keypad te drukken.*
+    Bij het spelen van de quiz hoeven niet alle in Quiz Setup aangegeven keypads te worden gebruikt. Voordat de quiz begint, wordt een aanmeldscherm voor keypads getoond. Deelnemende spelers maken zich bekend door tijdens dit aanmeldscherm op een toets van hun keypad te drukken.
 
 ### QuizXpress Plus-keypads
 
@@ -47,6 +47,8 @@ Het QuizXpress Plus-keypadsysteem lijkt op de basis-keypads van QuizXpress, maar
 ![](../assets/images/image310.webp){ width="154" loading=lazy }
 
 Met de QuizXpress-buzzers krijgt u een combinatie van een grote drukknop en 4 meerkeuzeknoppen. De knop heeft een lampje dat knippert wanneer de buzzer als eerste is ingedrukt. De buzzers zijn draadloos en hebben een bereik van 60 meter. Ze worden gevoed door 2 Duracell D-batterijen.
+
+De buzzers maken ook zelf geluid. Als u alleen de geluiden van de computer wilt horen, vinkt u ‘Geluid op buzzers uitschakelen (hardware)’ aan op het [tabblad Geluid](configuring-sounds-the-sounds-tab-page.md).
 
 ### QuizXpress Galaxy RGB-buzzers
 
@@ -96,11 +98,15 @@ QuizXpress werkt met Reply® Mini Model CRS5000 en draadloze Reply Worldwide-key
 
 Elke Reply Systems-buzzer heeft een vooraf geprogrammeerde unieke id (in tegenstelling tot Sony-buzzers). Wanneer u Reply Systems-buzzers gebruikt, voegt u de id’s van de buzzers die voor de quiz worden gebruikt toe aan het invoerveld ‘Keypads:’. Als u bijvoorbeeld keypads 1 tot 10 gebruikt, voert u het bereik ‘1-10’ in. Als u keypads 1, 2, 4 en 6 gebruikt, voert u de tekst ‘1,2,4,6’ in. Stel ook het kanaal van het basisstation in door het juiste kanaal te kiezen in de vervolgkeuzelijst ‘Kanaal’.
 
+Als er in de zaal een wifinetwerk actief is, gebruikt u ‘Wifi Avoidance’ om het Reply-systeem weg te houden van de wifikanalen die in gebruik zijn: kies het wifikanaal of de wifikanalen (1, 6, 11 of een combinatie) die het netwerk gebruikt, of ‘Geen’.
+
+![De CRS940-instellingen voor Fleetwood Reply-buzzers](../assets/images/setup-buzzers-reply-settings.webp){ width="450" loading=lazy }
+
 Zie [Fleetwood Reply-buzzers](../hardware-installation/fleetwood-reply-buzzers.md) voor meer informatie over de installatie van het Reply-systeem.
 
 !!! note
 
-    bij het spelen van de quiz hoeven niet alle in Quiz Setup aangegeven buzzers te worden gebruikt. Voordat de quiz begint, wordt een aanmeldscherm voor buzzers getoond. Deelnemende spelers maken zich bekend door tijdens dit aanmeldscherm op een toets van hun buzzer te drukken.*
+    Bij het spelen van de quiz hoeven niet alle in Quiz Setup aangegeven buzzers te worden gebruikt. Voordat de quiz begint, wordt een aanmeldscherm voor buzzers getoond. Deelnemende spelers maken zich bekend door tijdens dit aanmeldscherm op een toets van hun buzzer te drukken.
 
 ### Virtuele keypads
 
@@ -110,7 +116,7 @@ QuizXpress wordt geleverd met een virtueel, softwarematig keypad dat u op dezelf
 
 !!! note
 
-    wanneer u Live start met geconfigureerde virtuele keypads, kan Windows u om bevestiging vragen om een poort op de lokale firewall te openen.*
+    Wanneer u Live start met geconfigureerde virtuele keypads, kan Windows u om bevestiging vragen om een poort op de lokale firewall te openen.
 
 Met het virtuele keypad kunt u uw quiz heel eenvoudig testen, ook als u geen echte hardware hebt.
 

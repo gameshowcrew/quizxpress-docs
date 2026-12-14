@@ -10,4 +10,6 @@ You can also use Buzzer Test to check the battery level of the buzzers.
 
 ![](../assets/images/image348.webp){ width="315" loading=lazy }
 
-In the options form, press the **Check battery level** button, then switch on each buzzer by pressing the big dome button. The battery level will be shown on the buzzer grid.
+In the options form you can also test the buzzers the way a question uses them: ‘Lockout, big button’ works like a fastest finger question answered with the big button (the first buzzer locks out the others), ‘Lockout with ABCD buttons’ like a fastest finger question answered with the multiple-choice buttons, and ‘Everyone answers with ABCD buttons’ like a voting question, where every buzzer can answer.
+
+To check the batteries, press the **Check battery level** button in the options form, then switch on each buzzer by pressing the big dome button. The battery level will be shown on the buzzer grid.

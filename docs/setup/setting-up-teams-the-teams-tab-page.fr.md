@@ -10,13 +10,17 @@ L'onglet Teams utilisé lorsque des buzzers Sony sont sélectionnés se trouve c
 
 - Indication de la participation ou non d'une équipe au quiz.
 
-- Attribution d'avatars aux équipes. En bas de la page des paramètres des équipes, vous pouvez indiquer dans quel dossier se trouvent les avatars utilisés.
+- Attribution d'avatars aux équipes. En bas de la page des paramètres des équipes, cliquez sur ‘Sélectionner le Dossier Avatars’ pour choisir le dossier contenant les images d'avatar.
+
+- Prise d'une photo d'équipe : ‘Webcam’ ouvre une fenêtre webcam ; cliquez sur ‘Prendre une photo’ puis sur ‘OK’ pour enregistrer la photo dans le dossier d'avatars, afin de pouvoir la choisir comme avatar de l'équipe.
+
+- ‘Réinitialiser le déroulement’ décoche la case ‘Déroulements’ de chaque équipe.
 
 En haut de la page, vous voyez combien de jeux de buzzers sont nécessaires compte tenu du nombre d'équipes participantes dans la liste.
 
 Une autre fonctionnalité est la possibilité d'utiliser des équipes anonymes. Dans ce cas, la liste des équipes/avatars est ignorée, et le processus d'inscription ressemble à celui des buzzers Fleetwood Reply. Cela s'utilise généralement lorsqu'un grand nombre de buzzers Sony sont employés, car la procédure d'inscription normale des buzzers Sony — qui associe un à un chaque buzzer à une équipe — prendrait trop de temps.
 
-![](../assets/images/image330.webp){ width="605" loading=lazy }
+![L'onglet Équipes avec des buzzers Sony sélectionnés](../assets/images/setup-teams-sony-tab.webp){ width="605" loading=lazy }
 
 ## Onglet Teams – Keypads QuizXpress
 
@@ -28,7 +32,7 @@ Comme expliqué ci-dessus, si vous souhaitez modifier le nombre d'équipes, modi
 
 !!! note
 
-    il est possible d'utiliser des avatars avec des buzzers Reply/QuizXpress. Pour cela, créez des images (.jpg ou .gif) dans le dossier d'avatars par défaut (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) portant le nom des équipes. Par exemple, pour Team A, créez une image nommée ‘Team A.jpg’.
+    Il est possible d'utiliser des avatars avec des buzzers Reply/QuizXpress. Pour cela, créez des images (.jpg ou .gif) dans le dossier d'avatars par défaut (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) portant le nom des équipes. Par exemple, pour Team A, créez une image nommée ‘Team A.jpg’. Les joueurs sur keypads mobiles peuvent plutôt ajouter leur propre photo de profil (voir [Configurer la prise en charge des keypads mobiles](setting-up-mobile-keypad-support.md#mode-serveur)).
 
 Comme on peut le voir sur l'image ci-dessous, diverses autres commandes sont disponibles :
 
@@ -40,7 +44,7 @@ Comme on peut le voir sur l'image ci-dessous, diverses autres commandes sont dis
 
 - Groups : il est possible de répartir les équipes en groupes. Vous en saurez plus dans la section suivante.
 
-> ![](../assets/images/image331.webp){ width="605" loading=lazy }
+> ![L'onglet Équipes avec les noms des équipes et les groupes](../assets/images/setup-teams-tab.webp){ width="605" loading=lazy }
 
 ### Regrouper les keypads
 
@@ -48,9 +52,11 @@ Il est possible de répartir les équipes en groupes dans Quiz Setup (il est ég
 
 Lorsque vous cliquez sur le bouton ‘Groups’, une liste s'affiche où vous pouvez saisir les noms des groupes et l'ensemble de keypads correspondant. Voir l'image ci-dessous :
 
-![](../assets/images/image332.webp){ width="605" loading=lazy }
+![La liste des groupes](../assets/images/setup-teams-groups-view.webp){ width="605" loading=lazy }
 
 En appuyant sur le bouton ‘Add’, une fenêtre apparaît où vous pouvez saisir à la fois le nom du groupe et les keypads correspondants (en saisissant une chaîne de keypads). Vous pouvez également supprimer des groupes.
+
+![Ajouter un groupe](../assets/images/setup-add-group-dialog.webp){ width="400" loading=lazy }
 
 Lors de la saisie de la plage de keypads d'un groupe (par exemple, ‘1, 2, 3, 10-20’), une vérification confirme que la plage se situe dans la plage de keypads définie dans l'onglet ‘Buzzers’. Si ce n'est pas le cas, un message d'erreur s'affiche.
 
@@ -85,10 +91,10 @@ Pendant le compte à rebours, vous voyez pour chaque groupe le nombre de joueurs
 
 Lorsque votre licence QuizXpress inclut la prise en charge des appareils Galaxy ou des tableaux des scores, vous voyez les options suivantes dans l'onglet Buzzers de QuizXpress Setup :
 
-![](../assets/images/image335.webp){ width="234" loading=lazy }
+![Les options Galaxy et tableaux des scores dans l'onglet Buzzers](../assets/images/setup-galaxy-checkboxes.webp){ width="234" loading=lazy }
 
 Lorsque vous activez la prise en charge de Galaxy ou des tableaux des scores, des colonnes supplémentaires apparaissent dans la liste de l'onglet Teams.
 
-![](../assets/images/image336.webp){ width="504" loading=lazy }
+![La liste des équipes avec les colonnes Galaxy et tableau des scores](../assets/images/setup-teams-galaxy-columns.webp){ width="504" loading=lazy }
 
 Chaque appareil Galaxy ou tableau des scores possède un identifiant. Dans cette liste, vous pouvez indiquer quel identifiant d'appareil Galaxy et/ou de tableau des scores est utilisé pour chaque joueur.

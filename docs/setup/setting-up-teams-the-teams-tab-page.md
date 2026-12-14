@@ -10,13 +10,17 @@ The Teams tab page used when Sony Buzzers are selected can be found below. Funct
 
 - Indication whether a team plays along in the quiz.
 
-- Assign avatars to teams. At the bottom of the team settings page, you can indicate in which folder the avatars used are present.
+- Assign avatars to teams. At the bottom of the team settings page, click ‘Select Avatar Directory...’ to choose the folder with the avatar pictures.
+
+- Take a team photo: ‘Webcam’ opens a webcam window; click ‘Snap’ and ‘Ok’ to save the photo in the avatar folder, so you can pick it as the team's avatar.
+
+- ‘Reset Plays Along’ clears the ‘Plays Along’ checkbox of every team.
 
 At the top of the page, you can see how many buzzer sets are necessary given the number of teams in the list playing along.
 
 Another feature is the ability to use anonymous teams. In this case, the list of teams/avatars is ignored, and the sign-in process resembles that of Fleetwood Reply buzzers. This is typically used when large numbers of Sony Buzzers are used, since the normal sign-in procedure for Sony Buzzers — which associates each buzzer with a team one at a time — would take too long.
 
-![](../assets/images/image330.webp){ width="605" loading=lazy }
+![The Teams tab with Sony buzzers selected](../assets/images/setup-teams-sony-tab.webp){ width="605" loading=lazy }
 
 ## Teams tab page – QuizXpress keypads
 
@@ -28,7 +32,7 @@ As explained above, if you want to change the number of teams, modify the ‘Key
 
 !!! note
 
-    it’s possible to use avatars in combination with Reply/QuizXpress buzzers. To do so, create images (.jpg or .gif) in the default avatar folder (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) with the names of the teams. For example, for Team A, create an image named ‘Team A.jpg’.
+    It’s possible to use avatars in combination with Reply/QuizXpress buzzers. To do so, create images (.jpg or .gif) in the default avatar folder (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) with the names of the teams. For example, for Team A, create an image named ‘Team A.jpg’. Players on mobile keypads can add their own profile picture instead (see [Setting up mobile keypad support](setting-up-mobile-keypad-support.md#server-mode)).
 
 As can be seen in the picture below, various other commands are available:
 

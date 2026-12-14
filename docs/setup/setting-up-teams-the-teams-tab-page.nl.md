@@ -10,13 +10,17 @@ Hieronder ziet u het tabblad Teams zoals het wordt gebruikt wanneer Sony-buzzers
 
 - Aangeven of een team meespeelt in de quiz.
 
-- Avatars aan teams toewijzen. Onderaan de pagina met teaminstellingen kunt u aangeven in welke map de gebruikte avatars staan.
+- Avatars aan teams toewijzen. Klik onderaan de pagina met teaminstellingen op ‘Selecteer Avatar Folder...’ om de map met de avatarafbeeldingen te kiezen.
+
+- Een teamfoto maken: ‘Foto maken’ opent een webcamvenster; klik op ‘Snap’ en ‘Ok’ om de foto in de avatarmap op te slaan, zodat u die als avatar van het team kunt kiezen.
+
+- ‘Reset 'speelt mee'’ verwijdert het vinkje ‘Team Speelt Mee’ bij alle teams.
 
 Bovenaan de pagina ziet u hoeveel buzzersets nodig zijn gezien het aantal meespelende teams in de lijst.
 
 Een andere functie is het gebruik van anonieme teams. In dat geval wordt de lijst met teams/avatars genegeerd en lijkt het aanmeldproces op dat van Fleetwood Reply-buzzers. Dit wordt meestal gebruikt wanneer veel Sony-buzzers worden ingezet, omdat de normale aanmeldprocedure voor Sony-buzzers, waarbij elke buzzer een voor een aan een team wordt gekoppeld, te lang zou duren.
 
-![](../assets/images/image330.webp){ width="605" loading=lazy }
+![Het tabblad Teams met Sony-buzzers](../assets/images/setup-teams-sony-tab.webp){ width="605" loading=lazy }
 
 ## Tabblad Teams – QuizXpress-keypads
 
@@ -28,7 +32,7 @@ Zoals hierboven uitgelegd, wijzigt u de tekenreeks ‘Keypads’ op het tabblad 
 
 !!! note
 
-    het is mogelijk om avatars te gebruiken in combinatie met Reply/QuizXpress-buzzers. Maak hiervoor afbeeldingen (.jpg of .gif) in de standaard avatarmap (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) met de namen van de teams. Maak bijvoorbeeld voor Team A een afbeelding met de naam ‘Team A.jpg’.
+    Het is mogelijk om avatars te gebruiken in combinatie met Reply/QuizXpress-buzzers. Maak hiervoor afbeeldingen (.jpg of .gif) in de standaard avatarmap (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) met de namen van de teams. Maak bijvoorbeeld voor Team A een afbeelding met de naam ‘Team A.jpg’. Spelers op mobiele keypads kunnen in plaats daarvan hun eigen profielfoto toevoegen (zie [Ondersteuning voor mobiele keypads instellen](setting-up-mobile-keypad-support.md#servermodus)).
 
 Zoals op de onderstaande afbeelding te zien is, zijn er verschillende andere opdrachten beschikbaar:
 

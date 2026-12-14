@@ -260,8 +260,10 @@ nav:
   - setup/setting-up-teams-the-teams-tab-page.md
   - setup/configuring-sounds-the-sounds-tab-page.md
   - setup/customizing-the-look-the-screens-tab-page.md
+  - setup/scoreboards-tab.md
   - setup/other-settings-the-advanced-tab-page.md
   - setup/end-of-question-actions.md
+  - setup/analyzer-tab.md
   - setup/testing-your-buzzer-setup.md
 - Live:
   - live/index.md

@@ -4,15 +4,15 @@ QuizXpress est conçu pour fonctionner avec différents types de périphériques
 
 Il est également possible d'utiliser des appareils mobiles avec QuizXpress. Les appareils mobiles peuvent servir d'extension à votre système de buzzers ou de keypads existant. Pour en savoir plus sur la prise en charge des keypads mobiles, consultez [Configurer la prise en charge des keypads mobiles](setting-up-mobile-keypad-support.md).
 
-Lors du premier démarrage de Quiz Setup après l'installation de QuizXpress, « None » est sélectionné comme système de buzzers. Avant de lancer un quiz dans QuizXpress Live, un système de buzzers doit être choisi dans Quiz Setup. Cela est également indiqué par la bulle d'aide affichée au premier démarrage de Quiz Setup, comme illustré ci-dessous.
+Lors du premier démarrage de Quiz Setup après l'installation de QuizXpress, « Aucun » est sélectionné comme système de buzzers. Avant de lancer un quiz dans QuizXpress Live, un système de buzzers doit être choisi dans Quiz Setup. Quiz Setup vous le rappelle au premier démarrage, comme illustré ci-dessous.
 
-![](../assets/images/image308.webp){ width="460" loading=lazy }
+![L'onglet Buzzers sans système de buzzers sélectionné](../assets/images/setup-buzzers-none-tab.webp){ width="460" loading=lazy }
 
-La bulle d'aide indique aussi que les « Quizmaster hints » sont affichés par défaut lors de l'exécution d'un quiz show dans QuizXpress Live. Il s'agit d'une fonction d'apprentissage, à désactiver pour un show en production.
+Le menu de l'animateur (l'aperçu des commandes disponibles) peut être affiché pendant un quiz, le temps d'apprendre à utiliser QuizXpress. Cela se règle avec l'option « Voir le menu de l'animateur après 5 secondes » de l'[onglet Avancé](other-settings-the-advanced-tab-page.md#voir-le-menu-de-lanimateur-apres-5-secondes).
 
 !!! note
 
-    après avoir sélectionné la configuration de votre matériel, vous pouvez cliquer sur le bouton « Test » pour tester la connectivité des appareils connectés. Si la connexion réussit, une coche verte s'affiche pour chaque appareil connecté avec succès.*
+    Après avoir sélectionné la configuration de votre matériel, vous pouvez cliquer sur le bouton « Tester » pour tester la connectivité des appareils connectés. Si la connexion réussit, une coche verte s'affiche pour chaque appareil connecté avec succès.
 
 ## Systèmes de buzzers à choix multiples
 
@@ -34,7 +34,7 @@ Veuillez consulter [Claviers et buzzers QuizXpress](../hardware-installation/qui
 
 !!! note
 
-    lors du déroulement du quiz, il n'est pas nécessaire d'utiliser tous les keypads indiqués dans Quiz Setup. Avant de démarrer le quiz, un écran d'inscription des keypads est affiché. Les joueurs participants se font connaître en appuyant sur une touche de leur keypad pendant cet écran d'inscription.*
+    Lors du déroulement du quiz, il n'est pas nécessaire d'utiliser tous les keypads indiqués dans Quiz Setup. Avant de démarrer le quiz, un écran d'inscription des keypads est affiché. Les joueurs participants se font connaître en appuyant sur une touche de leur keypad pendant cet écran d'inscription.
 
 ### Keypads QuizXpress Plus
 
@@ -47,6 +47,8 @@ Le système de keypads QuizXpress Plus est similaire aux keypads QuizXpress de b
 ![](../assets/images/image310.webp){ width="154" loading=lazy }
 
 Avec les buzzers QuizXpress, vous obtenez la combinaison d'un gros bouton à frapper et de 4 boutons à choix multiples. Le bouton possède un voyant qui clignote lorsque le buzzer est le premier à être frappé. Les buzzers sont sans fil et ont une portée de 60 mètres. Ils fonctionnent avec 2 piles Duracell D.
+
+Les buzzers émettent aussi leur propre son. Si vous ne voulez entendre que les sons de l'ordinateur, cochez « Désactiver le son sur les buzzers (matériel) » dans l'[onglet Son](configuring-sounds-the-sounds-tab-page.md).
 
 ### Buzzers QuizXpress Galaxy RGB
 
@@ -96,21 +98,25 @@ QuizXpress fonctionne avec les keypads sans fil Reply® Mini Model CRS5000 et Re
 
 Chaque buzzer Reply Systems possède un id unique préprogrammé (contrairement aux buzzers Sony). Lorsque vous utilisez des buzzers Reply System, ajoutez les ids des buzzers utilisés pour le quiz dans le champ « Keypads: ». Par exemple, si vous utilisez les keypads 1 à 10, saisissez la plage « 1-10 ». Si vous utilisez les keypads 1, 2, 4 et 6, saisissez le texte « 1,2,4,6 ». Définissez aussi le canal de la station de base en sélectionnant le bon canal dans la liste déroulante « Channel ».
 
+Si un réseau Wi-Fi est actif dans la salle, utilisez « WiFi Avoidance » pour tenir le système Reply à l'écart des canaux Wi-Fi utilisés : choisissez le ou les canaux Wi-Fi (1, 6, 11 ou une combinaison) qu'utilise le réseau, ou « Aucun ».
+
+![Les réglages CRS940 des buzzers Fleetwood Reply](../assets/images/setup-buzzers-reply-settings.webp){ width="450" loading=lazy }
+
 Veuillez consulter [Buzzers Fleetwood Reply](../hardware-installation/fleetwood-reply-buzzers.md) pour plus d'informations sur l'installation du système Reply.
 
 !!! note
 
-    lors du déroulement du quiz, il n'est pas nécessaire d'utiliser tous les buzzers indiqués dans Quiz Setup. Avant de démarrer le quiz, un écran d'inscription des buzzers est affiché. Les joueurs participants se font connaître en appuyant sur une touche de leur buzzer pendant cet écran d'inscription.*
+    Lors du déroulement du quiz, il n'est pas nécessaire d'utiliser tous les buzzers indiqués dans Quiz Setup. Avant de démarrer le quiz, un écran d'inscription des buzzers est affiché. Les joueurs participants se font connaître en appuyant sur une touche de leur buzzer pendant cet écran d'inscription.
 
 ### Keypads virtuels
 
 QuizXpress est livré avec un keypad virtuel logiciel que vous pouvez exécuter sur la même machine ou sur d'autres machines du réseau. Il se connecte à QuizXpress Live via une connexion TCP/IP. Chaque keypad virtuel possède un id de keypad que vous pouvez modifier instantanément.
 
-![](../assets/images/image312.webp){ width="360" loading=lazy }
+![Trois keypads virtuels](../assets/images/setup-virtual-keypads.webp){ width="360" loading=lazy }
 
 !!! note
 
-    lorsque vous démarrez Live avec des keypads virtuels configurés, Windows peut vous demander confirmation pour ouvrir un port sur le pare-feu local.*
+    Lorsque vous démarrez Live avec des keypads virtuels configurés, Windows peut vous demander confirmation pour ouvrir un port sur le pare-feu local.
 
 Avec le keypad virtuel, il est très facile de tester votre quiz, même si vous ne disposez d'aucun matériel réel.
 

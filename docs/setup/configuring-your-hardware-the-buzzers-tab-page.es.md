@@ -4,15 +4,15 @@ QuizXpress está diseñado para funcionar con distintos tipos de dispositivos de
 
 También es posible utilizar dispositivos móviles con QuizXpress. Los dispositivos móviles pueden usarse como extensión de su sistema de pulsadores o de mandos existente. Puede obtener más información sobre la compatibilidad con mandos móviles en [Configuración de la compatibilidad con mandos móviles](setting-up-mobile-keypad-support.md).
 
-Al iniciar Quiz Setup por primera vez después de instalar QuizXpress, el sistema de pulsadores seleccionado es ‘None’. Antes de ejecutar un quiz en QuizXpress Live, es necesario elegir un sistema de pulsadores en Quiz Setup. Así lo indica también el mensaje de ayuda que aparece la primera vez que se inicia Quiz Setup, como se muestra a continuación.
+Al iniciar Quiz Setup por primera vez después de instalar QuizXpress, el sistema de pulsadores seleccionado es ‘Ninguno’. Antes de ejecutar un quiz en QuizXpress Live, es necesario elegir un sistema de pulsadores en Quiz Setup. Quiz Setup te lo recuerda la primera vez que lo inicias, como se muestra a continuación.
 
-![](../assets/images/image308.webp){ width="460" loading=lazy }
+![La pestaña Buzzers sin ningún sistema de pulsadores seleccionado](../assets/images/setup-buzzers-none-tab.webp){ width="460" loading=lazy }
 
-El mensaje de ayuda indica además que las ‘Quizmaster hints’ se muestran de forma predeterminada al ejecutar un concurso en QuizXpress Live. Se trata de una función de aprendizaje que debe desactivarse al realizar un espectáculo de producción.
+El menú del presentador (el resumen de los comandos disponibles) se puede mostrar durante un quiz mientras aprendes a manejar QuizXpress. Esto se configura con ‘Mostrar el menú del presentador después de 5 segundos’ en la [pestaña Avanzado](other-settings-the-advanced-tab-page.md#mostrar-el-menu-del-presentador-despues-de-5-segundos).
 
 !!! note
 
-    después de seleccionar la configuración de hardware, puede hacer clic en el botón ‘Test’ para probar la conectividad de los dispositivos conectados. Si la conexión se establece correctamente, se muestra una marca de verificación verde junto a cada dispositivo conectado con éxito.*
+    Después de seleccionar la configuración de hardware, puedes hacer clic en el botón ‘Probar’ para probar la conectividad de los dispositivos conectados. Si la conexión se establece correctamente, se muestra una marca de verificación verde junto a cada dispositivo conectado con éxito.
 
 ## Sistemas de pulsadores de opción múltiple
 
@@ -34,7 +34,7 @@ Consulte [Mandos y pulsadores QuizXpress](../hardware-installation/quizxpress-ke
 
 !!! note
 
-    al jugar el quiz, no es necesario utilizar todos los mandos indicados en Quiz Setup. Antes de iniciar el quiz, se muestra una pantalla de registro de mandos. Los jugadores participantes se dan a conocer pulsando una tecla de su mando durante esta pantalla de registro.*
+    Al jugar el quiz, no es necesario utilizar todos los mandos indicados en Quiz Setup. Antes de iniciar el quiz, se muestra una pantalla de registro de mandos. Los jugadores participantes se dan a conocer pulsando una tecla de su mando durante esta pantalla de registro.
 
 ### Mandos QuizXpress Plus
 
@@ -47,6 +47,8 @@ El sistema de mandos QuizXpress Plus es similar a los mandos básicos de QuizXpr
 ![](../assets/images/image310.webp){ width="154" loading=lazy }
 
 Con los pulsadores QuizXpress se obtiene una combinación de un botón grande tipo slammer y 4 botones de opción múltiple. El botón tiene una luz que parpadea cuando el pulsador es el primero en ser accionado. Los pulsadores son inalámbricos y tienen un alcance de 60 metros. Funcionan con 2 pilas Duracell D.
+
+Los pulsadores también emiten un sonido propio. Si solo quieres oír los sonidos del ordenador, marca ‘Desactivar el sonido en los pulsadores (hardware)’ en la [pestaña Sonido](configuring-sounds-the-sounds-tab-page.md).
 
 ### Pulsadores QuizXpress Galaxy RGB
 
@@ -96,21 +98,25 @@ QuizXpress funciona con los mandos inalámbricos Reply® Mini Model CRS5000 y Re
 
 Cada pulsador de Reply Systems tiene un identificador único preprogramado (a diferencia de los pulsadores Sony). Al utilizar pulsadores de Reply Systems, añada los identificadores de los pulsadores utilizados en el quiz al campo ‘Keypads:’. Por ejemplo, si utiliza los mandos del 1 al 10, introduzca el intervalo ‘1-10’. Si utiliza los mandos 1, 2, 4 y 6, introduzca el texto ‘1,2,4,6’. Establezca también el canal de la estación base seleccionando el canal correcto en la lista desplegable ‘Channel’.
 
+Si hay una red wifi activa en la sala, usa ‘Evitar wifi’ para mantener el sistema Reply alejado de los canales wifi en uso: elige el canal o los canales wifi (1, 6, 11 o una combinación) que usa la red, o ‘Ninguno’.
+
+![La configuración de CRS940 para los pulsadores Fleetwood Reply](../assets/images/setup-buzzers-reply-settings.webp){ width="450" loading=lazy }
+
 Consulte [Pulsadores Fleetwood Reply](../hardware-installation/fleetwood-reply-buzzers.md) para obtener más información sobre la instalación del sistema Reply.
 
 !!! note
 
-    al jugar el quiz, no es necesario utilizar todos los pulsadores indicados en Quiz Setup. Antes de iniciar el quiz, se muestra una pantalla de registro de pulsadores. Los jugadores participantes se dan a conocer pulsando una tecla de su pulsador durante esta pantalla de registro.*
+    Al jugar el quiz, no es necesario utilizar todos los pulsadores indicados en Quiz Setup. Antes de iniciar el quiz, se muestra una pantalla de registro de pulsadores. Los jugadores participantes se dan a conocer pulsando una tecla de su pulsador durante esta pantalla de registro.
 
 ### Mandos virtuales
 
 QuizXpress incluye un mando virtual basado en software que puede ejecutarse en el mismo equipo o en otros equipos de la red. Se conecta a QuizXpress Live mediante una conexión TCP/IP. Cada mando virtual tiene un identificador de mando que puede cambiar al instante.
 
-![](../assets/images/image312.webp){ width="360" loading=lazy }
+![Tres mandos virtuales](../assets/images/setup-virtual-keypads.webp){ width="360" loading=lazy }
 
 !!! note
 
-    al iniciar Live con mandos virtuales configurados, es posible que Windows le pida confirmación para abrir un puerto en el firewall local.*
+    Al iniciar Live con mandos virtuales configurados, es posible que Windows le pida confirmación para abrir un puerto en el firewall local.
 
 Con el mando virtual es muy fácil probar su quiz, incluso si no dispone de hardware real.
 

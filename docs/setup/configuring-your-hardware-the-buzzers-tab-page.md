@@ -4,15 +4,15 @@ QuizXpress is designed to operate with different types of input devices. Below i
 
 It is also possible to use mobile devices with QuizXpress. Mobile devices can be used as an extension of your existing buzzer or keypad system. You can read more about Mobile keypad support in [Setting up mobile keypad support](setting-up-mobile-keypad-support.md).
 
-When starting Quiz Setup for the first time after installing QuizXpress, ‘None’ is chosen as the buzzer system. Before running a quiz in QuizXpress Live, a buzzer system must be chosen in Quiz Setup. This is also indicated by the help quote shown the first time you start Quiz Setup, as shown below.
+When starting Quiz Setup for the first time after installing QuizXpress, ‘None’ is chosen as the buzzer system. Before running a quiz in QuizXpress Live, a buzzer system must be chosen in Quiz Setup. Quiz Setup reminds you of this the first time you start it, as shown below.
 
 ![The Buzzers tab with no buzzer system selected](../assets/images/setup-buzzers-none-tab.webp){ width="460" loading=lazy }
 
-The help quote also states that ‘Quizmaster hints’ are shown by default when running a quiz show in QuizXpress Live. This is a learning function and should be turned off when running a production show.
+The quizmaster menu (the overview of the available commands) can be shown during a quiz while you are learning to operate QuizXpress. This is set with ‘Show the quizmaster menu after 5 seconds’ on the [Advanced tab](other-settings-the-advanced-tab-page.md#show-the-quizmaster-menu-after-5-seconds).
 
 !!! note
 
-    after selecting your hardware configuration, you can click the ‘Test’ button to test the connectivity of the connected devices. If the connection succeeds, a green checkmark is shown for each device that connected successfully.*
+    After selecting your hardware configuration, you can click the ‘Test’ button to test the connectivity of the connected devices. If the connection succeeds, a green checkmark is shown for each device that connected successfully.
 
 ## Multiple choice buzzer systems
 
@@ -34,7 +34,7 @@ Please refer to [QuizXpress keypads and buzzers](../hardware-installation/quizxp
 
 !!! note
 
-    when playing the quiz, not all keypads indicated in Quiz Setup have to be used. Before starting the quiz, a keypad sign-on screen is shown. Participating players make themselves known by pressing a key on their keypad during this sign-on screen.*
+    When playing the quiz, not all keypads indicated in Quiz Setup have to be used. Before starting the quiz, a keypad sign-on screen is shown. Participating players make themselves known by pressing a key on their keypad during this sign-on screen.
 
 ### QuizXpress Plus keypads
 
@@ -47,6 +47,8 @@ The QuizXpress Plus keypad system is similar to the basic QuizXpress keypads but
 ![](../assets/images/image310.webp){ width="154" loading=lazy }
 
 With the QuizXpress Buzzers, you get a combination of a big button slammer and 4 multiple-choice buttons. The button has a light that flashes when the buzzer is the first one hit. The buzzers are wireless and have a range of 60 meters. They are powered by 2 Duracell D batteries.
+
+The buzzers also make a sound of their own. If you only want to hear the sounds from the computer, tick ‘Disable sound on buzzers (hardware)’ on the [Sound tab](configuring-sounds-the-sounds-tab-page.md).
 
 ### QuizXpress Galaxy RGB Buzzers
 
@@ -96,11 +98,15 @@ QuizXpress operates with Reply® Mini Model CRS5000 and Reply Worldwide wireless
 
 Each Reply Systems buzzer has a preprogrammed unique id (unlike Sony Buzzers). When using Reply System buzzers, add the ids of the buzzers used for the quiz to the ‘Keypads:’ entry field. For example, if you are using keypads 1 to 10, enter the range ‘1-10’. If you are using keypads 1, 2, 4, and 6, enter the text ‘1,2,4,6’. Also set the channel of the base station by selecting the correct channel from the ‘Channel’ dropdown list.
 
+If a Wi-Fi network is active in the room, use ‘Wifi Avoidance’ to keep the Reply system away from the Wi-Fi channels in use: choose the Wi-Fi channel or channels (1, 6, 11 or a combination) that the network uses, or ‘None’.
+
+![The CRS940 settings for Fleetwood Reply buzzers](../assets/images/setup-buzzers-reply-settings.webp){ width="450" loading=lazy }
+
 Please refer to [Fleetwood Reply buzzers](../hardware-installation/fleetwood-reply-buzzers.md) for more information about the installation of the Reply system.
 
 !!! note
 
-    when playing the quiz, not all buzzers indicated in Quiz Setup must be used. Before starting the quiz, a buzzer sign-on screen is shown. Participating players make themselves known by pressing a key on their buzzer during this sign-on screen.*
+    When playing the quiz, not all buzzers indicated in Quiz Setup must be used. Before starting the quiz, a buzzer sign-on screen is shown. Participating players make themselves known by pressing a key on their buzzer during this sign-on screen.
 
 ### Virtual Keypads
 
@@ -110,7 +116,7 @@ QuizXpress comes with a virtual, software-based keypad that you can run on the s
 
 !!! note
 
-    when you start Live with Virtual Keypads configured, Windows may ask you for confirmation to open a port on the local firewall.*
+    When you start Live with Virtual Keypads configured, Windows may ask you for confirmation to open a port on the local firewall.
 
 With the Virtual Keypad, it’s very easy to test your quiz, even if you don’t have any real hardware.
 

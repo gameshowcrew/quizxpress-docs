@@ -2,7 +2,9 @@
 
 L'onglet « Screens » contient divers paramètres permettant de personnaliser l'écran d'accueil. Il contient aussi les paramètres relatifs aux différentes résolutions/modes d'affichage de QuizXpress Live.
 
-![](../assets/images/image339.webp){ width="593" loading=lazy }
+![L'onglet Écrans de Quiz Setup](../assets/images/setup-screens-tab.webp){ width="593" loading=lazy }
+
+« Afficher l'écran d'accueil QuizXpress » détermine si Quiz Show démarre avec l'écran d'accueil. Décochez cette option pour passer directement au quiz.
 
 Les paramètres suivants s'appliquent à l'écran d'accueil :
 
@@ -10,9 +12,9 @@ Les paramètres suivants s'appliquent à l'écran d'accueil :
 
 - Welcome screen slideshow folder : dossier contenant les images du diaporama joué sur l'écran d'accueil. Un ensemble d'images de diaporama par défaut est installé avec QuizXpress.
 
-- Logo on welcome screen : logo affiché en haut de l'écran. Ce logo est affiché à côté du « Top text » de l'écran d'accueil (facultatif ; un clic sur « Clear » n'affiche aucun logo).
+- Logo on welcome screen : logo affiché en haut de l'écran. Ce logo est affiché à côté du « Top text » de l'écran d'accueil (facultatif ; un clic sur « Aucun » n'affiche aucun logo).
 
-- Animation (movie)/picture shown next to the slideshow : animation (vidéo)/image affichée à côté du diaporama (facultatif ; un clic sur « Clear » n'affiche ni vidéo ni image à côté du diaporama).
+- Animation (movie)/picture shown next to the slideshow : animation (vidéo)/image affichée à côté du diaporama (facultatif ; un clic sur « Aucun » n'affiche ni vidéo ni image à côté du diaporama).
 
 Veuillez consulter [Le vérificateur de lancement](../live/starting-a-quiz/the-launch-checker.md) pour voir les paramètres de l'écran d'accueil en action.
 
@@ -32,9 +34,11 @@ Le réglage est enregistré dans la configuration : vous pouvez par exemple gard
 
 Le quiz player propose plusieurs « skins » (apparences ou thèmes). Chaque thème a ses propres couleurs, musiques, images, etc. pour s'accorder à votre show.
 
-Vous pouvez passer d'un skin disponible à un autre dans la section Appearance :
+Vous pouvez passer d'un skin disponible à un autre avec « Skin sélectionnée » dans la section Apparence. QuizXpress est livré avec les skins QuizXpress Classic, QuizXpress 2022, Dark Theme, TV Show et Techno ; les skins que vous avez créés vous-même apparaissent avec « User. » devant leur nom.
 
-![](../assets/images/image340.webp){ width="431" loading=lazy }
+Choisissez « Laisser Quiz Show choisir » pour laisser le choix au quiz : un quiz peut avoir un skin préféré (dans Studio, propriétés du quiz, onglet Métadata), et Quiz Show utilise alors ce skin, y compris lorsque vous ouvrez le quiz directement dans Quiz Show. Un quiz sans skin préféré utilise le skin par défaut. Un skin choisi ici dans Quiz Setup l'emporte toujours sur le skin préféré du quiz.
+
+![Choisir une skin dans la section Apparence](../assets/images/setup-skin-list.webp){ width="431" loading=lazy }
 
 !!! tip "Votre propre skin"
     Vous pouvez aussi créer votre propre skin à l'image de votre marque, avec vos propres couleurs, polices et images. Voir [Skinning](../advanced/skinning/index.md).

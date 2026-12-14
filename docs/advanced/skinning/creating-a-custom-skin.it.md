@@ -12,7 +12,7 @@ In QuizXpress Studio, passare alla scheda 'HOME', aprire il menu 'Advanced' e sc
 
 Copiare `skin.config` dalla cartella di installazione (`C:\Program Files (x86)\Game Show Crew\QuizXpress`) nella cartella dati. Copiarlo, non spostarlo.
 
-Aprire Quiz Setup, passare alla scheda 'Screens' e aprire l'elenco 'Selected skin' nella sezione 'Appearance'. Ogni skin integrato compare ora una seconda volta con il prefisso 'User.': queste voci provengono dalla propria copia.
+Aprire Quiz Setup, passare alla scheda ‘Schermate’ e aprire l'elenco ‘Seleziona Skin:’ nella sezione ‘Aspetto’. Ogni skin integrato compare ora una seconda volta con il prefisso 'User.': queste voci provengono dalla propria copia.
 
 ![Gli skin della propria copia compaiono con il prefisso User.](../../assets/images/skinning-user-skins-in-quiz-setup.webp){ loading=lazy }
 
@@ -50,7 +50,7 @@ Salvare il file.
 
 ## Passaggio 5: selezionare lo skin in Quiz Setup
 
-Riaprire Quiz Setup (legge l'elenco degli skin all'avvio), selezionare 'User.QuizXpress 2023' nell'elenco 'Selected skin' e salvare le impostazioni. D'ora in poi il quiz player usa il proprio skin. Poiché lo skin è ancora vuoto, ha esattamente lo stesso aspetto del suo genitore.
+Riaprire Quiz Setup (legge l'elenco degli skin all'avvio), selezionare 'User.QuizXpress 2023' nell'elenco ‘Seleziona Skin:’ e salvare le impostazioni. D'ora in poi il quiz player usa il proprio skin. Poiché lo skin è ancora vuoto, ha esattamente lo stesso aspetto del suo genitore.
 
 ![Selezione del proprio skin in Quiz Setup](../../assets/images/skinning-select-custom-skin.webp){ width="400" loading=lazy }
 

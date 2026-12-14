@@ -14,7 +14,7 @@ Procedere come segue per installare i buzzer Fleetwood Reply e configurare QuizX
 
 6.  Ora è possibile configurare QuizXpress per l'uso dei buzzer Reply. Avviare Quiz Setup (vedere anche [Sistemi di buzzer a scelta multipla](../setup/configuring-your-hardware-the-buzzers-tab-page.md#sistemi-di-buzzer-a-scelta-multipla)).
 
-7.  Nella pagina della scheda ‘Buzzers’ di Quiz Setup, selezionare Fleetwood Reply CRS 940/941.
+7.  Nella scheda ‘Buzzer’ di Quiz Setup, seleziona Fleetwood Reply CRS 940/941.
 
 8.  Scegliere ora il canale che il ricevitore Reply usa per ascoltare le pulsantiere Reply (buzzer). Per selezionare il canale corretto, guardare sul retro di una delle pulsantiere che verranno utilizzate — il canale su cui opera è indicato lì (nota: tutti i buzzer utilizzati devono operare su questo canale).
 

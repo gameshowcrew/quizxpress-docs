@@ -334,6 +334,7 @@ nav:
   - Troubleshooting:
     - troubleshooting/index.md
     - troubleshooting/buzzer-connection-issues.md
+    - troubleshooting/damaged-quiz-file.md
   - Tips and tricks: tips-and-tricks.md
   - Hardware installation:
     - hardware-installation/quizxpress-keypads-and-buzzers.md

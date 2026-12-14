@@ -223,14 +223,14 @@ In QuizXpress Director è ora possibile modificare gli schemi di un round di Bin
 
 ## Cartelle di Bingo cartacee
 
-Non tutto il pubblico ha un telefono in mano. Puoi stampare le cartelle di Bingo direttamente dal tuo quiz e giocare un round di Bingo interamente su carta, senza telefoni né tastierini per quel round. Le cartelle cartacee funzionano per il Bingo numerico, l'Emoji Bingo e il Trivia Bingo (compreso il Music Bingo).
+Non tutto il pubblico ha un telefono in mano. Puoi stampare le cartelle di Bingo direttamente dal tuo quiz e giocare un round di Bingo interamente su carta, senza telefoni né pulsantiere per quel round. Le cartelle cartacee funzionano per il Bingo Numerico, l'Emoji Bingo e il Trivia Bingo (compreso il Music Bingo).
 
 !!! warning "Le cartelle sono salvate nel tuo quiz"
-    Quando crei le cartelle cartacee, QuizXpress salva ogni cartella, con tutte le sue caselle e il suo numero, nel file del quiz, sulla slide Bingo. Il PDF è solo una stampa di quelle cartelle. Quando un giocatore chiama Bingo, il Director cerca il numero della cartella nel quiz in esecuzione. Le cartelle stampate funzionano quindi solo con il quiz in cui sono state create: **tieni insieme il file del quiz, il PDF e le cartelle stampate.** Vedi [Tenere insieme cartelle e quiz](#tenere-insieme-cartelle-e-quiz).
+    Quando crei le cartelle cartacee, QuizXpress salva ogni cartella, con tutte le sue caselle e il suo numero, nel file del quiz, sulla diapositiva Bingo. Il PDF è solo una stampa di quelle cartelle. Quando un giocatore dichiara Bingo, il Director cerca il numero della cartella nel quiz in esecuzione. Le cartelle stampate funzionano quindi solo con il quiz in cui sono state create: **tieni insieme il file del quiz, il PDF e le cartelle stampate.** Vedi [Tenere insieme cartelle e quiz](#tenere-insieme-cartelle-e-quiz).
 
 ### Creare le cartelle cartacee
 
-1. In Quiz Studio, fai clic destro sulle palline del Bingo nella slide Bingo del round e scegli ‘Crea Cartelle Cartacee’.
+1. In Quiz Studio, fai clic destro sulle palline del Bingo nella diapositiva Bingo del round e scegli ‘Crea Cartelle Cartacee’.
 2. Inserisci il ‘Nome del round’. Viene stampato su ogni cartella, così una pila si distingue sempre dalle cartelle di un altro round. QuizXpress ti avvisa se un altro round di Bingo del quiz ha già lo stesso nome.
 3. Imposta il ‘Numero di carte’ e le ‘Schede per pagina’: 1, 2 o 4. Con 2 o 4 cartelle per pagina, sul foglio vengono stampate le linee di taglio.
 4. In ‘Opzioni’, scegli il ‘Colore Griglia’ e il ‘Colore della cella’ adatti al tuo show, le ‘Celle Vuote per Riga’ e la ‘Dimensione Font’ delle risposte sulle cartelle del Trivia Bingo. L'anteprima nella finestra mostra una cartella di esempio mentre li modifichi.
@@ -240,7 +240,7 @@ Non tutto il pubblico ha un telefono in mano. Puoi stampare le cartelle di Bingo
 
 Ogni cartella ha una propria disposizione casuale. Le celle vuote funzionano come sul telefono: contano come già segnate.
 
-Quando un round ha cartelle cartacee, la sua slide Bingo mostra un ventaglio di cartelle dietro le palline, così distingui a colpo d'occhio un round su carta da uno sul telefono. Il pannello delle proprietà della slide Bingo mostra allora ‘Cartelle Cartacee’ (quante), ‘Seriale Cartelle’, ‘Intervallo Cartelle Stampate’ (per esempio 03-0001 ... 03-0050) e ‘Stato Cartelle Stampate’.
+Quando un round ha cartelle cartacee, la sua diapositiva Bingo mostra un ventaglio di cartelle dietro le palline, così distingui a colpo d'occhio un round su carta da uno sul telefono. Il pannello delle proprietà della diapositiva Bingo mostra allora ‘Cartelle Cartacee’ (quante), ‘Seriale Cartelle’, ‘Intervallo Cartelle Stampate’ (per esempio 03-0001 ... 03-0050) e ‘Stato Cartelle Stampate’.
 
 !!! note
     Senza una licenza Bingo puoi creare al massimo 4 cartelle cartacee, per provare.
@@ -254,7 +254,7 @@ Ogni cartella viene stampata con il nome del round e un proprio numero, per esem
 Una cartella stampata è solo un numero e una griglia. Se ha un Bingo lo decide la copia di quella cartella salvata nel quiz. Il file del quiz, il PDF e la pila di cartelle stampate vanno quindi insieme, come una serratura e le sue chiavi:
 
 - **Salva il quiz subito dopo aver creato le cartelle.** Se chiudi Studio senza salvare, le cartelle del PDF non sono salvate in nessun quiz e non potranno mai essere verificate.
-- **Gioca lo show con il file del quiz in cui hai creato le cartelle**, o con una copia salvata dopo averle create. ‘Salva con nome’, la copia del file su un altro PC e [la compressione del quiz](../other-functionality/packing-and-unpacking-a-quiz.md) portano tutti con sé le cartelle. Una copia più vecchia, precedente alla creazione delle cartelle, non le conosce: il Director segnala ‘Scheda sconosciuta’.
+- **Gioca lo show con il file del quiz in cui hai creato le cartelle**, o con una copia salvata dopo averle create. ‘Salva con nome’, la copia del file su un altro PC e [l'impacchettamento del quiz](../other-functionality/packing-and-unpacking-a-quiz.md) portano tutti con sé le cartelle. Una copia più vecchia, precedente alla creazione delle cartelle, non le conosce: il Director segnala ‘Scheda sconosciuta’.
 - **Crea le cartelle in una sola copia del quiz.** Se crei le cartelle per lo stesso round in due copie di un quiz (per esempio sul tuo portatile e sul PC dello show), entrambe ricevono lo stesso seriale. I numeri sembrano uguali, ma le cartelle sono diverse, e una cartella di una copia viene verificata con la cartella sbagliata nell'altra. Crea le cartelle una volta sola, salva e porta quel file del quiz allo show.
 - **Conserva il PDF insieme al quiz.** QuizXpress non può stampare le stesse cartelle una seconda volta: ‘Crea Cartelle Cartacee’ distribuisce sempre cartelle nuove. Il PDF è l'unico modo per ristampare una cartella persa o rovinata.
 - **Non modificare un round di Trivia Bingo dopo averne stampato le cartelle.** Modificare, aggiungere o eliminare una domanda cambia le risposte che possono comparire su una cartella, e le cartelle stampate non corrispondono più al round. ‘Stato Cartelle Stampate’ indica allora ‘Round modificato dopo la stampa delle cartelle’, il controllo delle regole ti avvisa quando salvi e il Director mostra un avviso durante lo show. In quel caso crea nuove cartelle. Le scelte di impaginazione, come i colori e le celle vuote, non contano: non cambiano ciò che un giocatore segna.
@@ -270,15 +270,15 @@ Le cartelle stanno finendo durante la serata? Fai di nuovo clic destro sulle pal
 
 Poi salva di nuovo il quiz.
 
-‘Reimposta Cartelle Cartacee’, nello stesso menu del clic destro, rimuove tutte le cartelle dal round. Il round si gioca allora di nuovo su telefoni e tastierini.
+‘Reimposta Cartelle Cartacee’, nello stesso menu del clic destro, rimuove tutte le cartelle dal round. Il round si gioca allora di nuovo su telefoni e pulsantiere.
 
 ### Giocare un round cartaceo
 
-Quando Quiz Show arriva a una slide Bingo con cartelle cartacee, il round si gioca su carta: nessuna cartella viene inviata a telefoni o tastierini, e QuizXpress Director si apre con il pannello Bingo. Le palline vengono estratte e mostrate sul grande schermo come sempre, e il Director mostra le palline giocate. Se il player del quiz si blocca, riavvia il quiz e ripristina dallo snapshot: le palline già giocate vengono ripristinate.
+Quando Quiz Show arriva a una diapositiva Bingo con cartelle cartacee, il round si gioca su carta: nessuna cartella viene inviata a telefoni o pulsantiere, e QuizXpress Director si apre con il pannello Bingo. Le palline vengono estratte e mostrate sul grande schermo come sempre, e il Director mostra le palline giocate. Se il riproduttore dei quiz si blocca, riavvia il quiz e ripristina dallo snapshot: le palline già giocate vengono ripristinate.
 
 ### Verificare una dichiarazione
 
-Quando un giocatore chiama Bingo, digita il numero stampato sulla sua cartella in ‘Scheda cartacea n.’ e fai clic su ‘Convalida scheda’. Puoi digitarlo come 03-0042, 03 0042, 030042 o 3-42; il solo numero della cartella (42) indica una cartella del round in corso.
+Quando un giocatore dichiara Bingo, digita il numero stampato sulla sua cartella in ‘Scheda cartacea n.’ e fai clic su ‘Convalida scheda’. Puoi digitarlo come 03-0042, 03 0042, 030042 o 3-42; il solo numero della cartella (42) indica una cartella del round in corso.
 
 Il Director mostra esattamente quella cartella, nei colori con cui è stata stampata e con tutte le palline estratte finora già segnate, più un chiaro ‘BINGO’ o ‘Nessun Bingo’. Finché è mostrata una cartella con un Bingo, l'estrazione è in pausa. Fai clic su ‘BINGO!’ per assegnarlo: il numero della cartella compare sul grande schermo, come il nome di un giocatore in una dichiarazione dal telefono, e il round passa allo schema successivo.
 

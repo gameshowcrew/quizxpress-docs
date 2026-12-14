@@ -9,8 +9,22 @@ Het snapshotbestand wordt verwijderd als de toepassing *normaal* wordt afgeslote
 Als u met ‘Ja’ antwoordt, laadt het systeem de snapshot opnieuw en kunt u doorgaan waar u gebleven was. Met ‘Nee’ start het systeem normaal en wordt de snapshot verwijderd. ‘Annuleren’ sluit QuizXpress Live en bewaart de snapshot, zodat u later nog kunt kiezen. Als de quiz mobiele keypads gebruikt, toont de vraag ook de pincode en de server van de sessie die wordt voortgezet. Wat er ook gebeurt, u hoeft uw publiek dus niet lastig te vallen met het opnieuw afspelen van een deel van uw quiz.
 
 !!! note
+    De herstelmodus is niet actief als u uw quiz test vanuit QuizXpress Studio (‘Test’ of ‘Test huidige vraag’): een testrun schrijft geen snapshot. Voor een echt publiek start u de quiz met ‘Start Productie’ in QuizXpress Studio, door te dubbelklikken op het .qx-bestand, of door QuizXpress Live te starten en het bestand te selecteren.
 
-    Deze herstelmodus is niet actief wanneer u uw quiz vanuit QuizXpress Studio in testmodus start. Wanneer u uw quiz voor een echt publiek draait, wordt aangeraden hem te starten door te dubbelklikken op het .qx-bestand, door Quiz Show.exe te starten en handmatig een bestand te selecteren, of door de quiz vanuit QuizXpress Studio te starten met ‘Start Productie’.
+## Zonder de vraag
+
+Twee [opdrachtregelopties](../live/command-line-options.md) veranderen dit gedrag:
+
+- `-nosnapshot` schrijft geen snapshot en zoekt er ook geen, dus de vraag wordt nooit gesteld.
+- `-suppressdialogs` stelt de vraag niet en start de quiz vanaf het begin.
+
+Een eigen skin kan de vraag ook voor u beantwoorden, met de instelling `load-snapshot` van het element `behaviour`: `Prompt` stelt de vraag (de standaard), `Restore` gaat altijd verder vanaf de snapshot en `Discard` begint altijd vanaf het begin en verwijdert de snapshot. Bijvoorbeeld:
+
+```xml
+<behaviour load-snapshot="Restore" />
+```
+
+Zie [Skinning](skinning/index.md) voor het maken van een eigen skin.
 
 ## Verdergaan op een andere computer met een USB-stick
 
@@ -32,7 +46,7 @@ Doe dit vóór het evenement:
 
 - Installeer dezelfde versie van QuizXpress en zorg dat deze [geactiveerd](../installation/licensing.md) is.
 - Kopieer het quizbestand ernaartoe. Het moet een exacte kopie zijn met **precies dezelfde bestandsnaam**, omdat de snapshot op de naam van de quiz wordt gezocht. Gebruikt uw quiz gekoppelde geluiden of video’s, kopieer die dan ook, of gebruik op beide computers een [ingepakte quiz](../studio/other-functionality/packing-and-unpacking-a-quiz.md).
-- Zet uw instellingen over met de knoppen Exporteren en Importeren in [QuizXpress Setup](../setup/index.md).
+- Zet uw instellingen over met de knoppen ‘Exporteer’ en ‘Importeer’ in [QuizXpress Setup](../setup/index.md).
 
 Op de USB-stick komt alleen de snapshot, niet de quiz zelf. U kunt natuurlijk wel een kopie van de quiz op dezelfde stick zetten.
 
@@ -57,7 +71,7 @@ Spelers met een telefoon of tablet hoeven niets te doen. De tweede computer gaat
 - Laat de quiz op de uitgevallen computer gesloten. Als u daar de oude sessie voortzet, neemt die computer de sessie over van de tweede computer.
 
 !!! note
-    Bij de lokale wifi-server gaat de sessie verloren met de computer waarop deze draaide, dus spelers moeten opnieuw deelnemen. Dat gebeurt ook als niet aan een van de bovenstaande voorwaarden is voldaan: de quiz krijgt dan een nieuwe pincode. De scores horen bij keypadnummers, en die worden opnieuw uitgedeeld in de volgorde waarin spelers deelnemen. Een speler kan daardoor de score van iemand anders krijgen. Open daarom de [weergave Teams](../live/quizxpress-director/the-teams-view.md) in QuizXpress Director en maak een foto van de namen en scores voordat u de spelers laat deelnemen. Corrigeer de scores daarna waar nodig met ‘Scores bewerken’.
+    Bij de lokale wifi-server gaat de sessie verloren met de computer waarop deze draaide, dus spelers moeten opnieuw deelnemen. Dat gebeurt ook als niet aan een van de bovenstaande voorwaarden is voldaan: de quiz krijgt dan een nieuwe pincode. De scores horen bij keypadnummers, en die worden opnieuw uitgedeeld in de volgorde waarin spelers deelnemen. Een speler kan daardoor de score van iemand anders krijgen. Open daarom de [weergave Spelers / Teams](../live/quizxpress-director/the-teams-view.md) in QuizXpress Director en maak een foto van de namen en scores voordat u de spelers laat deelnemen. Corrigeer de scores daarna waar nodig met ‘Edit Scores’.
 
 Fysieke keypads en buzzers houden hun eigen nummer, dus hun scores kloppen altijd.
 

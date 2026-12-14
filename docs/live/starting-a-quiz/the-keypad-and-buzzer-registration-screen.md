@@ -1,44 +1,54 @@
 # The keypad and buzzer registration screen
 
-The purpose of the registration screen is to find out which buzzers/keypads are participating in the quiz event. By having participants explicitly register, the software knows how many devices are present. There are three different ‘flavors’ of buzzer assignment screens:
+The registration screen finds out which keypads or buzzers take part in the quiz. Every player presses a key to register, so QuizXpress Live knows how many players there are. It needs that number to end a question as soon as everyone has answered.
 
-- Sony Buzzer Assignment screen
+There are three versions of the registration screen:
 
-- Buzzer Assignment screen for fewer than 100 participants
+- The grid, for up to 150 keypads.
+- The counter, for more than 150 keypads.
+- The Sony buzzer assignment carousel.
 
-- Buzzer Assignment screen for more than 100 teams
+Players with a phone or tablet are registered when they join; with a profile picture, it is shown on their tile.
 
-## Sony Buzzer Assignment Screen
+## The grid: up to 150 keypads
 
-When using Sony buzzers, names can be entered in the Quiz Setup program for each participant/team. Because a Sony buzzer does not have an explicit identifier, it is not possible to link a team name to a specific buzzer when defining the team names in Quiz Setup. The Buzzer Assignment screen solves this: it shows the team names one by one, and when a team sees its name appear at the front of the ‘Buzzer Assignment Carousel’, the buzzer should be pressed to register for participation in the quiz. Below you can see a screenshot of the Sony Buzzer Assignment screen.
+Each keypad has its own number, which QuizXpress Live uses to identify the player (for example keypad 1: Team 1). When up to 150 keypads are configured on the [Buzzers tab](../../setup/configuring-your-hardware-the-buzzers-tab-page.md) of Quiz Setup, a grid with all keypad numbers is shown.
+
+When a key is pressed on a keypad, a tick mark appears in the grid at its number.
+
+The button at the bottom of the screen starts the quiz. The screenshots show the screen before anyone has registered and after everybody has registered.
+
+| ![](../../assets/images/image404.webp){ loading=lazy } | ![](../../assets/images/image405.webp){ loading=lazy } |
+|---|---|
+
+## The counter: more than 150 keypads
+
+With more than 150 keypads, a grid becomes hard to read. QuizXpress Live then shows a counter with the number of registered keypads instead. The button at the bottom of the screen starts the quiz.
+
+## Sony buzzer assignment screen
+
+A Sony buzzer has no number of its own, so the team names you enter in Quiz Setup cannot be linked to a buzzer in advance. The assignment screen solves this: it shows the team names one by one in a carousel, and when a team sees its name at the front, it presses its buzzer to register.
 
 ![](../../assets/images/image403.webp){ width="605" loading=lazy }
 
-At the bottom, you see two buttons: the left one (the round arrow) resets the data so the buzzer assignment starts over; the rightmost button is the ‘start’ button, which starts the quiz.
+At the bottom are two buttons: the round arrow resets the assignment so it starts over, and the button on the right starts the quiz.
 
-## Buzzer Assignment Screen, less than 100 participants
+With ‘Anonymous Teams’ ticked on the [Teams tab](../../setup/setting-up-teams-the-teams-tab-page.md) of Quiz Setup, the Sony buzzers use the grid or the counter instead.
 
-Each Reply/QuizXpress keypad has a unique identifier, which is also used in the QuizXpress Live software to identify a participant (for example, buzzer with ID 1: Team 1). When fewer than 100 buzzers take part in the quiz (as determined by the ‘Keypads’ setting entered in Quiz Setup), a grid is shown with all buzzer identifiers.
+## Keys
 
-When a keypad key is pressed, it is registered as active in the QuizXpress Live system. A tick mark appears in the grid at the number corresponding to the ID of the buzzer pressed.
+| Key | What it does |
+|---|---|
+| Space, Enter, B or PageDown | Starts the quiz. |
+| Esc or F5 | Resets the registration, so everyone can register again. |
+| F1 | Registers all keypads configured in Quiz Setup at once, useful for testing. |
 
-Strictly speaking, it isn’t necessary for the buzzers to explicitly sign in. However, the QuizXpress Live software needs to know exactly how many teams are participating, so it can determine when all teams have answered a question and stop the countdown.
+## When the registration screen is skipped
 
-The button displayed at the bottom of the screen is the ‘start’ button, which starts the quiz. Below you can see two screenshots, one showing the screen before anyone has signed in, and one showing the state of the screen once everybody has signed in.
+The registration screen is not shown:
 
-| ![](../../assets/images/image404.webp){ loading=lazy } | ![](../../assets/images/image405.webp){ loading=lazy } |
-|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+- when ‘Automatically register all configured keypads and skip the registration screen’ is ticked on the [Advanced tab](../../setup/other-settings-the-advanced-tab-page.md#automatically-register-all-configured-keypads-and-skip-the-registration-screen) of Quiz Setup;
+- with the Keyboard and Game Port buzzer systems, which have a fixed assignment;
+- in headless mode, and with a paper-based skin.
 
-!!! note
-
-    for testing purposes, you can assign all 100 buzzers at once by pressing F1, or all buzzers configured in Quiz Setup by pressing F2.*
-
-## Buzzer Assignment Screen, more than 100 participants
-
-When more than 100 buzzers are used, a grid becomes increasingly difficult to read. This is why QuizXpress Live uses a different Buzzer Assignment screen in that case. See below for a screenshot.
-
-The button displayed at the bottom of the screen is the ‘start’ button, which starts the quiz.
-
-!!! note
-
-    no buzzer assignment screen is shown when using Keyboard or Game port type buzzers, as these systems have a fixed assignment.*
+In these cases all configured keypads are registered automatically.

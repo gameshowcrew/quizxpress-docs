@@ -1,99 +1,100 @@
 # La pestaña Galaxy
 
-La pestaña Galaxy le ofrece un control ampliado sobre sus dispositivos LED inalámbricos Galaxy conectados. Esta pestaña solo es visible cuando la compatibilidad con Galaxy está activada en Quiz Setup. Los dispositivos Galaxy existen en distintos formatos, como pulseras, esferas, cubos y linternas QuizXpress Torch.
+La pestaña Galaxy te da un control ampliado sobre tus dispositivos LED inalámbricos Galaxy conectados. Esta pestaña solo es visible cuando los dispositivos Galaxy están activados en Quiz Setup (consulta [Dispositivos inalámbricos QuizXpress Galaxy RGB](../../setup/configuring-your-hardware-the-buzzers-tab-page.md#dispositivos-inalambricos-quizxpress-galaxy-rgb)), y no en modo headless. El estado de conexión del receptor Galaxy está en la [pestaña Hardware](the-hardware-tab.md). Los dispositivos Galaxy existen en distintos formatos, como pulseras, esferas, cubos y linternas QuizXpress Torch.
 
 ![](../../assets/images/image464.webp){ width="374" loading=lazy } ![](../../assets/images/image465.webp){ width="103" loading=lazy } ![](../../assets/images/image466.webp){ width="115" loading=lazy }
 
-Durante un quiz, los dispositivos Galaxy dan información a los jugadores cambiando de color (por citar algunos ejemplos: su voto ha sido recibido, su respuesta fue correcta, su respuesta fue incorrecta, está fuera del juego).
+Durante un quiz, los dispositivos Galaxy informan a los jugadores cambiando de color (por citar algunos ejemplos: se ha recibido tu voto, tu respuesta es correcta, tu respuesta es incorrecta, estás fuera del juego).
 
-Todos estos cambios se producen automáticamente. ¡Pero con Galaxy se puede hacer mucho más! En la pestaña Galaxy de QuizXpress Director hay varias opciones para utilizar sus dispositivos Galaxy manualmente, de diferentes maneras:
+Todos estos cambios se producen automáticamente. ¡Pero con Galaxy puedes hacer mucho más! En la pestaña Galaxy de QuizXpress Director hay varias opciones para usar tus dispositivos Galaxy manualmente, de diferentes maneras:
 
-- Ajustarlos a un color fijo (por ejemplo, a juego con los colores de su evento)
+- Ponerlos en un color fijo (por ejemplo, a juego con los colores de tu evento)
 
 - Elegir a uno o más ganadores afortunados
 
-- Utilizarlos como espectáculo de luces mientras suena música
+- Usarlos como espectáculo de luces mientras suena música
 
-En la página siguiente encontrará una imagen de la pestaña Galaxy de QuizXpress Director y una explicación más detallada de las opciones.
+A continuación se explican las secciones de la pestaña Galaxy.
 
-**Sección General**
+## General
 
-- Show correct/incorrect: muestra si la respuesta dada fue correcta o incorrecta
+- ‘Mostrar correcta/incorrecta’: muestra si la respuesta dada es correcta o incorrecta
 
-- Include inactive players: los dispositivos Galaxy de los jugadores inactivos (eliminados del juego) también participan
+- ‘Incluir a los jugadores inactivos’: los dispositivos Galaxy de los jugadores inactivos (eliminados del juego) también participan
 
-- High luminosity: da más brillo a las luces (lo que implica un consumo de energía algo mayor)
+- ‘Luminosidad alta’: da más brillo a las luces (lo que supone un consumo algo mayor)
 
-- Show chosen answer: indica si la luz mostrará el color de la respuesta elegida
+- ‘Mostrar la respuesta elegida’: indica si la luz muestra el color de la respuesta elegida
 
-- ABCD color boxes: establece los colores que se muestran para las respuestas A, B, C y D
+- Colores de respuesta A a E: establece los colores que se muestran para las respuestas A, B, C, D y E. Con pulsadores o linternas Torch que admiten pulsación más rápida, las casillas son FF (el botón de pulsación más rápida) y A a D.
+- ‘Temporizador en marcha’, ‘Temporizador en pausa’, ‘El temporizador termina’: el color de los dispositivos mientras corre la cuenta atrás (para los jugadores que aún no han respondido), mientras el quiz está en pausa y cuando se acaba el tiempo.
 
-**Sección de color fijo**
+## Color fijo
 
-Aquí puede ajustar todos los dispositivos Galaxy a un color fijo. Por ejemplo, puede utilizarlo para ajustarlos a un color que combine con su evento, durante los descansos, o para crear un ambiente determinado, por ejemplo, al reproducir un vídeo.
+Aquí puedes poner todos los dispositivos Galaxy en un color fijo. Elige el color y haz clic en ‘Establecer color’. Puedes usarlo, por ejemplo, para darles un color que combine con tu evento, durante los descansos o para crear un ambiente determinado, por ejemplo al reproducir un vídeo.
 
-**Select Lucky Winner(s)**
+## Seleccionar ganador(es) afortunado(s)
 
-Con esta sección puede elegir a uno o más ganadores afortunados entre el público iluminando los dispositivos Galaxy de los ganadores. La luz de los ganadores afortunados recorre al público y se detiene, indicando quién es el ganador. Las opciones son las siguientes:
+Con esta sección puedes elegir a uno o más ganadores afortunados entre el público iluminando sus dispositivos Galaxy. La luz de los ganadores afortunados recorre el público y se detiene, indicando quién es el ganador. Las opciones son las siguientes:
 
-- Color: establece el color inicial de los dispositivos Galaxy de todos los jugadores.
+- ‘Color’: establece el color inicial de los dispositivos Galaxy de todos los jugadores.
 
-- Color Winner(s): establece el color del dispositivo o dispositivos Galaxy de los ganadores afortunados.
+- ‘Color de los ganadores’: establece el color del dispositivo o dispositivos Galaxy de los ganadores afortunados.
 
-- Number of winners: establece cuántos jugadores ganan.
+- ‘Número de ganadores’: establece cuántos jugadores ganan.
 
-- Light speed: establece la velocidad, en milisegundos, a la que la luz o luces de los ganadores afortunados recorren al público.
+- ‘Velocidad de la luz (ms)’: establece la velocidad, en milisegundos, a la que la luz o luces de los ganadores afortunados recorren el público.
 
-- Random selection: si está activada, las luces recorren al público de forma aleatoria. De lo contrario, las luces recorren los dispositivos Galaxy a partir del número 1. Nota: cuando los jugadores del público están colocados al azar, este ajuste no tiene efecto. Solo tiene efecto cuando el ajuste Random selection está desactivado y los jugadores están alineados (por ejemplo, frente a un público).
+- ‘Selección aleatoria’: si está activada, las luces recorren el público de forma aleatoria. Si no, recorren los dispositivos Galaxy a partir del número 1. Nota: cuando los jugadores del público están colocados al azar, este ajuste no tiene efecto. Solo tiene efecto cuando ‘Selección aleatoria’ está desactivada y los jugadores están en fila (por ejemplo, delante de un público).
 
-- Start button: ilumina todos los dispositivos Galaxy del público con el color inicial.
+- ‘Iniciar’: ilumina todos los dispositivos Galaxy del público con el color inicial.
 
-- Choose Lucky Winner(s): hace que la luz o luces de los ganadores afortunados recorran al público.
+- ‘Elegir ganador(es) afortunado(s)’: hace que la luz o luces de los ganadores afortunados recorran el público.
 
-- Stop Gradually: hace que las luces de los ganadores afortunados se detengan gradualmente.
+- ‘Detener gradualmente’: hace que las luces de los ganadores afortunados se detengan poco a poco.
 
-- Stop: detiene de inmediato las luces de los ganadores afortunados; los ganadores se conocen al instante.
+- ‘Detener’: detiene de inmediato las luces de los ganadores afortunados; los ganadores se conocen al instante.
 
-El cuadro Winners muestra a los ganadores afortunados para que el presentador del quiz también pueda ver los números de mando de los jugadores que han ganado (atención: no son necesariamente los mismos que los números de los dispositivos Galaxy; los jugadores pueden tener un dispositivo Galaxy con un ID distinto).
+El cuadro ‘Ganadores’ muestra a los ganadores afortunados para que el presentador del quiz también vea los números de mando de los jugadores que han ganado (atención: no son necesariamente los mismos que los números de los dispositivos Galaxy; un jugador puede tener un dispositivo Galaxy con un ID distinto).
 
-**Reverse Lucky Winner(s)**
+## Ganador(es) afortunado(s) inverso
 
-La opción Reverse Lucky Winner(s) le permite elegir a uno o más ganadores eliminando gradualmente a jugadores. Así, mientras que Lucky Winner(s) elige a uno o más ganadores entre un público, Reverse Lucky Winner(s) elimina jugadores hasta que quedan uno o más ganadores. Las opciones son las siguientes:
+La opción ‘Ganador(es) afortunado(s) inverso’ te permite elegir a uno o más ganadores eliminando jugadores poco a poco. Así, mientras que ‘Seleccionar ganador(es) afortunado(s)’ elige a uno o más ganadores entre el público, esta opción elimina jugadores hasta que quedan uno o más ganadores. Las opciones son las siguientes:
 
-- Color: establece el color inicial de los dispositivos Galaxy de todos los jugadores.
+- ‘Color’: establece el color inicial de los dispositivos Galaxy de todos los jugadores.
 
-- Dropout(s) Color: establece el color de los jugadores que han sido eliminados.
+- ‘Color de los eliminados’: establece el color de los jugadores que han sido eliminados.
 
-- Number to Drop: establece el número de jugadores que se eliminarán.
+- ‘Número de eliminados’: establece el número de jugadores que se eliminan.
 
-- Flash before Drop: aquí puede indicar si desea que los dispositivos Galaxy parpadeen antes de mostrar a los jugadores eliminados. Hay tres opciones:
+- ‘Parpadear antes de eliminar’: aquí indicas si quieres que los dispositivos Galaxy parpadeen antes de mostrar a los jugadores eliminados. Hay tres opciones:
 
-  - Current color: hace parpadear todos los dispositivos Galaxy de los jugadores restantes con el color actual
+  - ‘Color actual’: hace parpadear todos los dispositivos Galaxy de los jugadores restantes en el color actual
 
-  - Random color: hace parpadear todos los dispositivos Galaxy de los jugadores restantes con un color aleatorio (en cada destello, cada dispositivo Galaxy muestra un color aleatorio distinto).
+  - ‘Color aleatorio’: hace parpadear todos los dispositivos Galaxy de los jugadores restantes en un color aleatorio (en cada destello, cada dispositivo Galaxy muestra un color aleatorio distinto).
 
-  - Random all same color: hace parpadear todos los dispositivos Galaxy de los jugadores restantes con el mismo color aleatorio (en cada destello se muestra otro color aleatorio para todos los dispositivos Galaxy).
+  - ‘Aleatorio, todos del mismo color’: hace parpadear todos los dispositivos Galaxy de los jugadores restantes en el mismo color aleatorio (en cada destello se muestra otro color aleatorio para todos los dispositivos Galaxy).
 
-- Start button: ilumina todos los dispositivos Galaxy del público con el color inicial.
+- ‘Iniciar’: ilumina todos los dispositivos Galaxy del público con el color inicial.
 
-- Drop button: elimina el número de jugadores indicado.
+- ‘Eliminar’: elimina el número de jugadores indicado.
 
-El cuadro *Remaining* muestra los números de mando que todavía siguen en la carrera por ganar.
+El cuadro ‘Restantes’ muestra los números de mando que siguen en la carrera por ganar.
 
-**Lightshow**
+## Espectáculo de luces
 
-Con los ajustes de espectáculo de luces puede añadir una dimensión extra a la música que suena utilizando los dispositivos Galaxy como espectáculo de luces. Las opciones son las siguientes:
+Con los ajustes del espectáculo de luces puedes añadir una dimensión extra a la música que suena, usando los dispositivos Galaxy como espectáculo de luces. Las opciones son las siguientes:
 
-- Tempo (beats per minute): establece la frecuencia con la que se encienden los dispositivos
+- ‘Tempo (pulsaciones por minuto)’: establece la frecuencia con la que se encienden los dispositivos
 
-- Tap Tempo button: la mayoría de las veces no se conoce el tempo (pulsaciones por minuto) de la música que suena. Al pulsar el botón Tap Tempo al ritmo de la música varias veces, se determina el tempo y se muestra en el cuadro Tempo (beats per minute).
+- ‘Marcar el tempo’: casi nunca sabes el tempo (pulsaciones por minuto) de la música que suena. Si pulsas varias veces el botón ‘Marcar el tempo’ al ritmo de la música, se calcula el tempo y se muestra en el cuadro ‘Tempo (pulsaciones por minuto)’.
 
-- Start button: inicia el espectáculo de luces
+- ‘Iniciar’: inicia el espectáculo de luces
 
 - Hay tres opciones de color para el espectáculo de luces:
 
-  - Fixed color: hace parpadear todos los dispositivos Galaxy con el color fijo
+  - ‘Color fijo’: hace parpadear todos los dispositivos Galaxy en el color fijo
 
-  - Random color: hace parpadear todos los dispositivos Galaxy con un color aleatorio (en cada destello, cada dispositivo Galaxy muestra un color aleatorio distinto).
+  - ‘Color aleatorio’: hace parpadear todos los dispositivos Galaxy en un color aleatorio (en cada destello, cada dispositivo Galaxy muestra un color aleatorio distinto).
 
-  - Random all same color: hace parpadear todos los dispositivos Galaxy con el mismo color aleatorio (en cada destello se muestra otro color aleatorio para todos los dispositivos Galaxy).
+  - ‘Aleatorio, todos del mismo color’: hace parpadear todos los dispositivos Galaxy en el mismo color aleatorio (en cada destello se muestra otro color aleatorio para todos los dispositivos Galaxy).

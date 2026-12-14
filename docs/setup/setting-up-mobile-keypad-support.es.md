@@ -42,7 +42,7 @@ Cuando el usuario se conecta, se le presenta una pantalla de entrada de datos, c
 
 ## Servidor y prueba de conectividad
 
-Al utilizar el modo ‘Servidor remoto’, puedes seleccionar el servidor que aloja tu sesión de quiz haciendo clic en el botón ‘Configurar proxy / servidor’. El servidor predeterminado es [www.buzzerpad.com](http://www.buzzerpad.com). Este servidor está situado en el centro-sur de EE. UU. Si te encuentras en Europa, puede que prefieras cambiar a [www.buzzerpad.eu](http://www.buzzerpad.eu) para obtener una menor latencia.
+Al utilizar el modo ‘Servidor remoto’, puedes seleccionar el servidor que aloja tu sesión de quiz haciendo clic en el botón ‘Configurar proxy / servidor’. El servidor predeterminado es [www.buzzerpad.com](http://www.buzzerpad.com). Este servidor está en EE. UU. Para una menor latencia, elige [www.buzzerpad.eu](https://www.buzzerpad.eu) en Europa o [www.buzzerpad.au](https://www.buzzerpad.au) en Australia y Asia-Pacífico.
 
 En el mismo cuadro de diálogo puedes marcar ‘Conectar mediante servidor proxy’ cuando tu red solo llega a internet a través de un proxy, e introducir su URL, nombre de usuario y contraseña.
 
@@ -68,7 +68,7 @@ Añade y quita grupos con ‘Agregar grupo’ y ‘Quitar grupo’, o haz clic e
 
 ### Personalización de marca de la aplicación móvil
 
-Al jugar con la aplicación QuizXpress Smart Buzzer, haz clic en ‘Personalización de la app’ para configurar tu propia marca: los colores, la imagen de bienvenida (que se muestra mientras los jugadores esperan la primera pregunta), la imagen de fondo detrás de las preguntas y el logotipo del pie de página. ‘Exportar’ guarda una marca en un archivo e ‘Importar’ la vuelve a leer, por ejemplo en otro ordenador; ‘Restablecer’ vuelve a la marca de QuizXpress:
+Al jugar con la aplicación QuizXpress Smart Buzzer, haz clic en ‘Personalización de la app’ para configurar tu propia marca: la imagen de bienvenida (que se muestra mientras los jugadores esperan la primera pregunta), la imagen de fondo detrás de las preguntas y el logotipo del pie de página. ‘Exportar’ guarda una marca en un archivo e ‘Importar’ la vuelve a leer, por ejemplo en otro ordenador; ‘Restablecer’ vuelve a la marca de QuizXpress:
 
 ![El cuadro de diálogo de diseño de marca de la aplicación móvil](../assets/images/setup-app-branding-dialog.webp){ width="400" loading=lazy }
 

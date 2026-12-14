@@ -1,21 +1,55 @@
-# L'écran du score final
+# L’écran du score final
 
-Lorsque la dernière diapositive du quiz est terminée, il est temps d'annoncer les résultats finaux : un roulement de tambour retentit et les trois meilleures équipes sont présentées une par une.
+Lorsque la dernière diapositive est terminée, il est temps d’annoncer les résultats finaux. Le tableau des scores final utilisé se règle dans l’[onglet Tableaux d’affichage](../../setup/scoreboards-tab.md#tableau-des-scores-final) de Quiz Setup : l’écran de score final ‘Classique’ ou le ‘Scoreboard de révélation’.
+
+## Classique
+
+Un roulement de tambour retentit et les trois meilleures équipes sont présentées une par une.
 
 ![](../../assets/images/image434.webp){ loading=lazy }
 
-En bas de l'écran, plusieurs boutons vous permettent de naviguer dans la liste des scores. Vous pouvez avancer ou reculer d'un écran, ou aller directement au premier ou au dernier écran. Le bouton le plus à droite des cinq petits boutons (la flèche circulaire) permet de faire défiler automatiquement la liste toutes les quelques secondes. Le bouton avec la « croix » ferme QuizXpress Live (vous pouvez aussi survoler avec la souris le coin supérieur droit de l'écran).
+Les boutons en bas de l’écran permettent de parcourir la liste des scores : un écran en avant ou en arrière, ou directement au premier ou au dernier écran. La flèche circulaire fait défiler la liste automatiquement toutes les quelques secondes. Le bouton avec la croix ferme QuizXpress Live (vous pouvez aussi survoler avec la souris le coin supérieur droit de l’écran).
 
-Par ailleurs, lorsque QuizXpress Director est ouvert, les boutons ne sont pas visibles en bas de l'écran. Vous pouvez alors naviguer dans les scores à l'aide des boutons affichés dans Director sur le côté gauche, du clavier de l'ordinateur (espace/page précédente/page suivante) ou de la télécommande.
+Lorsque QuizXpress Director est ouvert, ces boutons ne sont pas affichés. Utilisez alors les boutons de Director, le clavier ou la télécommande.
 
-Pour créer plus de suspense, activez l'option suivante dans l'onglet Advanced de Quiz Setup :
+| Touche | Fonction |
+|---|---|
+| Espace | Suivant : affiche l’écran suivant de la liste. |
+| Page suivante / Page précédente | Un écran en avant ou en arrière. |
+| Début / Fin | Le premier ou le dernier écran. |
+| G / I | Les scores des groupes ou les scores individuels, lorsque les joueurs sont répartis en groupes. |
+
+Pour créer plus de suspense, cochez ‘Afficher les trois meilleures équipes dans l’ordre 3-2-1 en appuyant sur Suivant sur l’écran des scores finaux’ dans l’[onglet Tableaux d’affichage](../../setup/scoreboards-tab.md#tableau-des-scores-final) de Quiz Setup (disponible uniquement pour le tableau des scores Classique) :
 
 ![](../../assets/images/image435.webp){ width="341" loading=lazy }
 
-Lorsque ce paramètre est activé, aucun score n'est affiché au départ. En appuyant sur « Next » sur la télécommande, sur « Next » dans Director ou sur la barre d'espace du clavier de l'ordinateur, la troisième place est révélée en premier, puis la deuxième, puis la première, puis le reste.
+Aucun score n’est affiché au départ. Chaque appui sur ‘Next’ sur la télécommande, sur ‘Suivant (Espace)’ dans Director ou sur Espace révèle la troisième place, puis la deuxième, puis la première, puis le reste de la liste.
 
-Si un quiz comporte plusieurs groupes de personnes « Demographic » (voir [Demographic](the-quiz-screen-voting-everybody-answers.md#demographic)), l'écran du score final est légèrement différent.
+### Groupes
 
-Par défaut, les scores des groupes sont affichés. Vous pouvez basculer entre les scores des groupes et les scores individuels en appuyant sur les deux boutons les plus à gauche en bas de l'écran. Appuyez sur le bouton avec « deux têtes » pour afficher les scores des groupes. Appuyez sur le bouton avec « une personne »/« deux personnes » pour basculer entre les scores individuels et les scores des groupes.
+Lorsque les joueurs sont répartis en groupes (voir [Démographie](the-quiz-screen-voting-everybody-answers.md#demographic)), l’écran du score final affiche d’abord les scores des groupes. Basculez entre les scores des groupes et les scores individuels avec les deux boutons les plus à gauche en bas de l’écran : le bouton avec « deux têtes » affiche les scores des groupes, et le bouton avec « une personne »/« deux personnes » bascule entre les scores individuels et ceux des groupes.
 
 ![](../../assets/images/image436.webp){ loading=lazy }
+
+## Scoreboard de révélation
+
+Le Scoreboard de révélation fait monter le suspense en dévoilant le classement une place à la fois, du bas jusqu’au gagnant. Il peut défiler tout seul ou attendre votre signal à chaque place, et il peut afficher le top 3 sur un podium en plein écran. Ces choix se règlent dans l’[onglet Tableaux d’affichage](../../setup/scoreboards-tab.md#parametres-du-scoreboard-de-revelation) de Quiz Setup.
+
+| Touche | Fonction |
+|---|---|
+| Espace | Révèle la place suivante. |
+| Retour arrière | Recommence la révélation depuis le début. |
+| Entrée | Reprend le défilement automatique après un arrêt. |
+
+| | |
+|---|---|
+| ![Scoreboard de révélation : places 6 à 4](../../assets/images/revealing-scoreboard.webp){ loading=lazy } | ![Scoreboard de révélation : le top 3 en plein écran](../../assets/images/revealing-scoreboard-top3.webp){ loading=lazy } |
+
+Lorsque les joueurs sont répartis en groupes, le Scoreboard de révélation affiche d’abord les totaux des groupes. Les boutons ‘Classement par groupe’ et ‘Classement individuel’ de QuizXpress Director permettent de basculer entre les deux.
+
+## Terminer ou redémarrer automatiquement
+
+Avec les deux tableaux des scores finaux, le quiz peut se terminer ou redémarrer tout seul :
+
+- ‘Redémarrer automatiquement le quiz’ dans l’[onglet Advanced](../../setup/other-settings-the-advanced-tab-page.md#redemarrer-automatiquement-le-quiz) de Quiz Setup redémarre le quiz après le délai défini.
+- Les options de ligne de commande `-autoexit` (avec `-autorun`) et `-autorewind` ferment QuizXpress Live ou redémarrent le quiz. Voir [Options de ligne de commande](../command-line-options.md).

@@ -1,17 +1,48 @@
 # Configuración del sistema
 
-Como se ha comentado anteriormente, existen varias posibilidades con el sistema para distintos escenarios. Para obtener más información sobre cómo configurar QuizXpress para su uso con teléfonos móviles, consulte también [Configuración de la compatibilidad con mandos móviles](../../setup/setting-up-mobile-keypad-support.md).
+Los mandos móviles funcionan en uno de dos modos: a través de uno de nuestros servidores en internet (modo servidor) o en una red Wi-Fi local sin internet (modo Wi-Fi independiente). El modo y todos los demás ajustes se eligen en Quiz Setup, consulta [Configuración de la compatibilidad con mandos móviles](../../setup/setting-up-mobile-keypad-support.md).
 
-**Modo servidor**
+## Modo servidor
 
-Al utilizar el sistema en modo servidor, necesita una **conexión a internet fiable** con una velocidad aceptable. El tráfico de datos de QuizXpress no es muy elevado en comparación, por ejemplo, con una transmisión de vídeo, pero una conexión poco fiable o caídas de velocidad importantes afectarán notablemente al sistema y a la experiencia global. Por supuesto, si transmite su quiz por internet al mismo tiempo, es posible que haya requisitos adicionales para la transmisión de vídeo. Siempre es aconsejable conectar su ordenador al router mediante un cable para lograr una conexión más constante y fiable. Su público puede participar en su quiz de dos maneras: mediante el sitio web buzzerpad.com o mediante la aplicación Smart Buzzer. Consulte los capítulos siguientes para obtener más detalles. En [Configuración de la compatibilidad con mandos móviles](../../setup/setting-up-mobile-keypad-support.md) puede leer todo sobre cómo configurar el sistema para el modo servidor en Quiz Setup.
+En modo servidor, Quiz Show y los teléfonos de los jugadores se conectan a un servidor buzzerpad en internet. Los jugadores pueden unirse con un navegador o con la aplicación Smart Buzzer, consulta [Uso del mando móvil basado en web](using-the-web-based-mobile-keypad.md) y [Uso de las aplicaciones móviles de QuizXpress](using-the-mobile-apps.md).
 
-**Modo Wi-Fi independiente**
+### Elegir el servidor
 
-En una configuración Wi-Fi independiente, conecte su portátil al router mediante un cable de red. El router actúa como punto de acceso Wi-Fi local para los dispositivos móviles de sus jugadores, el dispositivo que ejecuta la aplicación de control remoto y su portátil. Vea a continuación una imagen de dicha configuración:
+Elige el servidor más cercano a ti y a tus jugadores, para obtener la mejor velocidad y para que su ventana de mantenimiento quede fuera de tu quiz. En Quiz Setup, haz clic en ‘Configurar proxy / servidor’ en la pestaña Mobile y elige el servidor en ‘Servidor que se usará:’:
+
+| Servidor | Ubicación |
+|---|---|
+| https://www.buzzerpad.com | Centro de EE. UU. (el predeterminado) |
+| https://www.buzzerpad.eu | Europa Occidental |
+| https://www.buzzerpad.au | Centro de Australia |
+
+En el mismo cuadro de diálogo, marca ‘Conectar mediante servidor proxy’ cuando tu red solo llegue a internet a través de un proxy. Los jugadores van al servidor que elegiste, y la aplicación de control remoto debe usar el mismo servidor (consulta [Aplicación de control remoto: Mobile Director](using-the-mobile-apps.md#aplicacion-de-control-remoto-mobile-director)).
+
+### Una conexión a internet fiable
+
+El modo servidor necesita una **conexión a internet fiable** con una velocidad aceptable. QuizXpress envía pocos datos en comparación, por ejemplo, con una transmisión de vídeo, pero una conexión poco fiable o caídas fuertes de velocidad afectan mucho al quiz. Si además transmites tu quiz, la transmisión de vídeo añade sus propios requisitos. Conecta tu ordenador al router con un cable para tener una conexión más constante y fiable.
+
+Antes del quiz, ejecuta la ‘Prueba de conectividad’ en Quiz Setup: muestra en un gráfico los tiempos de ping del último minuto, con el tiempo en que la conexión estuvo caída marcado en rojo (consulta [Servidor y prueba de conectividad](../../setup/setting-up-mobile-keypad-support.md#servidor-y-prueba-de-conectividad)).
+
+Cuando la conexión con el servidor se cae durante el quiz, Quiz Show muestra un pequeño aviso en la esquina inferior derecha de la pantalla, con una breve explicación y un indicador giratorio, mientras vuelve a conectarse. El mando web muestra ‘Reconexión ...’ en la parte superior y vuelve a conectarse solo.
+
+### Cuando llegan más jugadores
+
+Puedes cambiar el intervalo de dispositivos móviles mientras se juega el quiz: en QuizXpress Director, abre la pestaña Mobile, haz clic en ‘Configuración’ y después en ‘Cambiar intervalo de dispositivos’ (consulta [La pestaña Mobile](../quizxpress-director/the-mobile-tab.md#configuracion)).
+
+### Cuando falla el ordenador
+
+Si falla el ordenador que ejecuta el quiz, puedes continuar el quiz en otro ordenador a partir de la instantánea guardada en una memoria USB. En modo servidor la sesión también continúa: el PIN sigue siendo el mismo, los teléfonos siguen conectados y los jugadores conservan su puntuación. Consulta [Continuar en otro ordenador con una memoria USB](../../advanced/quizxpress-live-recovery-mode.md#jugadores-con-mandos-moviles). Esto no funciona en modo Wi-Fi independiente, donde la sesión se detiene con el ordenador que ha fallado.
+
+## Modo Wi-Fi independiente
+
+En una configuración Wi-Fi independiente, conectas tu portátil a un router con un cable de red. El router es el punto de acceso Wi-Fi local para los teléfonos de los jugadores, para tu dispositivo con la aplicación de control remoto y para tu portátil:
 
 ![](../../assets/images/image355.webp){ width="604" loading=lazy }
 
-El portátil obtiene una dirección IP del router local y no necesita ninguna conexión a internet. Un router estándar y decente admite hasta ~50 jugadores; también existen routers que gestionan más conexiones. Los teléfonos y tabletas deben conectarse al mismo router y, al iniciar la aplicación Smart Buzzer, el botón JOIN WI-FI GAME se habilita cuando el dispositivo encuentra el quiz en ejecución.
+El portátil obtiene una dirección IP del router y no necesita conexión a internet. Un router estándar y decente admite hasta unos 50 jugadores; también hay routers que gestionan más conexiones. Los teléfonos y tabletas deben conectarse al mismo router. En la aplicación Smart Buzzer, el botón ‘Join local Wifi game’ se habilita en cuanto el teléfono encuentra el quiz en ejecución. Los jugadores necesitan la aplicación para este modo: el mando web no funciona en Wi-Fi local.
 
-Tenga en cuenta que algunos paquetes antivirus incluyen cortafuegos integrados muy estrictos, y estos cortafuegos necesitan una configuración especial para permitir el tráfico de red de QuizXpress. Para añadir una excepción para QuizXpress, permita todo el tráfico del programa *qxserver.exe*, que se encuentra en la carpeta de instalación de QuizXpress. Esto no es necesario con el cortafuegos estándar de Windows.
+En una red Wi-Fi saturada, las imágenes tardan más en llegar a los teléfonos. Pon ‘Calidad de imagen’ en ‘Media’ o ‘Baja’ en la Configuración de dispositivos móviles de QuizXpress Director (pestaña Mobile, ‘Configuración’) para enviar imágenes más pequeñas, que llegan antes.
+
+!!! note
+    Algunos antivirus incluyen cortafuegos muy estrictos que necesitan una configuración especial para permitir el tráfico de red de QuizXpress. Añade una excepción que permita todo el tráfico del programa *qxserver.exe* de la carpeta de instalación de QuizXpress. Con el cortafuegos estándar de Windows esto no es necesario.

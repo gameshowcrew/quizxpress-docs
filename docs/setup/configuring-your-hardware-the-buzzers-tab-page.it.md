@@ -84,7 +84,7 @@ I buzzer Torch possono:
 
 - essere usati per estrarre qualcuno dal pubblico o scegliere un fortunato vincitore (o più vincitori)
 
-In pratica, le torce sono un dispositivo Galaxy (vedere [Dispositivi wireless QuizXpress Galaxy RGB](#dispositivi-wireless-quizxpress-galaxy-rgb)) e un buzzer in uno. È possibile configurare varie opzioni per le Torce nella scheda Galaxy di QuizXpress Director (vedere [La scheda Galaxy](../live/quizxpress-director/the-galaxy-tab.md)).
+In pratica, le torce sono un dispositivo Galaxy (vedere [Dispositivi wireless QuizXpress Galaxy RGB](#quizxpress-wireless-galaxy-rgb-devices)) e un buzzer in uno. È possibile configurare varie opzioni per le Torce nella scheda Galaxy di QuizXpress Director (vedere [La scheda Galaxy](../live/quizxpress-director/the-galaxy-tab.md)).
 
 ### Buzzer Fleetwood Reply Systems
 
@@ -158,7 +158,9 @@ QuizXpress supporta anche i dispositivi standard con game port (joystick o altri
 | ![](../assets/images/image317.webp){ width="182" loading=lazy } | Oltre ai sistemi di buzzer descritti sopra, è possibile usare anche la tastiera per prenotarsi. I tasti 1, 2, 3, 4, 5, 6, 7, 8, 9 e 0 corrispondono a 10 buzzer che possono partecipare. Quando non sono disponibili buzzer, usare la tastiera è una buona alternativa. Questa opzione può essere utilizzata anche per altri dispositivi buzzer che inviano sequenze di tasti all'applicazione. |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 
-## Dispositivi wireless QuizXpress Galaxy RGB
+<a id="quizxpress-wireless-scoreboards"></a>
+
+## Dispositivi wireless QuizXpress Galaxy RGB { #quizxpress-wireless-galaxy-rgb-devices }
 
 | ![](../assets/images/image318.webp){ width="133" loading=lazy }![](../assets/images/image319.webp){ width="122" loading=lazy }![](../assets/images/image320.webp){ width="115" loading=lazy }![](../assets/images/image321.webp){ width="118" loading=lazy } | I dispositivi Galaxy RGB (braccialetti ricaricabili o lampadine da tavolo chiamate Spheres) sono completamente integrati con QuizXpress e migliorano l'esperienza complessiva del game show. Quando sono abilitati, QuizXpress fornisce un riscontro ai giocatori, ad esempio se la loro risposta è stata ricevuta dal sistema, se l'ultima risposta era corretta o errata e se sono ancora in gioco durante un last-man-standing, ecc. Per abilitare il supporto Galaxy, collegare il ricevitore Galaxy aggiuntivo a una porta USB del PC e selezionare la casella «Enable Galaxy devices» in Quiz Setup. |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

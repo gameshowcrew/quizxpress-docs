@@ -1,53 +1,64 @@
-# De weergave Teams
+# De weergave Spelers / Teams
 
-De weergave ‘Teams’ geeft een overzicht van alle spelers/teams die momenteel actief zijn in het systeem. U ziet hun naam, de (optionele) groep waarin ze zitten, het toegewezen keypad, de score, de laatst geregistreerde response en de totale antwoordtijd (teams worden gerangschikt op score; bij gelijke scores wordt de totale tijd over alle vragen meegewogen), en ook of een speler is ingeschakeld.
+Het tabblad ‘Spelers / Teams’ geeft een overzicht van alle spelers/teams die momenteel actief zijn in het systeem. U ziet hun naam, de (optionele) groep waarin ze zitten, het toegewezen keypad, de score, het laatste antwoord, de totale antwoordtijd en of een speler is ingeschakeld. Spelers worden gerangschikt op score; bij gelijke scores beslist de totale tijd over alle vragen. Klik op een kolomkop om op die kolom te sorteren.
 
 ![](../../assets/images/image443.webp){ width="592" loading=lazy }
 
-Met de werkbalk kunt u de volgende acties uitvoeren:
+Twee kolommen verschijnen alleen wanneer ze worden gebruikt:
 
-- Een speler **uitschakelen/inschakelen**
+- **Avatar** – de profielfoto die een speler op een mobiele buzzer of webbuzzer heeft gekozen. Wijs een foto aan om hem groter te zien, met daaronder een knop ‘Avatar afwijzen’.
+- **Ticket** – het ticket van elke speler, wanneer u voor de sessie [tickets verkoopt](../using-mobile-keypads/making-money-by-selling-tickets.md).
 
-- **Andere spelers uitsluiten – alle andere spelers uitschakelen behalve de geselecteerde speler(s).**
+## Een speler zoeken
 
-- **De gegevens van een speler bewerken: toont een venster waarin u teamnaam, groep (indien van toepassing), keypad en score kunt wijzigen. Dubbelklikken op de lijst toont hetzelfde formulier:**
+Gebruik bij veel spelers de zoekvelden boven de lijst: ‘Spelers zoeken…’ filtert op naam, ‘Groepen zoeken…’ op groep. Typ een deel van de tekst; hoofdletters en kleine letters maken niet uit. Voor meer controle typt u een reguliere expressie tussen schuine strepen: `/^[^0-9]*$/` vindt bijvoorbeeld namen zonder cijfer. Zolang er een filter actief is, toont de balk hoeveel spelers er worden getoond, bijvoorbeeld ‘3 van 20’. Druk op Esc of klik op de wisknop om weer alle spelers te tonen.
 
-> ![](../../assets/images/image444.webp){ width="355" loading=lazy }
+## Werkbalk
 
-- **Een nieuwe speler/nieuw team toevoegen tijdens een quiz: toont hetzelfde venster als bij het bewerken van een team/speler. Een speler toevoegen kan handig zijn als er een nieuwe speler moet worden toegevoegd terwijl de quizshow al bezig is. Als het toegewezen keypad buiten het bereik valt van de huidige configuratie van de ontvanger (u kunt bijvoorbeeld keypad 105 niet toevoegen als uw keypadconfiguratie “1-100” aangeeft), wordt het keypad aan de configuratie toegevoegd en wordt de ontvanger opnieuw geïnitialiseerd.**
+- **Vernieuwen** – de lijst opnieuw laden.
+- **Uitschakelen** / **Inschakelen** – de geselecteerde speler(s) uitschakelen of inschakelen. Een uitgeschakelde speler kan niet antwoorden, maar blijft in de scoreoverzichten staan.
+- **Sluit andere spelers uit** – alle andere spelers uitschakelen, zodat alleen de geselecteerde speler(s) kunnen antwoorden.
+- **Bewerken** – de geselecteerde speler bewerken in het venster ‘Bewerk speler gegevens’ (zie hieronder). Dubbelklikken op een speler doet hetzelfde. Met meerdere spelers geselecteerd opent het ‘Bewerk teams/spelers’ (zie hieronder).
+- **Team toevoegen** – tijdens de quiz een nieuwe speler/een nieuw team toevoegen, in hetzelfde venster. Dit is handig wanneer er een nieuwe speler bijkomt terwijl de quizshow al bezig is. Valt het keypad buiten het bereik van de huidige configuratie van de ontvanger (bijvoorbeeld keypad 105 terwijl uw keypadconfiguratie ‘1-100’ is), dan biedt Director aan het bereik uit te breiden; de ontvanger start dan opnieuw.
+- **Team verwijderen** – de geselecteerde speler/het geselecteerde team verwijderen. Anders dan bij uitschakelen verdwijnt de speler hiermee definitief: hij wordt niet meer getoond in de scoreoverzichten.
+- **Laatste vraag ongedaan maken** – de scorewijzigingen van de laatste vraag ongedaan maken, bijvoorbeeld wanneer de quiz een fout bevat.
+- **Edit Scores** – de scores van alle spelers bewerken in een tabel:
 
-- **Team verwijderen: verwijdert een speler/team. In tegenstelling tot het uitschakelen/inschakelen van teams verwijdert dit het team permanent — het wordt niet meer getoond in scoreoverzichten.**
+    ![](../../assets/images/image446.webp){ width="229" loading=lazy }
 
-- **Bingokaart tonen: bij het spelen van een Bingo-ronde kunt u de Bingo-kaart van de geselecteerde speler opvragen. De gespeelde cellen zijn groen gemarkeerd. U kunt de door de speler gemarkeerde cellen niet zien.**
+- **Reset scores** – alle scores en de totale antwoordtijd terugzetten op 0.
+- **Importeren** – de spelers, hun scores en eventueel hun keypads importeren uit een eerdere sessie. Alleen beschikbaar op het welkomstscherm. Na het importeren wordt het registratiescherm voor keypads overgeslagen.
+- **Bingokaart tonen** – tijdens een Bingoronde de Bingokaart van de geselecteerde speler tonen. De gespeelde cellen zijn groen gemarkeerd; welke cellen de speler heeft aangekruist, kunt u niet zien.
 
-> ![](../../assets/images/image445.webp){ width="201" loading=lazy }
+    ![](../../assets/images/image445.webp){ width="201" loading=lazy }
 
-- **De scorewijzigingen van de laatste vraag ongedaan maken. Dit kan helpen om punten terug te draaien als de quiz bijvoorbeeld een fout bevat.**
+## Een speler bewerken
 
-- **Scores resetten**: zet alle scores en de totale antwoordtijd terug op 0.
+Het venster ‘Bewerk speler gegevens’ bevat de ‘Naam’, ‘Groep’, ‘Keypad’ en ‘Score’ van de speler, de nummers bij ‘Galaxy nummer’ en ‘Scorebord’ (alleen beschikbaar wanneer Galaxy-apparaten of draadloze scoreborden zijn ingeschakeld), en ‘Opmerkingen’ (de notities die in Quiz Setup voor het team zijn ingevoerd). Het keypad van een mobiele speler kunt u niet wijzigen.
 
-- **Scores bewerken: de scores van alle teams eenvoudig bewerken in een tabel**
+![](../../assets/images/image444.webp){ width="355" loading=lazy }
 
-![](../../assets/images/image446.webp){ width="229" loading=lazy }
+## Meerdere spelers tegelijk bewerken
 
-- **Importeren**: de resultaten (punten en keypadtoewijzing) van een eerdere quiz importeren.
+Selecteer meerdere spelers met Shift+klik en/of Ctrl+klik en klik dan op ‘Bewerken’ om ‘Bewerk teams/spelers’ te openen:
 
-- **Punten toevoegen/aftrekken voor meerdere teams, of teams dynamisch groeperen. Selecteer meerdere rijen met Shift en/of Ctrl+klik, en klik dan op de knop Bewerken in de werkbalk om het volgende formulier te openen:**
+![](../../assets/images/image447.webp){ width="478" loading=lazy }
 
-> ![](../../assets/images/image447.webp){ width="478" loading=lazy }
->
-> Voer een groepsnaam in (of selecteer een bestaande groep in de lijst) of wijzig het veld Score-toevoeging om de punten van alle geselecteerde teams aan te passen.
->
-> Wanneer u met de rechtermuisknop klikt, ziet u een contextmenu met een deel van de hierboven getoonde knoppen, samen met enkele andere functies, zoals:
+Voer een groepsnaam in (of selecteer een bestaande groep in de lijst) om de geselecteerde spelers in een groep te zetten, of vul ‘Score vehogen’ in om bij al deze spelers punten op te tellen of af te trekken.
 
-- Eenvoudig punten toevoegen of aftrekken (bijvoorbeeld handig voor activiteiten buiten de quiz). De opties voor punten toevoegen en punten aftrekken hebben elk een submenu met vooraf ingestelde waarden. Wanneer u een van de vooraf ingestelde waarden kiest, worden de opties Toevoegen en Aftrekken in het menu vervangen door die waarde, als snelkoppeling voor toekomstige wijzigingen.
+## Contextmenu
 
-- De optie punten toevoegen en animeren toont een groot groen vinkje midden op het scherm. Aftrekken en animeren toont een groot rood kruis midden op het scherm.
+Klik met de rechtermuisknop op een speler voor deze opdrachten:
 
-- Met de optie Stem kunt u een stem voor een speler invoeren (bijvoorbeeld handig om te testen)
-
-- Als u zin heeft in wat plezier, kunt u AI een speler publiekelijk laten ‘roasten’ nadat die een fout antwoord heeft gegeven. U kunt kiezen voor een milde of een gemene roast (het ‘gemeenst’ wat een AI kan). Bij het genereren wordt rekening gehouden met de gestelde vraag, de naam van de speler en het gegeven foute antwoord, en de tekst wordt voorgelezen met een door AI gegenereerde stem.
+- **Inschakelen**, **Uitschakelen**, **Andere uitschakelen**, **Alles inschakelen** (schakelt alle spelers in).
+- **Bewerken**, **Verwijderen**.
+- **Punten toevoegen** / **Punten aftrekken** – elk met een submenu van vooraf ingestelde waarden (1, 2, 5, 10, 25, 50, 100), handig voor activiteiten buiten de quiz. Heeft u een waarde gebruikt, dan wordt die als snelkoppeling ook direct bovenaan het menu aangeboden (bijvoorbeeld ‘5 punten toevoegen’).
+- **Punten toevoegen & animeren** / **Punten aftrekken & animeren** – hetzelfde, met een groot groen vinkje of een groot rood kruis midden op het quizscherm.
+- **Stem** – terwijl een meerkeuzevraag aftelt: een antwoord voor de speler invoeren, bijvoorbeeld om te testen.
+- **Buzz-in!**, **Buzz & Correct**, **Buzz & Onjuist** – terwijl een open vraag (snelste drukker) aftelt: de speler laten buzzen, en het antwoord eventueel meteen beoordelen.
+- **Aardige AI Roast** / **Gemene AI Roast** – heeft u zin in wat plezier, laat AI een speler dan publiekelijk ‘roasten’ nadat die een fout antwoord heeft gegeven, mild of zo gemeen als een AI maar kan zijn. De roast houdt rekening met de vraag, de naam van de speler en het foute antwoord, en wordt voorgelezen met een door AI gegenereerde stem.
+- **Avatar afwijzen** – de profielfoto van de speler verwijderen. De speler kan een nieuwe kiezen.
+- **Avatar blokkeren** – de profielfoto verwijderen en nieuwe foto’s van deze speler negeren.
 
 !!! note
-
-    deze optie vereist 5 AI-credits (verkrijgbaar in onze shop) en een werkende internetverbinding.*
+    De AI-roast vereist 5 AI-credits (verkrijgbaar in onze shop) en een werkende internetverbinding.

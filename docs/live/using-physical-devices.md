@@ -6,65 +6,79 @@ A full-blown QuizXpress system setup with hardware might look as follows:
 
 In this setup, all QuizXpress-supported hardware elements are used: keypads/buzzers, Galaxy wristbands, and scoreboards. As you can see, a separate receiver is used for each type of device.
 
-Before describing the software in full detail, let's first look at the supported buzzer types and how to use them.
+Which buzzer system you use, and the numbers of the keypads taking part, is set on the [Buzzers tab](../setup/configuring-your-hardware-the-buzzers-tab-page.md) of Quiz Setup. To check that every keypad or buzzer works, and to check the batteries of the QuizXpress dome buzzers, use [Buzzer Test](../setup/testing-your-buzzer-setup.md).
 
 ## Using the QuizXpress keypads, buzzers and buzzer poles
 
-Both QuizXpress keypad types, the regular and the Plus keypad, have six buttons and a fastest-finger button. When a question is presented, pressing one of the buttons lights up the red transmission indicator light on the top right-hand side of the keypad, meaning it is sending its choice to the wireless receiver attached to the computer running QuizXpress Live. While the red light on the keypad keeps lighting up, the keypad is trying to send the choice to the receiver. When the top left-hand green light flashes, the signal was successfully processed. If the transmission was unsuccessful, the red LED flashes a few times.
+Both QuizXpress keypad types, the regular and the Plus keypad, have six buttons and a fastest-finger button. When a question is presented, pressing one of the buttons lights up the red transmission indicator light on the top right-hand side of the keypad, meaning it is sending its choice to the wireless receiver attached to the computer running QuizXpress Live. While the red light keeps lighting up, the keypad is trying to send the choice to the receiver. When the top left-hand green light flashes, the signal was successfully processed. If the transmission was unsuccessful, the red LED flashes a few times.
 
-The QuizXpress keypads are paired with a single receiver, and each receiver has a unique serial number (so if you want to order a backup receiver, be sure to provide the serial number). QuizXpress comes with a handy tool for *pairing* a keypad to the connected receiver and assigning it a number. The *QuizXpress Device Programmer* tool can be found in the QuizXpress entry in the Windows Start menu, or under the *Tools* menu in QuizXpress Studio.
+### The QuizXpress Device Programmer
+
+The QuizXpress keypads are paired with a single receiver, and each receiver has a unique serial number (so if you want to order a backup receiver, be sure to provide the serial number). The QuizXpress Device Programmer pairs a keypad with the connected receiver and gives it a number. You find it in the Windows Start menu as ‘QuizXpress Device Programmer’, and in QuizXpress Studio under ‘External’ in the ‘Tools’ group of the ‘Home’ tab.
 
 | ![](../assets/images/image350.webp){ width="287" loading=lazy } | ![](../assets/images/image351.webp){ width="288" loading=lazy } |
-|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+|---|---|
 
-To start programming any QuizXpress keypad or buzzer, connect the receiver to the computer and choose the receiver type in the receiver dropdown box. Enter the range of keypads you're going to program and press Connect. A green checkmark should appear to indicate the connection to the receiver was successful.
+To start, connect the receiver to the computer and choose the receiver type in the receiver dropdown box (for example ‘Basic Receiver’, ‘Plus Receiver’, ‘Buzzer Receiver’ or ‘Torch Receiver’). Enter the range of numbers you are going to program and press ‘Connect’. A green checkmark appears when the connection to the receiver was successful.
 
-The programmer tool lets you program the number (id) of a single keypad, or semi-automatically for a whole set of keypads (you still have to press the ‘hand’ and ‘B’ buttons on each keypad). To program a single keypad, set the required number in the ‘Keypad to set’ field, click ‘Set’, and within 4 seconds press both the ‘hand’ and ‘B’ buttons on the keypad (see picture on the right).
+The name of the button that programs a device depends on the receiver type: ‘Set Keypad’, ‘Set Buzzer’ or ‘Set Torch’.
 
-Keypads have a unique association with the receiver and first need to be paired with it. When setting a keypad's id, the keypad is also immediately paired with the connected receiver. To pair the QuizXpress remote control, press the ‘Set’ button on the programmer tool and press the Power and Up buttons on the remote at the same time.
+### Keypads and the remote control
 
-To program the QuizXpress buzzers, click the ‘Set Buzzer’ button on the programmer tool. The yellow light on the receiver then lights up. Now press the B button and the big button together. Keep the big button pressed until it flashes. Once it flashes, wait until the yellow light goes off, then press the buzzer. The buzzer's number will now appear in the programmer tool.
+You can program the number (id) of a single keypad, or semi-automatically for a whole set of keypads (you still have to press the ‘hand’ and ‘B’ buttons on each keypad). To program a single keypad, enter the number in the ‘Keypad to set’ field, click ‘Set Keypad’, and within 4 seconds press both the ‘hand’ and ‘B’ buttons on the keypad (see the picture on the right).
 
-To program the QuizXpress Galaxy RGB buzzers, follow the same steps as for the buzzers above, but instead of pressing B and the big button, press C and the big button until the buzzer flashes.
+Setting a keypad's number also pairs the keypad with the connected receiver.
 
-The Sparkle buzzer poles, as well as the Luminous buzzer table, can also be programmed. They use the same receiver as the QuizXpress buzzers.
+To pair the QuizXpress remote control, click ‘Set Remote’ and press the Power and Up buttons on the remote at the same time.
 
-To program the Sparkle buzzer poles:
+### Buzzers
 
-- Switch off the buzzer.
+To program the QuizXpress buzzers, click ‘Set Buzzer’. The yellow light on the receiver lights up. Now press the B button and the big button together, and keep the big button pressed until it flashes. Once it flashes, wait until the yellow light goes off, then press the buzzer. The buzzer's number now appears in the programmer.
 
-- Press the ‘Set Buzzer’ button in the QuizXpress Device Programmer.
+To program the QuizXpress Galaxy RGB buzzers, follow the same steps, but press C and the big button instead of B and the big button, until the buzzer flashes.
 
-- Now press the buzzer button on the Sparkle and turn the Sparkle on again.
+The buzzers make a sound of their own. To hear only the sounds from the computer, see ‘Disable sound on buzzers (hardware)’ on the [Sound tab](../setup/configuring-sounds-the-sounds-tab-page.md) of Quiz Setup. The lights of the Galaxy RGB buzzers and the Torches are controlled from the [Galaxy tab](quizxpress-director/the-galaxy-tab.md) of QuizXpress Director.
 
-- It will now flash, indicating it is programmed to the ID indicated in the programmer application.
+### Torches
 
-To program the Luminous quiz tables:
+To program the QuizXpress Torches, choose ‘Torch Receiver’, enter the number in the ‘Torch to set’ field and click ‘Set Torch’.
 
-- ![](../assets/images/image352.webp){ width="106" loading=lazy }Switch off the Luminous.
+### Sparkle buzzer poles and the Luminous quiz table
 
-- Press the ‘Set Buzzer’ button in the QuizXpress Device Programmer.
+The Sparkle buzzer poles and the Luminous quiz table use the same receiver as the QuizXpress buzzers.
 
-- Now press the small black button next to the On/Off button on the Luminous and turn the Luminous on again.
+To program a Sparkle buzzer pole:
 
-- It will now flash, indicating it is programmed to the ID indicated in the programmer tool.
+1. Switch off the buzzer.
+2. Click ‘Set Buzzer’ in the Device Programmer.
+3. Press the buzzer button on the Sparkle and switch the Sparkle on again.
+4. It flashes, to show it is programmed with the number shown in the programmer.
+
+![](../assets/images/image352.webp){ width="106" loading=lazy }
+
+To program a Luminous quiz table:
+
+1. Switch off the Luminous.
+2. Click ‘Set Buzzer’ in the Device Programmer.
+3. Press the small black button next to the On/Off button on the Luminous and switch the Luminous on again.
+4. It flashes, to show it is programmed with the number shown in the programmer.
 
 ## Using the Fleetwood Reply Systems keypads
 
-| ![](../assets/images/image353.webp){ width="193" loading=lazy } | Fleetwood Reply Mini keypads have five buttons. When a question is shown, pressing one of the buttons lights up the transmission indicator light at the top of the keypad, meaning it is sending its choice to the wireless receiver attached to the computer running Quiz Show. When the light on the keypad turns red, this means the response has not been received by the wireless receiver, and the participant should try submitting their answer again. When the light turns green, the signal has been successfully processed. |
-|---------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](../assets/images/image353.webp){ width="193" loading=lazy } | Fleetwood Reply Mini keypads have five buttons. When a question is shown, pressing one of the buttons lights up the transmission indicator light at the top of the keypad, meaning it is sending its choice to the wireless receiver attached to the computer running QuizXpress Live. When the light turns red, the response has not been received, and the participant should try again. When the light turns green, the signal has been successfully processed. |
+|---|---|
 
-## Using the Sony Buzzers
+## Using the Sony buzzers
 
-Sony BuzzTM buzzers come in two flavors: wired and wireless. They have four colored buttons, representing multiple-choice answers A (blue), B (orange), C (green), and D (yellow), and one big red button. The red button can light up.
+Sony Buzz!™ buzzers come in two flavors: wired and wireless. They have four colored buttons, for the multiple-choice answers A (blue), B (orange), C (green) and D (yellow), and one big red button that can light up.
 
-Within Quiz Show, the multiple-choice answers have the same color as the four colored multiple-choice buttons on the buzzer.
+In QuizXpress Live, the multiple-choice answers have the same colors as the four buttons on the buzzer.
 
-| ![](../assets/images/image354.webp){ width="65" loading=lazy } | Once a question is shown in QuizXpress Live, the red buttons of all buzzers (except for the buzzers of players already dismissed from the game) light up, meaning the buzzers are awaiting input. |
-|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![](../assets/images/image354.webp){ width="65" loading=lazy } | Once a question is shown in QuizXpress Live, the red buttons of all buzzers light up (except those of players already dismissed from the game), meaning the buzzers are waiting for input. |
+|---|---|
 
-When a question is multiple-choice (either fastest finger or voting; see [Running the show with QuizXpress Live](index.md)), a player needs to press one of the multiple-choice buttons to answer. When a question is ‘open’ (which implies it is always fastest finger), the red button needs to be pressed to answer.
+On a multiple-choice question, either [voting](starting-a-quiz/the-quiz-screen-voting-everybody-answers.md) or [fastest finger](starting-a-quiz/the-quiz-screen-voting-everybody-answers.md#fastest-finger), a player presses one of the colored buttons to answer. On an open question (which is always fastest finger), the red button must be pressed to answer.
 
-When a question is ‘fastest finger’ and a player is the fastest to press, the red light starts blinking. If the question was an ‘open question’, the player tells their answer to the quizmaster, who judges it. If the question was multiple-choice, the player has already given their answer by pressing one of the four multiple-choice buttons; in this case, Quiz Show automatically judges the answer and adds or subtracts points.
+On a fastest-finger question, the red light of the player who pressed first starts blinking. On an open question, the player tells their answer to the quizmaster, who judges it. On a multiple-choice question, the player has already answered with one of the colored buttons, and QuizXpress Live judges the answer and adds or subtracts points.
 
-If the answer was wrong, the countdown continues. The player who answered incorrectly can no longer participate in answering the current question, so their buzzer will not light up until the next question is shown.
+If the answer was wrong, the countdown continues. The player who answered incorrectly can no longer answer the current question, so their buzzer does not light up until the next question is shown.

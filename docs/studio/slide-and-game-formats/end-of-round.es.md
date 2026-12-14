@@ -14,4 +14,4 @@ Aquí puede establecer varias acciones automáticas que se producirán cuando ap
 
 ![](../../assets/images/image59.webp){ width="194" loading=lazy }
 
-Consulte también [Fin de ronda](../../live/starting-a-quiz/the-quiz-screen-voting-everybody-answers.md#end-of-round) para más información sobre las diapositivas de fin de ronda
+Consulte también [Fin de ronda](../../live/starting-a-quiz/the-quiz-screen-voting-everybody-answers.md#fin-de-ronda) para más información sobre las diapositivas de fin de ronda

@@ -1,197 +1,180 @@
 # Uso de las aplicaciones móviles de QuizXpress
 
-QuizXpress Mobile también ofrece dos aplicaciones, ambas disponibles para Android e iOS.
+QuizXpress Mobile tiene dos aplicaciones, ambas disponibles para Android e iOS:
 
-**QuizXpress Smart Buzzer**
-
-Esta es la aplicación que utilizan los jugadores del quiz. Antes de iniciar su primer quiz, indique a sus jugadores que descarguen la aplicación gratuita QuizXpress Smart Buzzer desde la tienda de aplicaciones de su teléfono. Basta con buscar *QuizXpress Smart Buzzer*, instalarla y ya pueden jugar.
+- **QuizXpress Smart Buzzer**, la aplicación para los jugadores. Antes de tu primer quiz, pide a tus jugadores que instalen la aplicación gratuita desde la tienda de aplicaciones de su teléfono: buscan *QuizXpress Smart Buzzer*, la instalan y ya pueden jugar.
+- **QuizXpress Director**, la aplicación para el presentador. Con ella controlas el quiz (mostrar la siguiente pregunta, revelar la respuesta, mostrar puntuaciones intermedias o gráficos), gestionas los equipos (cambiar puntuaciones o nombres de equipo), inicias minijuegos, reproduces sonidos desde un panel de sonidos y mucho más.
 
 ![](../../assets/images/image366.webp){ width="226" loading=lazy }
 
-**Aplicación QuizXpress Director**
-
-Para el anfitrión/presentador del quiz, disponemos de una aplicación independiente llamada *QuizXpress Director*. Esta aplicación permite al anfitrión controlar el quiz (mostrar la siguiente pregunta, revelar la respuesta, mostrar puntuaciones intermedias o gráficos), gestionar equipos (cambiar puntuaciones o nombres de equipo), iniciar minijuegos, reproducir sonidos mediante un soundboard y hacer muchas otras cosas.
-
-Las siguientes secciones describen las aplicaciones con más detalle.
-
 ## Aplicación QuizXpress Smart Buzzer
 
-Al iniciar la aplicación, los jugadores ven la opción de unirse a una partida por Wi-Fi local o mediante PIN.
+Al iniciar la aplicación, los jugadores introducen su nombre y eligen cómo unirse a la partida:
 
 ![](../../assets/images/image367.webp){ width="177" loading=lazy }
 
-Cuando la partida se ejecuta con un router Wi-Fi conectado al ordenador, el botón ‘Join local Wi-Fi game’ está habilitado. Al tocar el botón, se establece la conexión con el quiz que se ejecuta en el Wi-Fi local.
+- ‘Join game with PIN’: para un quiz por internet. Los jugadores introducen el PIN que Quiz Show muestra en pantalla.
+- ‘Join local Wifi game’: para un quiz en una red Wi-Fi local (consulta [Modo Wi-Fi independiente](setting-up-the-system.md#modo-wi-fi-independiente)). El botón se habilita en cuanto el teléfono encuentra el quiz en ejecución en la red Wi-Fi a la que está conectado.
+- ‘Join by QR scan’: los jugadores escanean el código QR que Quiz Show muestra en pantalla.
 
-Cuando se juega sin un router Wi-Fi y, por tanto, se conecta de forma remota a través de internet, el quiz player muestra un código PIN en pantalla. Los jugadores pueden introducir este código PIN pulsando ‘Join game with PIN’.
+Cuando los jugadores se han unido, la aplicación muestra la imagen de bienvenida de tu personalización (consulta [Personalización de marca de la aplicación móvil](../../setup/setting-up-mobile-keypad-support.md#personalizacion-de-marca-de-la-aplicacion-movil)).
 
-Una vez iniciada la sesión, se muestra la pantalla de bienvenida configurada en la sección Branding de los ajustes (consulte [Configuración de la compatibilidad con mandos móviles](../../setup/setting-up-mobile-keypad-support.md)).
+Si definiste una carpeta de sintonías en Quiz Setup, los jugadores ven una lista de todos los fragmentos de sonido que contiene y cada jugador elige una sintonía. Quiz Show la reproduce:
 
-Si ha configurado jingles definiendo la carpeta Jingles en los ajustes, se mostrará a los jugadores una lista de todos los fragmentos de sonido disponibles. Cada jugador puede elegir un jingle que se utilizará durante la partida en las siguientes situaciones:
+- con los puntos de bonificación: la sintonía del jugador que dio primero la respuesta correcta, cuando se muestra la pantalla de puntos de bonificación;
+- en una pregunta de fastest finger: la sintonía del jugador que pulsó primero, mientras su nombre aparece en pantalla;
+- con las puntuaciones intermedias: la sintonía del jugador que va primero, cuando se muestra la clasificación.
 
-- Puntos de bonificación: el sonido del jugador que fue el primero en dar la respuesta correcta se reproduce cuando se muestra la pantalla de puntos de bonificación.
+!!! note
+    Como presentador, puedes dejar que un jugador elija una sintonía en cualquier momento con ‘Seleccionar sintonía’ en la pestaña Mobile de QuizXpress Director.
 
-- Fastest finger: se reproduce el sonido del jugador que pulsó primero, y el nombre del jugador aparece en pantalla en el quiz player.
+### Tipos de pregunta
 
-- Resúmenes de puntuación intermedios: el sonido del jugador que ocupa el primer puesto se reproduce al mostrar la clasificación.
+El Smart Buzzer admite una variedad de tipos de pregunta:
 
-> Como presentador del quiz, siempre puede activar manualmente la selección de jingle para un dispositivo concreto en la pestaña Mobile de Director.
-
-A la izquierda se ve un ejemplo de pregunta de tipo ‘first letter’.
-
-En pantalla se ven varios elementos:
-
-- En la parte superior izquierda se ve el número asignado a su pulsador móvil.
-
-- En la parte superior derecha se muestra el nombre del jugador.
-
-- La barra superior contiene:
-
-  - El índice de la pregunta actual (en este caso, la primera de 21)
-
-  - Un trofeo con el número de puntos que se pueden ganar. Si los puntos disminuyen con el tiempo, se reflejará aquí. Es un valor aproximado.
-
-  - Un reloj con cuenta atrás que muestra los segundos restantes. Durante los últimos 5 segundos, el reloj parpadea para indicar que se acaba el tiempo.
-
-- La cuadrícula de letras utilizada para responder a la pregunta.
-
-QuizXpress Smart Buzzer admite una variedad de tipos de pregunta:
-
-| ![](../../assets/images/image368.webp){ width="96" loading=lazy }                                                                                               | ![](../../assets/images/image369.webp){ width="96" loading=lazy }            | ![](../../assets/images/image370.webp){ width="96" loading=lazy }           | ![](../../assets/images/image371.webp){ width="96" loading=lazy }              | ![](../../assets/images/image372.webp){ width="95" loading=lazy }        |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| *Fastest finger*                                                                                                                                                                                                             | *Multiple Choice regular/ordered/multiple answer/eliminator*                                                                                                                                                               | *First Letter*                                                                                                                                                                                                            | *Full text*                                                                                                                                                                                                                  | *Numeric*                                                                                                                                                                                                                  |
+| ![](../../assets/images/image368.webp){ width="96" loading=lazy } | ![](../../assets/images/image369.webp){ width="96" loading=lazy } | ![](../../assets/images/image370.webp){ width="96" loading=lazy } | ![](../../assets/images/image371.webp){ width="96" loading=lazy } | ![](../../assets/images/image372.webp){ width="95" loading=lazy } |
+|---|---|---|---|---|
+| Fastest finger | Opción múltiple: normal, de ordenación, de varias respuestas, eliminatoria | Primera letra | Texto libre | Numérica |
 | ![](../../assets/images/image373.webp){ width="98" loading=lazy } | ![](../../assets/images/image374.webp){ width="99" loading=lazy } | ![](../../assets/images/image375.webp){ width="100" loading=lazy } | ![](../../assets/images/image376.webp){ width="100" loading=lazy } | ![](../../assets/images/image377.webp){ width="98" loading=lazy } |
-| *Multiple Choice with picture*                                                                                                                                                                                               | *Multiple Choice with picture effect*                                                                                                                                                                                      | *Fastest finger with picture*                                                                                                                                                                                             | *Multiple Choice pictures regular/ordered/multiple answer*                                                                                                                                                                   | *Numeric/First letter with picture*                                                                                                                                                                                        |
+| Opción múltiple con imagen | Opción múltiple con efecto de imagen | Fastest finger con imagen | Opción múltiple con respuestas en imagen: normal, de ordenación, de varias respuestas | Numérica o de primera letra con imagen |
 
-El Smart Buzzer da información después de cada pregunta sobre si acertó o falló, y si recibió puntos de bonificación:
+La pantalla de ‘Primera letra’ muestra las partes de una pantalla de pregunta:
 
-| ![](../../assets/images/image378.webp){ width="109" loading=lazy } | ![](../../assets/images/image379.webp){ width="109" loading=lazy } | ![](../../assets/images/image380.webp){ width="108" loading=lazy } | ![](../../assets/images/image381.webp){ width="109" loading=lazy } | ![](../../assets/images/image382.webp){ width="109" loading=lazy } |
-|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| *Respuesta correcta*                                                                                                                 | *Respuesta incorrecta*                                                                                                                                                                                                | *Letra incorrecta*                                                                                                                                                                                                   | *Animación de puntos de bonificación*                                                                                                                                                                                         | *Puntos de bonificación ganados*                                                                                                                                                                                      |
+- Arriba a la izquierda, el número del mando del jugador.
+- Arriba a la derecha, el nombre del jugador.
+- La barra superior, con el número de la pregunta (por ejemplo, la primera pregunta de 21), un trofeo con el número de puntos que se pueden ganar (aproximado; cuando los puntos disminuyen con el tiempo, este número baja) y un reloj que cuenta atrás los segundos restantes. Durante los últimos 5 segundos el reloj parpadea.
+- Debajo, la cuadrícula de letras para responder a la pregunta.
 
-Las puntuaciones también se muestran en el teléfono. Las puntuaciones finales se muestran en dos o tres pasos: primero un anuncio, después su clasificación entre los 3 primeros (si está entre los 3 primeros) y, por último, su puntuación y posición individuales.
+La aplicación también juega al Bingo: Bingo normal y Trivia Bingo con la versión 1.6 de la aplicación o posterior, patrones de Bingo personalizados con la versión 1.8 o posterior. Consulta [Ronda de Bingo](../../studio/slide-and-game-formats/bingo-round.md).
+
+### Información y puntuaciones
+
+Después de cada pregunta, el Smart Buzzer muestra si el jugador acertó o falló, y si ganó puntos de bonificación:
+
+| ![](../../assets/images/image378.webp){ width="109" loading=lazy } | ![](../../assets/images/image381.webp){ width="109" loading=lazy } | ![](../../assets/images/image382.webp){ width="109" loading=lazy } |
+|---|---|---|
+| Respuesta correcta | Animación de puntos de bonificación | Puntos de bonificación ganados |
+
+En una pregunta de fastest finger con un número limitado de intentos, el teléfono de un jugador que ha gastado todos sus intentos se vuelve gris después de la última respuesta incorrecta. Cuando ya nadie puede pulsar, la pregunta también termina en los teléfonos.
+
+Las puntuaciones también se muestran en el teléfono. Las puntuaciones finales llegan en dos o tres pasos: primero un anuncio, después el puesto del jugador entre los 3 primeros (si está entre ellos) y, por último, su propia puntuación y posición.
 
 | ![](../../assets/images/image383.webp){ width="136" loading=lazy } | ![](../../assets/images/image384.webp){ width="137" loading=lazy } | ![](../../assets/images/image385.webp){ width="137" loading=lazy } | ![](../../assets/images/image386.webp){ width="137" loading=lazy } |
-|--------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| *Puntuaciones intermedias*                                                                                                           | *Anuncio de las puntuaciones finales*                                                                                                                                                                                          | *Puntuación final individual entre los 3 primeros*                                                                                            | *Puntuación individual, posición y los 3 primeros*                                                                                            |
+|---|---|---|---|
+| Puntuaciones intermedias | Anuncio de las puntuaciones finales | Puesto entre los 3 primeros | Puntuación, posición y los 3 primeros |
 
-El uso de la aplicación es obligatorio si tiene previsto jugar mediante Wi-Fi independiente. Desde QuizXpress 8, el buzzer web de buzzerpad ofrece la misma funcionalidad que la aplicación Smart Buzzer, excepto la opción de Wi-Fi local y la selección de jingles.
+### Aplicación o mando web
+
+Los jugadores necesitan la aplicación para jugar por Wi-Fi local, y solo la aplicación les permite elegir una sintonía. Para un quiz por internet, el mando web de buzzerpad funciona igual de bien sin instalar nada (consulta [Uso del mando móvil basado en web](using-the-web-based-mobile-keypad.md)). Pide a los jugadores que usan la aplicación que instalen la última versión desde la tienda de aplicaciones.
 
 ## Promociones
 
-La aplicación Smart Buzzer permite mostrar imágenes ‘promocionales’ durante el quiz o durante un descanso. Las imágenes se pueden enviar desde la pantalla *Media Player* de QuizXpress Director. Primero debe añadir su imagen a la lista de medios disponibles. Para presentar la imagen en la aplicación Smart Buzzer, selecciónela en la lista y haga clic en *Show on Mobile* en la barra de herramientas.
+Tanto la aplicación Smart Buzzer como el mando web pueden mostrar imágenes ‘promocionales’ durante el quiz o durante un descanso. Las envías desde la pestaña Media Player de QuizXpress Director (consulta [La pestaña Media Player](../quizxpress-director/the-media-player-tab.md)). Primero añade tu imagen a la lista de medios; después selecciónala y haz clic en ‘Mostrar en el móvil’ en la barra de herramientas.
 
 ![](../../assets/images/image387.webp){ width="526" loading=lazy }
 
 ## Thumbs Up/Thumbs Down
 
-Con este modo de juego, los jugadores pueden ganar puntos extra votando sobre la corrección de la respuesta verbal de otro jugador a una pregunta abierta. Esto se aplica a situaciones en las que es posible la interacción directa con los jugadores (por lo tanto, no para una configuración de transmisión). Funciona de la siguiente manera:
+En este modo de juego, los jugadores ganan puntos extra juzgando la respuesta hablada de otro jugador a una pregunta abierta. Está pensado para situaciones en las que puedes hablar directamente con los jugadores (por tanto, no para un quiz transmitido). Funciona así:
 
-- Se presenta una pregunta de fastest finger a los jugadores. Aparecen pulsadores en todas las aplicaciones Smart Buzzer
+1. Se presenta una pregunta de fastest finger a los jugadores. Aparece un pulsador en todos los teléfonos.
+2. Un jugador cree saber la respuesta y pulsa; todos los demás quedan bloqueados.
+3. En la pantalla de Director o en la aplicación Director aparece una ventana de juicio con los botones ‘Wrong’, ‘Poll’ y ‘Right’.
 
-- Un jugador cree saber la respuesta y pulsa el pulsador; todos los demás quedan bloqueados.
+    ![](../../assets/images/image388.webp){ width="145" loading=lazy }
 
-- En la pantalla o aplicación de Director aparece una ventana emergente de juicio correcto/incorrecto con los botones *Thumbs Down/Poll/Thumbs Up*.
+4. Escuchas la respuesta del jugador. Puedes juzgarla enseguida o tocar ‘Poll’ para que los demás jugadores voten si *ellos* creen que la respuesta es correcta.
+5. En los teléfonos de los demás jugadores aparece durante 10 segundos una votación thumbs up/thumbs down (en el mando web, con los botones ‘Sí’ y ‘No’). Los jugadores votan o se abstienen, y en ese caso no pueden perder puntos.
+6. Juzgas la respuesta con ‘Right’ o ‘Wrong’. El jugador que pulsó gana o pierde puntos (según los ajustes de la pregunta). Los demás jugadores ganan o pierden el 50 % de los puntos de la pregunta, según si juzgaron bien la respuesta.
 
-![](../../assets/images/image388.webp){ width="145" loading=lazy }
-
-- El presentador del quiz habla con el jugador para oír la respuesta verbal y después puede juzgar la respuesta como correcta o incorrecta, o consultar al resto de los jugadores si *ellos* creen que la respuesta dada era correcta o incorrecta, tocando el botón *Poll* en la aplicación Director.
-
-- En los dispositivos de los demás jugadores aparece durante 10 segundos una ventana emergente de votación Thumbs Up/Thumbs Down, y los jugadores pueden emitir su voto (o abstenerse, en cuyo caso no hay riesgo de perder puntos).
-
-![](../../assets/images/image389.webp){ width="141" loading=lazy }
-
-- Ahora el presentador del quiz juzga la respuesta dada por el jugador de fastest finger tocando el botón ‘Right’ o ‘Wrong’ en la aplicación Director. Como resultado, el jugador que pulsó primero gana o pierde puntos (según los ajustes de la pregunta). Los demás jugadores ganan o pierden el 50 % de los puntos de la pregunta, según si su juicio sobre la respuesta del jugador que pulsó primero fue correcto.
-
-Este modo mantiene implicados a todos los jugadores en una ronda de fastest finger, ya que no es solo el jugador más rápido quien puede ganar puntos: todos los participantes tienen la oportunidad de ganar puntos.
+Así todos los jugadores siguen implicados en una ronda de fastest finger: no solo el jugador más rápido, sino todos pueden ganar puntos.
 
 ## Aplicación de control remoto: Mobile Director
 
-Para controlar el quiz desde su tableta o teléfono, puede utilizar la aplicación de control remoto QuizXpress Director para iOS y Android. Tras instalar e iniciar la aplicación, verá la siguiente pantalla:
+Para controlar el quiz desde tu tableta o teléfono, usa la aplicación QuizXpress Director para iOS y Android.
 
-Puede registrar el ordenador que desea controlar con el control remoto QuizXpress Director pulsando el botón amarillo de ‘más’ en la parte inferior derecha de la pantalla de su móvil.
+### Registrar tu ordenador
 
-Al pulsar el botón, se mostrará un escáner de códigos QR. El código QR que debe escanear se muestra en la pestaña Mobile de QuizXpress Setup (consulte [Configuración de la compatibilidad con mandos móviles](../../setup/setting-up-mobile-keypad-support.md)). Escanee el código que se muestra aquí y el nombre del ordenador aparecerá en la aplicación QuizXpress Director. Solo tiene que seguir este procedimiento una vez para registrar su ordenador en la aplicación.
+Registras una vez cada ordenador que quieras controlar:
 
-Tras iniciar un quiz, seleccione de la lista el ordenador que desea controlar y tóquelo: la aplicación de control remoto móvil quedará entonces conectada a la sesión del quiz.
+1. En la aplicación, toca el botón amarillo ‘más’ de la parte inferior derecha. Se abre un escáner de códigos QR.
+2. Escanea el código QR del ordenador. Lo encuentras en Quiz Setup, en la pestaña Mobile, en ‘Control remoto móvil del presentador’ (consulta [Sección de mando a distancia móvil del anfitrión](../../setup/setting-up-mobile-keypad-support.md#seccion-de-mando-a-distancia-movil-del-anfitrion)), y mientras se juega el quiz en QuizXpress Director, con ‘Emparejar con el mando del presentador’ en la pestaña Mobile.
+3. El ordenador aparece en la lista de la aplicación con su ‘Nombre de la ubicación:’ de Quiz Setup (por defecto, el nombre del ordenador).
+
+‘Código nuevo’ en Quiz Setup sustituye el código QR. Todas las aplicaciones que registraron el código antiguo tienen que escanear entonces el nuevo.
+
+Después de iniciar un quiz, toca el ordenador en la lista: la aplicación se conecta a la sesión del quiz.
 
 !!! note
+    El servidor seleccionado en la aplicación debe ser el mismo que el seleccionado en Quiz Setup. Toca el botón de menú ![](../../assets/images/image390.webp){ .inline-icon width="23" } de la parte superior izquierda de la aplicación, toca ‘Settings’ y comprueba ‘Mobile server to connect to’. Para saber cómo elegir el servidor (o el Wi-Fi local) en Quiz Setup, consulta [Elegir el servidor](setting-up-the-system.md#elegir-el-servidor).
 
-    Asegúrese de que el servidor seleccionado en la aplicación QuizXpress Director sea el mismo que el seleccionado en QuizXpress Setup. Haga clic en el botón de menú ![](../../assets/images/image390.webp){ .inline-icon width="23" } situado en la parte superior izquierda de la aplicación. Haga clic en ‘Settings’ y compruebe el ajuste ‘Mobile server to connect to’. Este ajuste debe coincidir con el configurado en QuizXpress Setup (consulte [Configuración de la compatibilidad con mandos móviles](../../setup/setting-up-mobile-keypad-support.md) para obtener información sobre cómo establecer el servidor (o el Wi-Fi local) que utiliza el quiz player).
+| Mobile server to connect to | Servidor en Quiz Setup |
+|---|---|
+| Central US | https://www.buzzerpad.com |
+| Western Europe | https://www.buzzerpad.eu |
+| Central Australia | https://www.buzzerpad.au |
+| Local Wi-Fi | En Wi-Fi local (sin servidor) |
 
-| **Mobile server to connect to** | **Settings server**                           |
-|---------------------------------|-----------------------------------------------|
-| Central US                      | [www.buzzerpad.com](http://www.buzzerpad.com) |
-| Western Europe                  | [www.buzzerpad.eu](http://www.buzzerpad.eu)   |
-| Local Wi-Fi                     | Local Wi-Fi                                   |
+### Las pestañas de la aplicación
 
-Tras conectarse al quiz en ejecución, verá la aplicación QuizXpress Director, que tiene 5 pestañas:
+Una vez conectada al quiz en ejecución, la aplicación Director tiene 5 pestañas:
 
 | ![](../../assets/images/image391.webp){ width="103" loading=lazy } | ![](../../assets/images/image392.webp){ width="114" loading=lazy } | ![](../../assets/images/image393.webp){ width="113" loading=lazy } | ![](../../assets/images/image394.webp){ width="116" loading=lazy } | ![](../../assets/images/image395.webp){ width="115" loading=lazy } |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
-| Control remoto                                                                                                                                                                    | Iniciar/detener y controlar minijuegos                                          | Navegar por las preguntas del quiz                                              | Resumen de jugadores y puntuaciones                                             | Sound Pad para reproducir efectos de sonido aleatorios                          |
+|---|---|---|---|---|
+| Control remoto | Iniciar, detener y controlar minijuegos | Navegar por las preguntas del quiz | Jugadores y puntuaciones | Sound Pad para reproducir efectos de sonido |
 
-La pestaña de control remoto permite controlar el quiz. Están disponibles los siguientes botones:
+### Control remoto
 
-- Leaderboard: muestra la clasificación actual. Inicialmente se muestran los 22 primeros. Al pulsar los botones Up y Down se desplaza por las puntuaciones. Al pulsar los botones E,R,T se muestran las pantallas de puntuación ampliadas (consulte [Pantallas de control de puntuación](../starting-a-quiz/the-leaderboard.md#pantallas-de-control-de-puntuaciones))
+La pestaña de control remoto controla el quiz. Tiene estos botones:
 
-- Response Grid: muestra una cuadrícula que indica para cada jugador si acertó/falló o no respondió a la pregunta de opción múltiple actual.
-
-- Chart: muestra un gráfico con el número de votos de cada respuesta.
-
-- Round Scores: muestra las puntuaciones de la ronda actual.
-
-- Round Winners: muestra el ganador de cada ronda.
-
-- Pause/Resume: pausa/reanuda la cuenta atrás.
-
-- Stop: finaliza la pregunta actual cuando el reloj está en pausa.
-
-- Up/Down: desplaza la clasificación hacia arriba/abajo cuando hay más de 22 jugadores.
-
-- Next: pasa a la siguiente diapositiva / al siguiente paso de un minijuego / al siguiente paso de las acciones de fin de pregunta (para las acciones de fin de pregunta, consulte [Acciones de fin de pregunta](../../setup/end-of-question-actions.md))
-
-- Right/Wrong: juzga la respuesta que se dio verbalmente a una pregunta de fastest finger.
-
-- Control de volumen: cambia de forma remota y en tiempo real el volumen de reproducción del quiz player
-
-- Filtrado de quizzes: al usar el control remoto para conectarse a Quiz Center, ahora puede filtrar rápidamente la lista de quizzes disponibles.
+- **Leaderboard**: muestra la clasificación actual. Primero se muestran los 22 primeros; Up y Down recorren las puntuaciones. Los botones E, R y T muestran las pantallas de puntuación ampliadas (consulta [Pantallas de control de puntuaciones](../starting-a-quiz/the-leaderboard.md#score-control-screens)).
+- **Response Grid**: muestra una cuadrícula que indica, para cada jugador, si acertó o falló la pregunta de opción múltiple actual, o si no respondió.
+- **Chart**: muestra un gráfico con el número de votos de cada respuesta.
+- **Round Scores**: muestra las puntuaciones de la ronda actual.
+- **Round Winners**: muestra el ganador de cada ronda.
+- **Pause/Resume**: pausa o reanuda la cuenta atrás.
+- **Stop**: termina la pregunta actual mientras el reloj está en pausa.
+- **Up/Down**: desplaza la clasificación cuando hay más de 22 jugadores.
+- **Next**: pasa a la siguiente diapositiva, al siguiente paso de un minijuego o a la siguiente acción de fin de pregunta (consulta [Acciones de fin de pregunta](../../setup/end-of-question-actions.md)).
+- **Right/Wrong**: juzga la respuesta hablada a una pregunta de fastest finger.
+- **Volume**: cambia el volumen de reproducción de Quiz Show.
 
 !!! note
+    Los botones E, R y T y el control de volumen están disponibles en la aplicación para Android.
 
-    Los botones ERT y el control de volumen solo están disponibles actualmente en Android; la versión de iOS llegará más adelante.*
+Cuando conectas la aplicación a Quiz Center, puedes filtrar la lista de quizzes.
 
-1.  La pestaña de minijuegos permite iniciar minijuegos sobre la marcha. Seleccione un minijuego y pulse el botón. Avance por el minijuego haciendo clic en la tecla de flecha.
+### Minijuegos
 
-2.  La pestaña de preguntas muestra todas las preguntas, las respuestas correctas, las notas y una miniatura de las diapositivas. En la barra de herramientas inferior están disponibles los siguientes botones:
+La pestaña de minijuegos inicia minijuegos sobre la marcha. Selecciona un minijuego y pulsa el botón. Avanza por el minijuego con el botón de flecha.
 
-- Botón **Pause**: pausa y reanuda la cuenta atrás.
+### Preguntas
 
-- Botón **Stop**: finaliza una pregunta cuando el temporizador está en pausa.
+La pestaña de preguntas muestra todas las preguntas con sus respuestas correctas, sus notas y una miniatura de la diapositiva. Las diapositivas visitadas son amarillas; la pregunta actual es verde. En una diapositiva de Trivia Feud, la aplicación también muestra las respuestas de la encuesta.
 
-- Botón **Chart**: muestra un gráfico de respuestas de la pregunta actual.
+La barra de herramientas inferior tiene estos botones:
 
-- Botón **Leaderboard**: muestra las puntuaciones intermedias actuales.
+- **Pause**: pausa y reanuda la cuenta atrás.
+- **Stop**: termina una pregunta mientras el temporizador está en pausa.
+- **Chart**: muestra un gráfico de respuestas de la pregunta actual.
+- **Leaderboard**: muestra las puntuaciones intermedias actuales.
+- **Current/List**: alterna entre los detalles de la pregunta actual y la lista de todas las preguntas.
+- **Next** (flecha): pasa a la siguiente diapositiva.
 
-- Botón de alternancia **Current/List**: alterna entre los detalles de la pregunta actual y la lista de todas las preguntas
-
-- Botón **Next** (flecha): avanza a la siguiente diapositiva
-
-Las diapositivas visitadas se colorean de amarillo; la pregunta actual se colorea de verde.
-
-> Después de cada pregunta de ‘everyone answers’, la aplicación de control remoto muestra el número de jugadores que respondieron correctamente (en verde), el número de los que respondieron incorrectamente (en rojo) y el número de los que no respondieron en absoluto (en azul).
+Después de cada pregunta en la que todos responden, la aplicación muestra el número de jugadores que respondieron correctamente (verde), incorrectamente (rojo) y que no respondieron (azul).
 
 ![](../../assets/images/image396.webp){ width="189" loading=lazy }
 
-3.  La pestaña de jugadores muestra todos los jugadores y sus puntuaciones. En la parte superior están disponibles los siguientes botones:
+### Jugadores
+
+La pestaña de jugadores muestra todos los jugadores y sus puntuaciones. Los botones de la parte superior:
 
 - Actualizar la página.
-
-- Editar un jugador: cambiar nombre, puntuación, número de mando (en caso de un mando físico)
-
-- Añadir un jugador: nombre, puntuación, número de mando (en caso de un mando físico)
-
+- Editar un jugador: nombre, puntuación, número de mando (para un mando físico).
+- Añadir un jugador: nombre, puntuación, número de mando (para un mando físico).
 - Desactivar un jugador.
-
 - Eliminar un jugador.
 
-4.  La pestaña Sound Pad permite reproducir hasta 12 efectos de sonido diferentes en el quiz player. Los efectos de sonido se cargan desde una carpeta definida por el usuario que puede configurar en QuizXpress Setup (consulte [Configuración de los sonidos: la pestaña Sounds](../../setup/configuring-sounds-the-sounds-tab-page.md) para obtener más información).
+### Sound Pad
+
+La pestaña Sound Pad reproduce hasta 12 efectos de sonido distintos en Quiz Show. Los efectos de sonido vienen de una carpeta que defines en Quiz Setup (consulta [Configuración de los sonidos: la pestaña Sounds](../../setup/configuring-sounds-the-sounds-tab-page.md)).

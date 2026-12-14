@@ -1,7 +1,32 @@
-# La vue Manual Scoring
+# La vue Score manuel
 
-Cette vue vous aide à ajouter/retirer rapidement des points pour une ou plusieurs équipes, par exemple pour des activités qui se déroulent en dehors de QuizXpress. L’écran se présente ainsi :
+L’onglet « Score manuel » vous aide à ajouter ou retirer rapidement des points à un ou plusieurs joueurs, par exemple pour des activités qui se déroulent en dehors de QuizXpress.
 
 ![](../../assets/images/image448.webp){ loading=lazy }
 
-Sélectionnez un ou plusieurs joueurs dans la liste de gauche, puis touchez l’un des boutons préassignés (vous pouvez modifier l’assignation avec Settings). Avec l’interrupteur « Show on quiz screen », vous décidez si la modification de points doit être affichée au public. Vous pouvez annuler la dernière modification avec le bouton Undo, et utiliser le bouton Assign pour ajouter ou retirer un nombre de points quelconque.
+## Attribuer des points
+
+1. Sélectionnez un ou plusieurs joueurs dans la liste de gauche. Utilisez le champ de recherche au-dessus de la liste pour trouver un joueur par son nom. Director indique qui est sélectionné, par exemple « 2 joueurs sélectionnés : … ».
+2. Cliquez sur l’un des boutons de score sous « Ajouter des points » ou « Retirer des points ». Les points sont appliqués à tous les joueurs sélectionnés.
+
+Pour attribuer un autre nombre de points, saisissez-le dans « Score manuel » et cliquez sur « Attribuer ».
+
+Director affiche aussi la dernière action et à qui elle a été appliquée (« Aucune action effectuée pour le moment. » avant la première). Cliquez sur « Annuler » pour annuler la dernière action.
+
+## Afficher sur l’écran du quiz
+
+- **Afficher sur l'écran du quiz** : si cette option est cochée, le public voit une notification à chaque modification de points.
+- **Grande notification** : affiche cette notification en grand plutôt qu’en petit.
+
+Maintenez la touche Maj enfoncée en cliquant sur un bouton de score ou sur « Attribuer » pour utiliser exceptionnellement l’autre taille de notification.
+
+## Modifier les boutons de score
+
+Faites un clic droit sur un bouton de score et choisissez « Modifier la valeur... » pour lui donner un autre nombre de points.
+
+Cliquez sur « Paramètres » pour définir en une fois la valeur de tous les boutons dans la fenêtre « Modifier les boutons de score ». Elle contient aussi les deux options de « Notifications », ainsi que :
+
+- **Importer...** / **Exporter...** : les réglages sont enregistrés sur cet ordinateur. Exportez-les dans un fichier (ScoreButtons.json) et importez ce fichier sur un autre ordinateur pour y utiliser les mêmes boutons.
+- **Valeurs par défaut** : revient aux valeurs standard.
+
+Cliquez sur « Enregistrer » pour appliquer les modifications.

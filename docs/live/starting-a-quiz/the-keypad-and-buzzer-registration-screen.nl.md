@@ -1,44 +1,54 @@
 # Het keypad- en buzzerregistratiescherm
 
-Het registratiescherm dient om vast te stellen welke buzzers/keypads aan het quizevenement deelnemen. Doordat deelnemers zich expliciet registreren, weet de software hoeveel apparaten er zijn. Er zijn drie verschillende ‘varianten’ van het buzzer-toewijzingsscherm:
+Het registratiescherm stelt vast welke keypads of buzzers aan de quiz deelnemen. Elke speler drukt op een toets om zich te registreren, zodat QuizXpress Live weet hoeveel spelers er zijn. Dat aantal is nodig om een vraag te beëindigen zodra iedereen heeft geantwoord.
 
-- Sony Buzzer-toewijzingsscherm
+Er zijn drie versies van het registratiescherm:
 
-- Buzzer-toewijzingsscherm voor minder dan 100 deelnemers
+- Het raster, voor maximaal 150 keypads.
+- De teller, voor meer dan 150 keypads.
+- De toewijzingscarrousel voor Sony-buzzers.
 
-- Buzzer-toewijzingsscherm voor meer dan 100 teams
+Spelers met een telefoon of tablet worden geregistreerd zodra ze meedoen; hebben ze een profielfoto, dan staat die op hun tegel.
 
-## Sony Buzzer-toewijzingsscherm
+## Het raster: maximaal 150 keypads
 
-Bij het gebruik van Sony-buzzers kunnen in het programma Quiz Setup namen worden ingevoerd voor elke deelnemer/elk team. Omdat een Sony-buzzer geen expliciete identificatie heeft, is het niet mogelijk om bij het definiëren van de teamnamen in Quiz Setup een teamnaam aan een specifieke buzzer te koppelen. Het buzzer-toewijzingsscherm lost dit op: het toont de teamnamen een voor een, en wanneer een team zijn naam vooraan in de ‘Buzzer-toewijzingscarrousel’ ziet verschijnen, moet de buzzer worden ingedrukt om zich te registreren voor deelname aan de quiz. Hieronder ziet u een schermafbeelding van het Sony Buzzer-toewijzingsscherm.
+Elk keypad heeft een eigen nummer, waarmee QuizXpress Live de speler herkent (bijvoorbeeld keypad 1: Team 1). Als er op het [tabblad Buzzers](../../setup/configuring-your-hardware-the-buzzers-tab-page.md) van Quiz Setup maximaal 150 keypads zijn ingesteld, wordt een raster met alle keypadnummers getoond.
+
+Wanneer op een keypad een toets wordt ingedrukt, verschijnt in het raster een vinkje bij het nummer.
+
+Met de knop onderaan het scherm start u de quiz. De schermafbeeldingen tonen het scherm voordat iemand zich heeft geregistreerd en nadat iedereen zich heeft geregistreerd.
+
+| ![](../../assets/images/image404.webp){ loading=lazy } | ![](../../assets/images/image405.webp){ loading=lazy } |
+|---|---|
+
+## De teller: meer dan 150 keypads
+
+Bij meer dan 150 keypads wordt een raster moeilijk leesbaar. QuizXpress Live toont dan in plaats daarvan een teller met het aantal geregistreerde keypads. Met de knop onderaan het scherm start u de quiz.
+
+## Toewijzingsscherm voor Sony-buzzers
+
+Een Sony-buzzer heeft geen eigen nummer, dus de teamnamen die u in Quiz Setup invoert, kunnen niet vooraf aan een buzzer worden gekoppeld. Het toewijzingsscherm lost dit op: het toont de teamnamen een voor een in een carrousel, en wanneer een team zijn naam vooraan ziet, drukt het op zijn buzzer om zich te registreren.
 
 ![](../../assets/images/image403.webp){ width="605" loading=lazy }
 
-Onderaan ziet u twee knoppen: de linker (de ronde pijl) reset de gegevens zodat de buzzer-toewijzing opnieuw begint; de meest rechtse knop is de ‘start’-knop, waarmee de quiz wordt gestart.
+Onderaan staan twee knoppen: de ronde pijl zet de toewijzing terug zodat die opnieuw begint, en de rechterknop start de quiz.
 
-## Buzzer-toewijzingsscherm, minder dan 100 deelnemers
+Als ‘Anonieme Teams’ is aangevinkt op het [tabblad Teams](../../setup/setting-up-teams-the-teams-tab-page.md) van Quiz Setup, gebruiken de Sony-buzzers in plaats daarvan het raster of de teller.
 
-Elk Reply/QuizXpress-keypad heeft een unieke identificatie, die in de QuizXpress Live-software ook wordt gebruikt om een deelnemer te identificeren (bijvoorbeeld buzzer met ID 1: Team 1). Wanneer er minder dan 100 buzzers aan de quiz deelnemen (zoals bepaald door de instelling ‘Keypads’ in Quiz Setup), wordt een raster getoond met alle buzzer-ID’s.
+## Toetsen
 
-Wanneer een toets op een keypad wordt ingedrukt, wordt het keypad in het QuizXpress Live-systeem als actief geregistreerd. Er verschijnt een vinkje in het raster bij het nummer dat overeenkomt met het ID van de ingedrukte buzzer.
+| Toets | Wat het doet |
+|---|---|
+| Spatiebalk, Enter, B of PageDown | Start de quiz. |
+| Esc of F5 | Zet de registratie terug, zodat iedereen zich opnieuw kan registreren. |
+| F1 | Registreert alle in Quiz Setup ingestelde keypads in één keer, handig om te testen. |
 
-Strikt genomen is het niet nodig dat de buzzers zich expliciet aanmelden. De QuizXpress Live-software moet echter precies weten hoeveel teams er deelnemen, zodat ze kan bepalen wanneer alle teams een vraag hebben beantwoord en het aftellen kan stoppen.
+## Wanneer het registratiescherm wordt overgeslagen
 
-De knop onderaan het scherm is de ‘start’-knop, waarmee de quiz wordt gestart. Hieronder ziet u twee schermafbeeldingen: een van het scherm voordat iemand zich heeft aangemeld, en een van de toestand zodra iedereen zich heeft aangemeld.
+Het registratiescherm wordt niet getoond:
 
-| ![](../../assets/images/image404.webp){ loading=lazy } | ![](../../assets/images/image405.webp){ loading=lazy } |
-|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+- als ‘Registreer automatisch alle geconfigureerde keypads en sla het registratiescherm over’ is aangevinkt op het [tabblad Geavanceerd](../../setup/other-settings-the-advanced-tab-page.md#registreer-automatisch-alle-geconfigureerde-keypads-en-sla-het-registratiescherm-over) van Quiz Setup;
+- bij de buzzersystemen Toetsenbord en Game port, die een vaste toewijzing hebben;
+- in headless-modus en met een skin voor papier.
 
-!!! note
-
-    om te testen kunt u alle 100 buzzers in één keer toewijzen door op F1 te drukken, of alle buzzers die in Quiz Setup zijn geconfigureerd door op F2 te drukken.*
-
-## Buzzer-toewijzingsscherm, meer dan 100 deelnemers
-
-Wanneer er meer dan 100 buzzers worden gebruikt, wordt een raster steeds moeilijker te lezen. Daarom gebruikt QuizXpress Live in dat geval een ander buzzer-toewijzingsscherm. Zie hieronder voor een schermafbeelding.
-
-De knop onderaan het scherm is de ‘start’-knop, waarmee de quiz wordt gestart.
-
-!!! note
-
-    bij Toetsenbord- of Gameport-buzzers wordt geen buzzer-toewijzingsscherm getoond, omdat deze systemen een vaste toewijzing hebben.*
+In deze gevallen worden alle ingestelde keypads automatisch geregistreerd.

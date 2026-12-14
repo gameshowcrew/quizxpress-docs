@@ -1,163 +1,165 @@
-# ­La pantalla del quiz: voting (todos responden)
+# La pantalla del quiz
 
-Después del vídeo de cuenta atrás (que puede desactivarse y/o sustituirse por su propio vídeo en Quiz Setup), aparece la pantalla del quiz. Como puede ver en la captura siguiente, hay algunas zonas que requieren una atención especial, todas ellas parte de lo que llamamos el ‘Information Panel’:
+Después del vídeo de cuenta atrás aparece la pantalla del quiz y se reproducen las diapositivas de tu quiz. Esta página describe lo que ocurre en la pantalla con los distintos tipos de diapositiva, empezando por una pregunta de votación, en la que responden todos.
 
-1.  El temporizador de cuenta atrás. Este temporizador cuenta hacia atrás desde el tiempo indicado al crear el quiz en QuizXpress Live hasta cero. Debajo del temporizador puede ver una indicación de la posición de la pregunta en el quiz, con el formato \<número de pregunta/número total de preguntas>.
+## Votación (todos responden)
 
-2.  Los equipos (participantes) que han pulsado su mando. Este indicador tiene tres fases: primero muestra una cuadrícula de cuadrados que indica de qué mando se ha recibido una respuesta, ofreciendo una imagen general. Cuando quedan pocos mandos, muestra los números de mando individuales. Cuando quedan aún menos, muestra los nombres de los jugadores tal como se establecieron en Quiz Setup, lo que ayuda al presentador del quiz a identificar a los últimos jugadores que aún deben responder.
+El panel de información de la parte superior de la pantalla muestra:
 
-3.  El número total de jugadores que ya han dado una respuesta.
-
-4.  El número de puntos que se obtienen al responder correctamente a la pregunta. Tenga en cuenta que los puntos pueden disminuir con el tiempo según los ajustes de la diapositiva establecidos en Studio.
+1. El temporizador de cuenta atrás. Cuenta hacia atrás desde el tiempo configurado para la pregunta en QuizXpress Studio. Debajo del temporizador ves la posición de la pregunta en el quiz, como número de pregunta/número total de preguntas.
+2. Los jugadores que han respondido. Primero muestra una cuadrícula de cuadrados, uno por mando, para dar una imagen general. Cuando quedan pocos mandos, muestra sus números y, cuando quedan aún menos, los nombres de los jugadores configurados en Quiz Setup, para que veas quién falta por responder.
+3. El número de jugadores que han respondido.
+4. El número de puntos de una respuesta correcta. Los puntos pueden disminuir con el tiempo, según los ajustes de la diapositiva en Studio.
 
 ![](../../assets/images/image407.webp){ loading=lazy }
 
-Cuando todos los equipos han hecho su elección, el sistema juzga todas las respuestas y suma o resta puntos a las puntuaciones. Además, en la parte superior de la pantalla del quiz se muestra un gráfico:
+Cuando todos los jugadores han respondido, o se ha acabado el tiempo, el sistema juzga todas las respuestas y suma o resta puntos. Un gráfico en la parte superior de la pantalla muestra:
 
-<table>
-<colgroup>
-<col style="width: 36%" />
-<col style="width: 63%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><ul>
-<li><p>Número de equipos que respondieron correctamente</p></li>
-<li><p>Número de equipos que respondieron incorrectamente</p></li>
-<li><p>Número de equipos que no respondieron en absoluto</p></li>
-</ul></th>
-<th><img src="../../../../assets/images/image408.webp" alt="" width="368" loading="lazy"></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
+| | |
+|---|---|
+| ![](../../assets/images/image408.webp){ width="368" loading=lazy } | El número de jugadores que respondieron correctamente, que respondieron incorrectamente y que no respondieron. |
 
-Cuando utiliza pulsadores Sony, QuizXpress Live procesa una diapositiva de quiz de tipo voting de forma ligeramente distinta. En lugar de un contador en la parte superior de la pantalla que cuenta el número de equipos que han respondido hasta el momento, aparece un panel con el nombre y el avatar de cada equipo a medida que responde. Después de que todos hayan pulsado su pulsador (o de que la cuenta atrás haya llegado a cero), QuizXpress Live muestra todas las respuestas elegidas, las juzga y muestra las puntuaciones totales de todos los equipos. A continuación se muestra una representación visual de esta secuencia.
+Con los pulsadores Sony, una pregunta de votación funciona de forma algo distinta. En lugar de un contador en la parte superior de la pantalla, aparece un panel con el nombre y el avatar de cada equipo a medida que responde. Cuando todos han pulsado su pulsador, o la cuenta atrás ha llegado a cero, QuizXpress Live muestra todas las respuestas elegidas, las juzga y muestra las puntuaciones totales de todos los equipos:
 
-| ![](../../assets/images/image409.webp){ width="160" loading=lazy } | ![](../../assets/images/image410.webp){ width="166" loading=lazy } |                                                                                 | ![](../../assets/images/image411.webp){ width="155" loading=lazy } |
-|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
-| ![](../../assets/images/image412.webp){ loading=lazy } |                                                                                 | ![](../../assets/images/image413.webp){ loading=lazy } | ![](../../assets/images/image414.webp){ loading=lazy } |
+| ![](../../assets/images/image409.webp){ width="160" loading=lazy } | ![](../../assets/images/image410.webp){ width="166" loading=lazy } | | ![](../../assets/images/image411.webp){ width="155" loading=lazy } |
+|---|---|---|---|
+| ![](../../assets/images/image412.webp){ loading=lazy } | | ![](../../assets/images/image413.webp){ loading=lazy } | ![](../../assets/images/image414.webp){ loading=lazy } |
 
-Voting es uno de los modos posibles de una diapositiva de quiz. Otras variantes se describen a continuación.
+Si cada voto se muestra en pantalla (con menos de 20 jugadores) se configura con ‘Mostrar comentarios individuales durante la votación (<20 jugadores)’ en la [pestaña Avanzado](../../setup/other-settings-the-advanced-tab-page.md) de Quiz Setup.
 
-## Fastest Finger/ Lock-out
+## Lo que ves en cada diapositiva
 
-En la sección anterior hemos tratado la pantalla de una pregunta de tipo ‘voting’, en la que todos pueden responder. Con una pregunta de tipo fastest-finger, solo la primera persona que pulsa su pulsador puede responder. Si responde incorrectamente, se le restan puntos de su puntuación y la cuenta atrás continúa. Entonces, los demás jugadores tienen la oportunidad de pulsar su pulsador (el jugador que respondió incorrectamente ya no puede responder a la pregunta actual).
+- **Animaciones de entrada.** Cuando la pregunta y las respuestas tienen una [animación de entrada](../../studio/other-functionality/entrance-animations.md), se reproduce después de la transición de la diapositiva. La cuenta atrás empieza cuando todo está en la pantalla, salvo que la opción ‘Cuenta atrás durante la animación’ de la diapositiva esté activada. La primera pulsación de Espacio (o ‘Siguiente’) muestra la diapositiva completa de una vez; la siguiente avanza como siempre. Para reproducir todas las diapositivas sin estas animaciones, desmarca ‘Animaciones de diapositivas’ en el menú que aparece al hacer clic con el botón derecho en los botones de comando de [QuizXpress Director](../quizxpress-director/index.md).
+- **Los GIF animados** de una diapositiva se reproducen durante la cuenta atrás.
+- **Los quizzes en dos idiomas** muestran los dos idiomas uno al lado del otro, o solo uno de ellos, según ‘Idioma mostrado’ en la sección ‘Dos idiomas’ de la [pestaña Pantallas](../../setup/customizing-the-look-the-screens-tab-page.md) de Quiz Setup. La opción de línea de comandos `-language` prevalece sobre este ajuste (consulta [Opciones de línea de comandos](../command-line-options.md)).
+- **Fotos de perfil.** Los jugadores con un teléfono o una tableta que tienen foto de perfil aparecen con ella en el panel de fastest finger, la pantalla de bonificación y los marcadores.
+- **Conexión móvil.** Cuando se cae la conexión con el servidor de mandos móviles, aparece un pequeño aviso con un indicador giratorio en la esquina inferior derecha mientras QuizXpress Live se vuelve a conectar.
 
-En la página siguiente verá una imagen de una pantalla típica de fastest finger. La diferencia más importante con respecto a una pantalla de voting es que en esta pantalla hay una barra grande en la parte inferior con el nombre del equipo (o de la persona) que pulsó primero su pulsador. Esta barra también muestra la respuesta dada, el avatar del equipo, así como los puntos ganados/perdidos. En este caso, el equipo 17 dio la respuesta correcta, con lo que obtiene 10 puntos. La gran marca de verificación verde indica que la pregunta se respondió correctamente. En este ejemplo, la respuesta correcta se estableció como Answer-‘D’ en QuizXpress Studio y la opción ‘autojudge’ (judge question automatically en la cinta de menú) de la diapositiva Quiz se estableció en true. En este caso, QuizXpress juzga automáticamente la respuesta cuando se pulsa un botón de opción múltiple en un pulsador. Cuando un pulsador no tiene botón de opción múltiple (por ejemplo, los postes Sparkle), la opción ‘auto judge’ no se aplica automáticamente. En ese caso, el equipo\jugador debe responder verbalmente y, a continuación, el presentador del quiz debe juzgar la respuesta utilizando su mando a distancia, el teclado del ordenador o QuizXpress Director. Puede leer más sobre los comandos del presentador del quiz en [Control del quiz](../controlling-the-quiz.md).
+## Fastest finger / bloqueo { #fastest-finger }
 
-El hecho de que ‘Team 17’ pulsara primero puede verificarse consultando el ‘Information Panel’ en la parte superior de la pantalla. Este panel muestra, en cuadros separados, la hora a la que cada equipo pulsó. Cada cuadro contiene el nombre de un equipo que pulsó su pulsador, junto con la marca de tiempo en la que lo hizo, ordenados de izquierda a derecha, empezando por el equipo más rápido.
+En una pregunta de fastest finger, solo puede responder el primer jugador que pulsa su pulsador. Una respuesta incorrecta cuesta puntos y la cuenta atrás continúa:
+
+- Con ‘Bloquear al fallar’ activado (el ajuste habitual), el jugador que respondió mal no puede volver a responder a esta pregunta, y los demás jugadores tienen la oportunidad de pulsar. Cuando ya nadie puede pulsar, la pregunta termina.
+- Sin bloqueo, el jugador puede volver a pulsar, tantas veces como permitan los ‘Intentos de respuesta’ de la diapositiva. Cuando todos los jugadores han agotado sus intentos, la pregunta termina y se muestra la respuesta correcta.
+- Con ‘Continuar tras una respuesta correcta’, la pregunta sigue después de una respuesta correcta, para que otros puedan seguir pulsando. La respuesta correcta solo se muestra cuando termina la pregunta.
+
+Estos ajustes se describen en [Propiedades avanzadas de la diapositiva](../../studio/advanced-slide-properties.md).
+
+Una barra en la parte inferior de la pantalla muestra el nombre y el avatar del jugador que pulsó primero, la respuesta que dio y los puntos ganados o perdidos. Una gran marca de verificación verde indica que la respuesta era correcta.
+
+El panel de información de la parte superior de la pantalla muestra, en cuadros separados, los jugadores que pulsaron y la hora a la que lo hicieron, ordenados de izquierda a derecha, empezando por el más rápido. También muestra los puntos que se pueden ganar, que pueden disminuir con el tiempo. No hay recuento de jugadores que han respondido, ya que eso no se aplica a una pregunta de fastest finger.
 
 | ![](../../assets/images/image415.webp){ loading=lazy } | ![](../../assets/images/image416.webp){ loading=lazy } |
-|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+|---|---|
 
-Tenga en cuenta que el Information Panel de la parte superior muestra el número de puntos que se pueden obtener (que pueden disminuir con el tiempo, como se explicó anteriormente). Además, no hay ningún indicador del número de equipos que han respondido, ya que esto no es aplicable a una pregunta de tipo fastest-finger.
+### Valoración automática o manual
 
-!!! note
+Con ‘Valoración automática’ activada para una pregunta de opción múltiple en QuizXpress Studio, QuizXpress Live juzga la respuesta en cuanto un jugador pulsa un botón de opción múltiple de su pulsador. Los jugadores responden entonces con los botones A-B-C-D.
 
-    Cuando utilice los pulsadores QuizXpress (que tienen tanto botones de opción múltiple ABCD como un botón de pulsador grande) para preguntas de opción múltiple, tenga en cuenta estas dos opciones:*
+Con ‘Valoración automática’ desactivada, los jugadores pulsan el botón grande y dan su respuesta en voz alta, y tú la juzgas con el teclado (Y o N), el mando a distancia o QuizXpress Director (consulta [Controlar el quiz](../controlling-the-quiz.md)). Los pulsadores sin botones de opción múltiple, como los postes Sparkle, funcionan siempre así.
 
-- *Cuando ‘auto judge’ es ‘true’ en la ventana de propiedades (equivalente en la cinta de menú: ‘Judge question’ está establecido en ‘Automatically’), los participantes deben utilizar los botones ABCD del pulsador. QuizXpress juzga automáticamente la respuesta dada.*
-
-- *Cuando ‘auto judge’ es ‘false’ en la ventana de propiedades (equivalente en la cinta de menú: ‘Judge question’ está establecido en ‘Manual’), los participantes deben utilizar el botón grande del pulsador para intervenir. El jugador que pulsó más rápido da entonces la respuesta verbalmente y el presentador del quiz la juzga.*
+Mientras juzgas una respuesta hablada a una pregunta de opción múltiple con valoración manual, puedes pulsar la letra de la respuesta que dio el jugador (de A a F). La respuesta aparece entonces en el panel del pulsador, parpadeando en el color de esa respuesta, para que el público vea lo que se dijo.
 
 ### Tiempo para responder { #time-to-answer }
 
-Puede limitar el tiempo que tiene el jugador que pulsó primero para dar su respuesta: indique ‘Tiempo para responder’ para la diapositiva en QuizXpress Studio (consulte [Pregunta](../../studio/slide-and-game-formats/question.md#time-to-answer-on-fastest-finger-questions)). Sin esta opción, el jugador tiene todo el tiempo que el presentador le permita.
+Puedes limitar el tiempo que tiene el jugador que pulsó para dar su respuesta: configura ‘Tiempo para responder’ para la diapositiva en QuizXpress Studio (consulta [Pregunta](../../studio/slide-and-game-formats/question.md#time-to-answer-on-fastest-finger-questions)). Sin esta opción, el jugador tiene todo el tiempo que le permita el presentador.
 
-En cuanto un jugador pulsa, una barra en la parte superior de la pantalla se acorta de derecha a izquierda, pasando de verde a naranja y luego a rojo. En QuizXpress Director el botón ‘La respuesta es incorrecta’ muestra la misma barra, para que vea cuánto tiempo queda.
+En cuanto un jugador pulsa, una barra en la parte superior de la pantalla se acorta de derecha a izquierda, pasando de verde a ámbar y luego a rojo. En QuizXpress Director, el botón ‘La respuesta es incorrecta’ muestra la misma barra, para que veas cuánto tiempo queda.
 
 ![Barra del tiempo para responder en la parte superior de la pantalla, tres equipos en espera](../../assets/images/time-to-answer-bar.webp){ loading=lazy }
 
-Si todavía no ha evaluado la respuesta cuando se acaba el tiempo, cuenta como respuesta incorrecta:
+Si todavía no has juzgado la respuesta cuando se acaba el tiempo, cuenta como respuesta incorrecta:
 
 - El jugador pierde los ‘Puntos que se pierden si no hay respuesta’ de la pregunta, no los puntos de una respuesta incorrecta.
-- Como con cualquier respuesta incorrecta, el jugador queda bloqueado (salvo que el modo de bloqueo de la diapositiva permita otro intento, consulte [Propiedades avanzadas de la diapositiva](../../studio/advanced-slide-properties.md)).
-- Con la opción ‘Allow the next in line to answer’ activada en Quiz Setup ([la pestaña Advanced](../../setup/other-settings-the-advanced-tab-page.md)), le toca al siguiente jugador que pulsó, con una nueva barra. En el ejemplo anterior sería Team 2 y después Team 3.
+- Como con cualquier respuesta incorrecta, el jugador queda bloqueado (salvo que el modo de bloqueo de la diapositiva permita otro intento, consulta [Propiedades avanzadas de la diapositiva](../../studio/advanced-slide-properties.md)).
+- Con ‘Permitir que el 'siguiente en la cola' responda a las preguntas de pulsación más rápida tras una respuesta incorrecta’ activado en Quiz Setup ([la pestaña Avanzado](../../setup/other-settings-the-advanced-tab-page.md)), le toca al siguiente jugador que pulsó, con una nueva barra. En el ejemplo anterior le tocaría a Team 2 y después a Team 3.
 
-## Billboard
+## Cartel
 
-Una diapositiva de quiz Billboard es una diapositiva de quiz con la que no es posible ninguna interacción del jugador: es simplemente una pantalla estática. Puede diseñar una diapositiva Billboard igual que una pregunta normal, utilizando texto, colores, imágenes, sonidos y vídeos.
+Una diapositiva Cartel es una pantalla estática: los jugadores no pueden interactuar con ella. La diseñas como una pregunta normal, con texto, colores, imágenes, sonidos y vídeos.
 
-Entre las aplicaciones útiles de una diapositiva Billboard se incluyen:
+Algunos usos útiles de una diapositiva Cartel:
 
-- Indicación de ronda
+- anunciar una ronda;
+- mostrar la pregunta como vista previa antes de una pregunta de votación;
+- mostrar información de marketing en imágenes, sonidos o vídeos.
 
-- Mostrar la pregunta (como vista previa) antes de una diapositiva de quiz de tipo voting.
+## Fin de ronda
 
-- Mostrar información de marketing en forma de imágenes, sonidos o vídeos
+Una diapositiva de tipo ‘Fin de ronda’ marca el final de una ronda. Los jugadores no la responden; podrías usarla para mostrar el texto ‘Fin de la ronda 3’, diseñada con vídeo, sonido e imágenes como cualquier otra diapositiva.
 
-## End of Round
+Una diapositiva de fin de ronda tiene una ‘Acción de fin de ronda’ (consulta [Fin de ronda](../../studio/slide-and-game-formats/end-of-round.md)):
 
-En QuizXpress puede indicar que una diapositiva de quiz marca el ‘final de una ronda’. Para ello, establezca el tipo de la diapositiva de quiz en ‘End of Round’ en QuizXpress Studio.
+- ‘Ninguna acción’: solo se muestra la diapositiva.
+- ‘Eliminar a un perdedor’: elimina al jugador con menos puntos. Si varios jugadores están empatados en la última posición, eliges al que se elimina con las teclas de flecha o el mando a distancia. El jugador seleccionado se resalta con una luz roja parpadeante. Pulsa la barra espaciadora o Intro, o el botón inferior del mando, para eliminar al jugador seleccionado. Cómo decides entre jugadores empatados es cosa tuya, por ejemplo con una pregunta de estimación.
+- ‘El presentador selecciona a los perdedores’: seleccionas uno a uno, con el teclado o el mando, cualquier número de jugadores para eliminar. El botón ‘play’ de la parte inferior de la pantalla continúa el quiz cuando terminas. El botón con la flecha giratoria deshace las eliminaciones, para que puedas empezar de nuevo.
+- ‘Eliminar % de perdedores’: el sistema elimina el porcentaje configurado de jugadores con las puntuaciones más bajas y después muestra las puntuaciones de los jugadores que quedan.
+- ‘Mostrar las puntuaciones’: muestra [la clasificación](the-leaderboard.md) de todo el quiz.
+- ‘Mostrar las puntuaciones de la ronda’: muestra la clasificación de esta ronda.
+- ‘Mostrar los ganadores de la ronda’: muestra el ganador de cada ronda hasta ese momento (consulta [Pantalla de ganadores de la ronda](round-winners-screen.md)).
+- ‘Restablecer puntuaciones’: vuelve a poner todas las puntuaciones a 0.
 
-Cuando se muestra una diapositiva End of Round durante un quiz, no se produce ninguna interacción con los participantes. Por ejemplo, podría utilizarla para mostrar el texto ‘End of Round 3’. Como antes, puede diseñar la diapositiva como desee, con vídeo, sonido e imágenes.
+![](../../assets/images/image417.webp){ loading=lazy }
 
-Al establecer una diapositiva como ‘End of Round’, hay otra opción, llamada ‘end of round action’, que se puede configurar. Puede establecerse en una de las siguientes opciones:
+Una ronda es el conjunto de diapositivas comprendidas entre:
 
-- Disable one player: descarta automáticamente al jugador con menos puntos. Si varios jugadores están empatados en la parte inferior de la lista de puntuaciones intermedias, el presentador del quiz selecciona qué jugador será descartado, utilizando las teclas de flecha del teclado o el mando a distancia del presentador del quiz. El jugador/equipo seleccionado se resalta con una luz roja parpadeante. Al pulsar la barra espaciadora del teclado, o el botón inferior del mando a distancia del presentador, se descarta al jugador seleccionado. Decidir qué jugador descartar cuando varios equipos tienen la misma puntuación queda fuera del alcance de QuizXpress Live; por ejemplo, un presentador del quiz podría plantear una pregunta de estimación y descartar al jugador cuya respuesta se aleje más de la correcta.
+- la primera diapositiva del quiz y la primera diapositiva de fin de ronda (ronda 1);
+- dos diapositivas de fin de ronda;
+- la diapositiva que sigue a la última diapositiva de fin de ronda y la última diapositiva del quiz.
 
-> ![](../../assets/images/image417.webp){ loading=lazy }
-
-- Manually dismiss players: el presentador del quiz puede seleccionar cualquier número de jugadores para descartar. Lo hace uno por uno, de nuevo utilizando el teclado o el mando a distancia del presentador para seleccionarlos. Más arriba se muestra un ejemplo de una diapositiva de quiz ‘End of Round, quizmaster selects losers’. El botón de ‘play’ en la parte inferior de la pantalla indica que el presentador del quiz ha terminado de descartar jugadores; al pulsarlo (selecciónelo con el teclado y pulse la barra espaciadora) el quiz continúa. El botón con la flecha giratoria deshace el proceso de descarte si el presentador del quiz descarta a alguien por error, tras lo cual puede volver a empezar a descartar jugadores.
-
-- Automatically dismiss players: con esta opción, el sistema deshabilita automáticamente un determinado número de jugadores (según lo configurado para la diapositiva en Studio), sin ninguna indicación visual para el público.
-
-Show scoreboard/Show round scores: el sistema muestra la clasificación de todo el quiz o de la ronda actual.
-
-Reset scores: restablece todas las puntuaciones al final de la ronda.
-
-Una ronda se define como el conjunto de diapositivas comprendidas entre:
-
-- La primera diapositiva del quiz y la primera diapositiva End of Round (ronda 1)
-
-- Dos diapositivas *End of Round*
-
-- La diapositiva que sigue a la última diapositiva *End of Round* y la última diapositiva del quiz
-
-A continuación puede ver un ejemplo de un quiz con tres rondas.
+El ejemplo siguiente muestra un quiz con tres rondas.
 
 ![](../../assets/images/image418.webp){ width="595" loading=lazy }
 
-Una diapositiva ‘End of Round’ también puede utilizarse para rondas de ‘Last Man Standing’. Cuando se utilizan preguntas ‘Last Man Standing’, los jugadores que responden incorrectamente son eliminados del quiz y ya no pueden seguir jugando. Cuando se muestra una diapositiva ‘End of Round’, todos los jugadores que están fuera de juego a causa de preguntas ‘Last Man Standing’ pueden volver a incorporarse.
+Una diapositiva de fin de ronda también termina una ronda ‘El último en pie’: todos los jugadores eliminados por preguntas El último en pie pueden volver a jugar.
 
 !!! note
+    En QuizXpress Director también puedes habilitar y deshabilitar jugadores, añadir jugadores nuevos durante un quiz y cambiar puntuaciones. Consulta [QuizXpress Director](../quizxpress-director/index.md).
 
-    Los jugadores\equipos también pueden activarse\desactivarse desde QuizXpress Director. En QuizXpress Director también puede añadir nuevos jugadores durante un quiz o modificar los puntos de un equipo. Consulte [QuizXpress Director](../quizxpress-director/index.md) para obtener más información sobre QuizXpress Director.*
+## Pregunta de prueba
 
-## Test Question
+Una ‘Pregunta de prueba’ se comporta como una pregunta normal, salvo que no se suman ni se restan puntos. Úsala para enseñar a los jugadores cómo funciona el sistema, por ejemplo como primera pregunta del quiz.
 
-Una diapositiva de quiz ‘Test Question’ se comporta igual que una diapositiva de quiz normal, salvo que no se suman ni se restan puntos cuando se ha respondido a la pregunta. Puede utilizarse para demostrar cómo funciona el sistema y suele usarse como primera pregunta de un quiz para que los jugadores se familiaricen con el sistema.
+## Demográfica { #demographic }
 
-## Demographic
+Una diapositiva ‘Demográfica’ divide a los jugadores en grupos que compiten entre sí, por ejemplo en un quiz de ‘batalla de sexos’ o ‘marketing contra finanzas’.
 
-El tipo de diapositiva de quiz ‘Demographic’ permite dividir a todos los jugadores en diferentes grupos que compiten entre sí (algunos ejemplos de este tipo de quizzes son ‘batalla de sexos’, ‘marketing contra finanzas’, etc.).
-
-Para utilizar esta funcionalidad, establezca el tipo de una diapositiva de quiz en ‘Demographic’ en QuizXpress Studio. Aparece entonces un campo de entrada en la cuadrícula de propiedades llamado ‘Demographic group’, donde puede introducir el nombre de un grupo demográfico (p. ej., ‘Males’). Para el diseño de la diapositiva de quiz, debe seleccionar un diseño que contenga una pregunta y ninguna respuesta. Introduzca un texto de pregunta que indique a los jugadores que un determinado grupo de personas debe pulsar su pulsador para convertirse en miembro de un grupo específico (p. ej., ‘Please press your buzzer if you are male’).
+Establece el tipo de la diapositiva en ‘Demográfica’ en QuizXpress Studio e introduce el nombre del grupo (por ejemplo ‘Hombres’) en el campo ‘Grupo demográfico’. Usa un diseño con una pregunta y sin respuestas, y pide a los jugadores de ese grupo que pulsen su pulsador, por ejemplo ‘Pulsa tu pulsador si eres hombre’. Consulta [Grupos demográficos](../../studio/slide-and-game-formats/demographic-groups.md).
 
 !!! note
+    También puedes dividir a los jugadores en grupos antes de que empiece el quiz, en Quiz Setup. Consulta [Agrupación de mandos](../../setup/setting-up-teams-the-teams-tab-page.md#agrupacion-de-mandos).
 
-    Como alternativa, puede dividir al público en grupos antes de que comience un quiz en QuizXpress Setup. Aquí puede definir qué mandos pertenecen a qué grupo. Para obtener más información, consulte [Agrupación de mandos](../../setup/setting-up-teams-the-teams-tab-page.md#agrupacion-de-mandos)*
+## El último en pie
 
-## Last Man Standing
-
-Una diapositiva de quiz de tipo ‘Last Man Standing’ elimina de la ronda del quiz a los jugadores que responden incorrectamente a una pregunta. Si tras la eliminación queda un solo jugador, ese jugador gana la ronda y el quiz avanza hasta la primera diapositiva End of Round que encuentre, o hasta el final del quiz. Sin embargo, si todos los jugadores restantes responden incorrectamente a una pregunta, ninguno de ellos es eliminado.
+Una pregunta ‘El último en pie’ elimina de la ronda a todos los jugadores que la responden mal. Si queda un jugador, ese jugador gana la ronda y el quiz pasa a la siguiente diapositiva de fin de ronda, o al final del quiz. Si todos los jugadores que quedan responden mal, no se elimina a ninguno.
 
 ## Preguntas de respuesta del público
 
-Este es un tipo de pregunta que puede utilizarse para recopilar datos/estadísticas arbitrarios de su público. Las respuestas dadas a una pregunta de respuesta del público se registran, pero no tienen ningún efecto en las puntuaciones. Después de una pregunta de respuesta del público, puede mostrar un gráfico con la tecla ‘C’ para ver la distribución de las respuestas dadas.
+Una pregunta de respuesta del público recoge opiniones o estadísticas de tu público. Las respuestas se registran, pero no afectan a las puntuaciones. Después, pulsa C para mostrar un gráfico con la distribución de las respuestas.
 
 ![](../../assets/images/image419.webp){ width="604" loading=lazy }
 
-## Pregunta Wager
+## Pregunta de apuesta
 
-Las preguntas Wager pueden utilizarse para que el público apueste sobre el resultado de la siguiente pregunta. Permiten crear preguntas ‘estilo Jeopardy’ en las que las personas arriesgan puntos según cuánto creen saber sobre un tema.
-
-Cuando establece una diapositiva de quiz en el tipo ‘Wager’, tiene el siguiente aspecto en QuizXpress Studio:
+En una pregunta de apuesta, los jugadores apuestan parte de su puntuación en la pregunta siguiente, como en Jeopardy. En QuizXpress Studio, una diapositiva de apuesta tiene este aspecto:
 
 ![](../../assets/images/image420.webp){ loading=lazy }
 
-El texto de la pregunta se cambia de forma predeterminada a “Please place your bet for the next question…”, pero puede cambiarlo más adelante por lo que desee. Las respuestas a este tipo de pregunta se utilizan para establecer el porcentaje de la puntuación que el jugador puede ganar o perder en la siguiente pregunta. Por ejemplo, si el jugador responde ‘C’ a esta pregunta, significa que apuesta el 66 % de su puntuación en la siguiente pregunta. Si responde correctamente a la siguiente pregunta, su puntuación aumenta un 66 %. Por supuesto, si utiliza un diseño de diapositiva con cinco respuestas, los porcentajes se distribuyen entre cinco opciones (0 %, 25 %, 50 %, 75 % y 100 %). También puede establecer el porcentaje manualmente haciendo clic en cualquiera de las respuestas y cambiando la propiedad ‘Wager %’.
+El texto de la pregunta es ‘Please place your bet for the next question…’ de forma predeterminada, pero puedes cambiarlo. Cada respuesta representa un porcentaje de la puntuación del jugador. Por ejemplo, un jugador que responde ‘C’ aquí apuesta el 66 % de su puntuación: una respuesta correcta a la pregunta siguiente le suma el 66 % a su puntuación y una incorrecta se lo resta. Con cinco respuestas, los porcentajes son 0 %, 25 %, 50 %, 75 % y 100 %. Puedes cambiar el porcentaje de una respuesta con su propiedad ‘Wager’.
 
-Las apuestas (Wager) también pueden utilizarse con un número de puntos en lugar de un porcentaje.
+Con ‘Tipo de apuesta’ establecido en ‘Puntos’, cada respuesta representa un número de puntos en lugar de un porcentaje.
+
+En una ronda Trivia Board, una apuesta se juega junto con la pregunta que la sigue, cuando los jugadores eligen esa casilla. Consulta [Apuesta](../../studio/slide-and-game-formats/wager.md) y [Ronda Trivia Board](../../studio/slide-and-game-formats/trivia-board-round.md).
+
+## Otros tipos de diapositiva
+
+Estos tipos de diapositiva también se reproducen en la pantalla del quiz; se describen con sus ajustes en la parte de Studio del manual:
+
+- [Majority Rules](../../studio/slide-and-game-formats/majority-rules.md)
+- [Speed Round](../../studio/slide-and-game-formats/speed-round.md)
+- [Pregunta de emparejamiento](../../studio/slide-and-game-formats/pairing-question.md)
+- [Ronda Trivia Board](../../studio/slide-and-game-formats/trivia-board-round.md)
+- [Ronda Trivia Ladder](../../studio/slide-and-game-formats/trivia-ladder-round.md)
+- [Trivia Feud](../../studio/slide-and-game-formats/trivia-feud.md)
+- [Ronda de Bingo](../../studio/slide-and-game-formats/bingo-round.md)
+- [Minijuegos](../../studio/slide-and-game-formats/minigame.md)

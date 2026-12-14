@@ -42,7 +42,7 @@ When the user connects, a data entry screen is presented, like the following exa
 
 ## Server and connectivity test
 
-When using ‘Remote server’ mode, you can select the server that is used to host your quiz session by clicking the ‘Configure proxy / server’ button. The default server is [www.buzzerpad.com](http://www.buzzerpad.com). This server is situated in the South-Central US. If you are based in Europe you may want to switch to [www.buzzerpad.eu](http://www.buzzerpad.eu) for lower latency.
+When using ‘Remote server’ mode, you can select the server that is used to host your quiz session by clicking the ‘Configure proxy / server’ button. The default server is [www.buzzerpad.com](http://www.buzzerpad.com). This server is in the United States. For lower latency, choose [www.buzzerpad.eu](https://www.buzzerpad.eu) in Europe or [www.buzzerpad.au](https://www.buzzerpad.au) in Australia and Asia-Pacific.
 
 In the same dialog you can tick ‘Connect via proxy server’ when your network only reaches the internet through a proxy, and enter its URL, user name and password.
 
@@ -68,7 +68,7 @@ Add and remove groups with ‘Add Group’ and ‘Remove Group’, or click ‘I
 
 ### Branding the mobile app
 
-When playing with the QuizXpress Smart Buzzer app, click ‘App Branding’ to set up your own branding: the colors, the welcome image (shown while players wait for the first question), the background image behind the questions and the footer logo. ‘Export’ saves a branding to a file and ‘Import’ reads it back, for example on another computer; ‘Reset’ returns to the QuizXpress branding:
+When playing with the QuizXpress Smart Buzzer app, click ‘App Branding’ to set up your own branding: the welcome image (shown while players wait for the first question), the background image behind the questions and the footer logo. ‘Export’ saves a branding to a file and ‘Import’ reads it back, for example on another computer; ‘Reset’ returns to the QuizXpress branding:
 
 ![The mobile app brand design dialog](../assets/images/setup-app-branding-dialog.webp){ width="400" loading=lazy }
 

@@ -1,100 +1,61 @@
 # Descripción general
 
-QuizXpress Mobile permite a los jugadores utilizar su teléfono móvil como dispositivo de entrada. Los jugadores pueden unirse a un quiz accediendo a nuestro sitio web buzzerpad (se requiere conexión a internet) e introduciendo el código PIN que se muestra en pantalla para conectarse.
+Con QuizXpress Mobile, los jugadores usan su propio teléfono o tableta como mando. Pueden unirse a un quiz entrando en nuestro sitio web buzzerpad (se necesita conexión a internet) e introduciendo el PIN que aparece en pantalla.
 
-QuizXpress Mobile también ofrece una forma de jugar con teléfonos móviles sin conexión a internet. En esta solución, los jugadores descargan la aplicación QuizXpress Smart Buzzer, disponible para iOS y Android. Se conecta un router Wi-Fi al ordenador y todos los jugadores se conectan a él con su teléfono. Tras iniciar un quiz, los jugadores pueden conectarse en la aplicación Smart Buzzer pulsando el botón *JOIN Wi-Fi Game*. La aplicación Smart Buzzer también permite jugar a través de internet introduciendo un código PIN.
+Los jugadores también pueden jugar sin conexión a internet. En ese caso usan la aplicación QuizXpress Smart Buzzer, disponible para iOS y Android. Se conecta un router Wi-Fi al ordenador y todos los jugadores conectan su teléfono a él. Cuando inicias el quiz, los jugadores tocan ‘Join local Wifi game’ en la aplicación Smart Buzzer. La aplicación también puede unirse a un quiz por internet con un PIN.
 
-Con esta incorporación, QuizXpress admite ahora:
+## Configuraciones posibles
 
-| **Escenario** |                                                                | **Internet requerido** | **Router Wi-Fi requerido** | **Dispositivo móvil requerido** | **Instalación de aplicación móvil requerida** |
-|--------------|----------------------------------------------------------------|-----------------------|---------------------------|----------------------------|-----------------------------------------|
-| 1            | Mandos inalámbricos de radiofrecuencia (RF)                    | No                    | No                        | No                         | No                                      |
-| 2            | Dispositivos móviles en buzzerpad.com mediante navegador web   | Sí                    | No                        | Sí                         | No                                      |
-| 3            | Dispositivo móvil con la aplicación Smart Buzzer en Wi-Fi local | No                   | Sí                        | Sí                         | Sí                                      |
-| 4            | Dispositivo móvil con la aplicación Smart Buzzer en buzzerpad.com mediante PIN | Sí    | No                        | Sí                         | Sí                                      |
+| Escenario | Los jugadores usan | Internet necesario | Router Wi-Fi necesario | Dispositivo móvil necesario | Aplicación móvil necesaria |
+|---|---|---|---|---|---|
+| 1 | Mandos inalámbricos de radiofrecuencia (RF) | No | No | No | No |
+| 2 | Navegador web en buzzerpad.com | Sí | No | Sí | No |
+| 3 | Aplicación Smart Buzzer en Wi-Fi local | No | Sí | Sí | Sí |
+| 4 | Aplicación Smart Buzzer en buzzerpad.com con un PIN | Sí | No | Sí | Sí |
 
-Todos los escenarios tienen ventajas e inconvenientes diferentes, y lo que más conviene utilizar depende de sus necesidades específicas.
+Cada escenario tiene sus ventajas e inconvenientes; cuál es el mejor depende de tu situación.
 
-<table>
-<colgroup>
-<col style="width: 23%" />
-<col style="width: 39%" />
-<col style="width: 36%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><strong>Escenario</strong></th>
-<th><strong>Ventajas</strong></th>
-<th><strong>Inconvenientes</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>1 Mandos RF inalámbricos</strong></td>
-<td><p>Sin dependencias externas de internet, Wi-Fi ni dispositivos móviles.</p>
-<p>Sencillo de usar para los jugadores.</p></td>
-<td>Sin capacidades de entrada ampliadas (solo ABCDEF y fastest finger). Logística de entregar los mandos a los jugadores y recogerlos después.</td>
-</tr>
-<tr class="even">
-<td><strong>2 Navegador en buzzerpad.com</strong></td>
-<td>No es necesario pedir a los jugadores que instalen una aplicación. Para grupos grandes de jugadores (hasta 2000).</td>
-<td>Se requiere una conexión a internet</td>
-</tr>
-<tr class="odd">
-<td><strong>3 Aplicación en Wi-Fi local</strong></td>
-<td><p>Comunicación rápida y de baja latencia.</p>
-<p>Compatible con el modo headless (sin pantalla central).</p>
-<p>Compatible con tipos de entrada ampliados.</p></td>
-<td>Con una infraestructura básica (router Wi-Fi estándar) solo se admiten grupos pequeños de unos 50 jugadores. Nota: si no hay conexión a internet ni de datos móviles, asegúrese de que los jugadores ya hayan descargado la aplicación con antelación</td>
-</tr>
-<tr class="even">
-<td><strong>4 Aplicación con internet completo</strong></td>
-<td><p>Compatible con grupos grandes</p>
-<p>Capacidades de entrada ampliadas</p>
-<p>No se necesita configuración de Wi-Fi local</p></td>
-<td>Se requiere una conexión a internet</td>
-</tr>
-</tbody>
-</table>
+| Escenario | Ventajas | Inconvenientes |
+|---|---|---|
+| 1 Mandos RF inalámbricos | No depende de internet, del Wi-Fi ni de los teléfonos de los jugadores. Sencillo de usar para los jugadores. | Entrada limitada (solo de la A a la F y fastest finger). Tienes que repartir los mandos y recogerlos después. |
+| 2 Navegador en buzzerpad.com | Los jugadores no tienen que instalar ninguna aplicación. Apto para grupos grandes de jugadores (hasta 2000). | Se necesita una conexión a internet. |
+| 3 Aplicación en Wi-Fi local | Comunicación rápida y de baja latencia. Tipos de entrada ampliados. | Un router Wi-Fi estándar solo admite grupos pequeños de unos 50 jugadores. Si en el local no hay internet ni datos móviles, los jugadores deben descargar la aplicación de antemano. |
+| 4 Aplicación por internet | Apto para grupos grandes. Tipos de entrada ampliados. No hace falta configurar un Wi-Fi local. | Se necesita una conexión a internet. |
 
-El mando móvil (tanto buzzerpad como la aplicación Smart Buzzer) tiene excelentes funciones:
+## Lo que ven los jugadores en su teléfono
 
-- Las preguntas se presentan íntegramente en el dispositivo móvil, incluidas las imágenes y los efectos.
+El mando móvil (tanto el sitio web buzzerpad como la aplicación Smart Buzzer) muestra la pregunta completa en el teléfono, incluidas las imágenes y los efectos de imagen. Además de la opción múltiple, admite tipos de pregunta que necesitan un teléfono:
 
-- Varios tipos de preguntas específicos para el uso de un teléfono móvil:
+- Preguntas numéricas, por ejemplo para pedir el resultado de una fórmula o un año histórico.
+- Preguntas de texto libre, con una o varias respuestas.
+- Preguntas de primera letra (de la A a la Z).
+- Preguntas de emparejar (relacionar los elementos de dos listas) y preguntas de zona activa (tocar la zona correcta de una imagen), nuevas en 8.6.
+- Preguntas de ordenación y preguntas con varias respuestas correctas: los jugadores primero ordenan o seleccionan las respuestas en su dispositivo y después envían el resultado de una sola vez.
+- Votaciones de apuesta, de respuesta del público y de minijuegos, como opción múltiple.
+- Trivia Feud, con varios campos de entrada.
+- Cartones de Bingo, con un botón para cantar Bingo (consulta [Ronda de Bingo](../../studio/slide-and-game-formats/bingo-round.md)).
+- Banners de texto e imágenes a pantalla completa entre las preguntas.
 
-  - Preguntas numéricas, por ejemplo para pedir el resultado de una fórmula o un año histórico.
+Otras funciones del mando móvil:
 
-  - Preguntas de texto libre (respuesta única o múltiple)
+- Puntos de bonificación por rapidez para los tres jugadores más rápidos que respondan correctamente. También puedes limitar cuántas veces puede ganar puntos de bonificación un mismo jugador (‘Máx. por jugador:’ en el formulario del botón ‘Speed Bonus’, consulta [Pregunta](../../studio/slide-and-game-formats/question.md)).
+- Información después de cada pregunta (acierto o fallo, puntos ganados), el gráfico de respuestas cuando lo muestras en pantalla, las puntuaciones intermedias (con grupos, también las de los grupos) y las puntuaciones finales, reveladas por pasos.
+- Modo headless: presentas el quiz sin pantalla central y los jugadores lo juegan todo en su teléfono. El modo headless no es posible en combinación con mandos o pulsadores físicos: configura solo dispositivos móviles.
+- Control remoto del quiz con la aplicación QuizXpress Director para iOS y Android, consulta [Aplicación de control remoto: Mobile Director](using-the-mobile-apps.md#aplicacion-de-control-remoto-mobile-director).
 
-  - Preguntas de primera letra (A-Z)
+En el mando web, los jugadores también pueden añadir una foto de perfil, jugar comodines y chatear con el presentador. Consulta [Uso del mando móvil basado en web](using-the-web-based-mobile-keypad.md).
 
-- Puntos de bonificación personalizables para los 3 equipos más rápidos en responder correctamente.
+La aplicación Smart Buzzer añade:
 
-- Experiencia mejorada para las preguntas de ordenación y las preguntas con varias respuestas correctas. Los usuarios pueden ordenar primero las respuestas en su dispositivo y después enviar el resultado a QuizXpress de una sola vez.
+- Unirse a un quiz en una red Wi-Fi local, sin internet.
+- Tu propia imagen de marca: en Quiz Setup, ‘Personalización de la app’ define un logotipo en el pie, una imagen de bienvenida (que se muestra mientras los jugadores esperan la primera pregunta) y una imagen de fondo detrás de las preguntas. El mando web también muestra la imagen de bienvenida. La personalización no está disponible con una licencia QuizXpress Home. Consulta [Personalización de marca de la aplicación móvil](../../setup/setting-up-mobile-keypad-support.md#personalizacion-de-marca-de-la-aplicacion-movil).
+- Sintonías de equipo elegidas por los jugadores. Si defines una carpeta de sintonías (consulta [Configuración de los sonidos: la pestaña Sounds](../../setup/configuring-sounds-the-sounds-tab-page.md)), los jugadores ven una lista de todos los fragmentos de sonido que contiene y cada jugador elige una sintonía. Quiz Show la reproduce:
+    - con los puntos de bonificación: la sintonía del jugador que dio primero la respuesta correcta, cuando se muestra la pantalla de puntos de bonificación;
+    - en una pregunta de fastest finger: la sintonía del jugador que pulsó primero, mientras su nombre aparece en pantalla;
+    - con las puntuaciones intermedias: la sintonía del jugador que va primero, cuando se muestra la clasificación.
 
-- Funcionalidad de control remoto mediante la aplicación Mobile QuizXpress Director, disponible para iOS y Android. Consulte [Aplicación de control remoto: Mobile Director](using-the-mobile-apps.md#aplicacion-de-control-remoto-mobile-director) para obtener más información.
+## Ejemplos
 
-Además de las funciones anteriores, la aplicación Smart Buzzer ofrece algunas funciones adicionales:
-
-- Branding designer para personalizar la aplicación móvil con logotipos y colores.
-
-- Compatibilidad con el «modo headless» para presentar un quiz sin pantalla central.
-
-- Jingles de equipo seleccionables por el usuario. Si ha configurado el uso de jingles definiendo la carpeta Jingles en los ajustes (consulte [Configuración de los sonidos: la pestaña Sounds](../../setup/configuring-sounds-the-sounds-tab-page.md) ), se mostrará a los jugadores una lista de todos los fragmentos de sonido disponibles. Cada jugador puede elegir un jingle que se utilizará durante la partida en las siguientes situaciones:
-
-<!-- -->
-
-- Puntos de bonificación: el sonido del jugador que fue el primero en dar la respuesta correcta se reproduce cuando se muestra la pantalla de puntos de bonificación.
-
-- Fastest finger: se reproduce el sonido del jugador que pulsó primero, y el nombre del jugador aparece en pantalla en el quiz player.
-
-- Resúmenes de puntuación intermedios: el sonido del jugador que ocupa el primer puesto se reproduce al mostrar la clasificación.
-
-Algunos ejemplos de escenarios admitidos son:
-
-- Un DJ que presenta un quiz en un pub local sin cobertura 4G. Los clientes descargan la aplicación una sola vez y se conectan a un router Wi-Fi local para participar. El pub no tiene televisor, así que el presentador utiliza el modo headless. El DJ ha personalizado la aplicación con el estilo de su propia empresa mediante el QuizXpress Branding Designer.
-
-- Una gran empresa de eventos que presenta un quiz para un grupo numeroso. La empresa no quiere que el público instale una aplicación, por lo que utiliza buzzerpad.com y un código PIN para que la gente participe. El quiz se presenta en una enorme pantalla que muestra vídeos, sonido e imágenes.
-
-- Una empresa de eventos que transmite un quiz por internet a miles de jugadores, utilizando un código PIN en modo servidor. La empresa vendió entradas a los jugadores de antemano; las entradas se validan cuando un jugador se conecta a la partida e introduce su código en la ventana emergente que aparece.
+- Un DJ presenta un quiz en un pub sin cobertura 4G. Los clientes descargan la aplicación una vez y se conectan a un router Wi-Fi local para participar. El pub no tiene televisor, así que el DJ usa el modo headless. La aplicación muestra el logotipo y las imágenes del DJ, definidos con ‘Personalización de la app’.
+- Una empresa de eventos presenta un quiz para un público numeroso. La empresa no quiere que el público instale una aplicación, así que la gente se une en buzzerpad.com con un PIN. El quiz se presenta en una pantalla enorme con vídeos, sonido e imágenes.
+- Una empresa de eventos transmite un quiz por internet a miles de jugadores, con un PIN en modo servidor. Los jugadores compraron una entrada de antemano; la entrada se comprueba cuando un jugador se une a la partida (consulta [Ganar dinero vendiendo entradas](making-money-by-selling-tickets.md)).

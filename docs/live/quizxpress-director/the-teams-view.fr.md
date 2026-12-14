@@ -1,53 +1,64 @@
-# La vue Teams
+# La vue Joueurs / Equipes
 
-La vue « Teams » offre un aperçu de tous les joueurs/équipes actuellement actifs dans le système. Vous pouvez voir leur nom, le groupe (facultatif) auquel ils appartiennent, le keypad assigné, le score, la dernière réponse enregistrée et le temps total passé à répondre (les équipes sont classées par score ; à score égal, le temps total passé sur l’ensemble des questions est pris en compte), ainsi que l’état activé ou non d’un joueur.
+L’onglet ‘Joueurs / Equipes’ donne un aperçu de tous les joueurs/équipes actuellement actifs dans le système. Vous voyez leur nom, le groupe (facultatif) auquel ils appartiennent, le boîtier attribué, le score, la dernière réponse, le temps total passé à répondre et si le joueur est activé. Les joueurs sont classés par score ; à score égal, le temps total passé sur l’ensemble des questions les départage. Cliquez sur un en-tête de colonne pour trier sur cette colonne.
 
 ![](../../assets/images/image443.webp){ width="592" loading=lazy }
 
-La barre d’outils permet d’effectuer les actions suivantes :
+Deux colonnes n’apparaissent que lorsqu’elles sont utilisées :
 
-- **Disable/Enable** : désactiver/activer un joueur
+- **Avatar** – la photo de profil qu’un joueur a choisie sur un buzzer mobile ou web. Pointez une photo pour la voir en plus grand, avec un bouton ‘Rejeter Avatar’ en dessous.
+- **Ticket** – le billet de chaque joueur, lorsque vous [vendez des billets](../using-mobile-keypads/making-money-by-selling-tickets.md) pour la session.
 
-- **Disable Others : désactiver tous les autres joueurs, sauf le ou les joueurs sélectionnés.**
+## Trouver un joueur
 
-- **Modifier les informations d’un joueur : affiche une fenêtre permettant de modifier le nom de l’équipe, le groupe (le cas échéant), le keypad et le score. Un double-clic sur la liste affiche le même formulaire :**
+Avec beaucoup de joueurs, utilisez les champs de recherche au-dessus de la liste : ‘Rechercher des joueurs…’ filtre sur le nom, ‘Rechercher des groupes…’ sur le groupe. Saisissez une partie du texte ; les majuscules et minuscules n’ont pas d’importance. Pour un filtre plus précis, saisissez une expression régulière entre barres obliques : par exemple, `/^[^0-9]*$/` trouve les noms sans chiffre. Tant qu’un filtre est actif, la barre indique combien de joueurs sont affichés, par exemple ‘3 sur 20’. Appuyez sur Échap ou cliquez sur le bouton d’effacement pour afficher de nouveau tous les joueurs.
 
-> ![](../../assets/images/image444.webp){ width="355" loading=lazy }
+## Barre d’outils
 
-- **Ajouter un nouveau joueur/une nouvelle équipe pendant un quiz : affiche la même fenêtre que pour la modification d’une équipe/d’un joueur. Ajouter un joueur peut être utile si un nouveau joueur doit être ajouté alors que le show de quiz est déjà en cours. Si le keypad assigné est hors de la plage de la configuration actuelle du récepteur (par exemple, vous ne pouvez pas ajouter le keypad 105 si votre configuration de keypads indique « 1-100 »), le keypad sera ajouté à la configuration et le récepteur se réinitialisera.**
+- **Rafraîchir** – recharger la liste.
+- **Désactiver** / **Activer** – désactiver ou activer le ou les joueurs sélectionnés. Un joueur désactivé ne peut pas répondre, mais reste dans les récapitulatifs des scores.
+- **Désactiver les autres** – désactiver tous les autres joueurs, pour que seuls le ou les joueurs sélectionnés puissent répondre.
+- **Editer** – modifier le joueur sélectionné dans la fenêtre ‘Editer les données du joueur’ (voir ci-dessous). Un double-clic sur un joueur fait la même chose. Si plusieurs joueurs sont sélectionnés, la fenêtre ‘Modifier les joueurs / équipes’ s’ouvre (voir ci-dessous).
+- **Ajouter une Equipe** – ajouter un joueur/une équipe pendant le quiz, dans la même fenêtre. C’est pratique lorsqu’un nouveau joueur arrive alors que le show est déjà en cours. Si le boîtier est hors de la plage de la configuration actuelle du récepteur (par exemple le boîtier 105 alors que votre configuration de boîtiers est ‘1-100’), Director propose d’étendre la plage ; le récepteur redémarre alors.
+- **Retirer Equipe** – supprimer le joueur/l’équipe sélectionné(e). Contrairement à la désactivation, le joueur est supprimé définitivement : il n’apparaît plus dans les récapitulatifs des scores.
+- **Annuler la dernière question** – annuler les modifications de score de la dernière question, par exemple si le quiz contient une erreur.
+- **Edit Scores** – modifier les scores de tous les joueurs dans un tableau :
 
-- **Delete team : supprime un joueur/une équipe. Contrairement à la désactivation/activation des équipes, cette action supprime définitivement l’équipe — elle n’apparaîtra plus dans les aperçus des scores.**
+    ![](../../assets/images/image446.webp){ width="229" loading=lazy }
 
-- **Show Bingo card : lorsque vous jouez une manche de Bingo, vous pouvez demander la carte de Bingo du joueur sélectionné. Les cases jouées sont marquées en vert. Vous ne pouvez pas voir les cases cochées par le joueur.**
+- **Réinitialiser les scores** – remettre à 0 tous les scores et le temps total passé.
+- **Importer** – importer les joueurs, leurs scores et éventuellement leurs boîtiers d’une session précédente. Disponible uniquement sur l’écran d’accueil. Après l’import, l’écran d’enregistrement des boîtiers est sauté.
+- **Afficher carte de bingo** – pendant une manche de Bingo, afficher la carte de Bingo du joueur sélectionné. Les cases jouées sont marquées en vert ; vous ne voyez pas les cases que le joueur a cochées.
 
-> ![](../../assets/images/image445.webp){ width="201" loading=lazy }
+    ![](../../assets/images/image445.webp){ width="201" loading=lazy }
 
-- **Undo : annule les modifications de score effectuées pendant la dernière question. Cela peut aider à annuler des points si, par exemple, le quiz contient une erreur.**
+## Modifier un joueur
 
-- **Reset scores** : remet à 0 tous les scores et le temps total passé.
+La fenêtre ‘Editer les données du joueur’ contient le nom (‘Nom’), le groupe (‘Groupe’), le boîtier (‘Boîtiers’) et le score (‘Score’) du joueur, les numéros ‘Contrôleur Galaxy’ et ‘Tableau des scores’ (uniquement lorsque des appareils Galaxy ou des tableaux de scores sans fil sont activés), et les ‘Remarques’ (les notes saisies pour l’équipe dans Quiz Setup). Le boîtier d’un joueur mobile ne peut pas être modifié.
 
-- **Edit Scores : modifier facilement les scores de toutes les équipes dans un tableau**
+![](../../assets/images/image444.webp){ width="355" loading=lazy }
 
-![](../../assets/images/image446.webp){ width="229" loading=lazy }
+## Modifier plusieurs joueurs à la fois
 
-- **Import** : importer les résultats (points et assignation des keypads) d’un quiz précédent.
+Sélectionnez plusieurs joueurs avec Maj+clic et/ou Ctrl+clic, puis cliquez sur ‘Editer’ pour ouvrir ‘Modifier les joueurs / équipes’ :
 
-- **Ajouter/retirer des points pour plusieurs équipes, ou regrouper dynamiquement des équipes. Sélectionnez plusieurs lignes avec Maj et/ou Ctrl+clic, puis cliquez sur le bouton Edit de la barre d’outils pour ouvrir le formulaire suivant :**
+![](../../assets/images/image447.webp){ width="478" loading=lazy }
 
-> ![](../../assets/images/image447.webp){ width="478" loading=lazy }
->
-> Saisissez un nom de groupe (ou sélectionnez un groupe existant dans la liste) ou modifiez le champ Score Addition pour modifier les points de toutes les équipes sélectionnées.
->
-> Lorsque vous faites un clic droit, un menu contextuel apparaît, contenant un sous-ensemble des boutons ci-dessus, ainsi que d’autres fonctions, telles que :
+Saisissez un nom de groupe (ou sélectionnez un groupe existant dans la liste) pour placer les joueurs sélectionnés dans un groupe, ou remplissez ‘Addition de Score’ pour leur ajouter ou retirer des points à tous.
 
-- Ajouter ou retirer facilement des points (utile, par exemple, pour une activité se déroulant en dehors du quiz). Les options d’ajout et de retrait de points disposent chacune d’un sous-menu avec des valeurs prédéfinies. Lorsque vous choisissez l’une de ces valeurs, les options Add et Subtract affichées dans le menu sont remplacées par cette valeur, qui sert de raccourci pour les modifications suivantes.
+## Menu contextuel
 
-- L’option « add points and animate » affiche une grande coche verte au centre de l’écran. « Subtract and animate » affiche une grande croix rouge au centre de l’écran.
+Faites un clic droit sur un joueur pour ces commandes :
 
-- L’option « vote » vous permet de saisir un vote pour un joueur (peut, par exemple, servir pour des tests)
-
-- Si vous avez envie de vous amuser, vous pouvez laisser une IA « charrier » publiquement un joueur après une mauvaise réponse. Vous pouvez choisir un charriage gentil ou méchant (le plus « méchant » que puisse faire une IA). La génération tient compte de la question posée, du nom du joueur et de la mauvaise réponse donnée, et est lue à voix haute avec une voix générée par IA.
+- **Activer**, **Désactiver**, **Désactiver les autres**, **Tout activer** (active tous les joueurs).
+- **Modifier**, **Supprimer**.
+- **Ajouter des points** / **Soustraire des points** – chacun avec un sous-menu de valeurs prédéfinies (1, 2, 5, 10, 25, 50, 100), utile pour des activités en dehors du quiz. Une fois une valeur utilisée, elle est aussi proposée directement en haut du menu (par exemple ‘Ajouter 5 points’), comme raccourci.
+- **Ajouter des points et animer** / **Soustraire des points et animer** – la même chose, avec une grande coche verte ou une grande croix rouge au centre de l’écran du quiz.
+- **Vote** – pendant le compte à rebours d’une question à choix multiple : saisir une réponse pour le joueur, par exemple pour faire un test.
+- **Buzzez !**, **Buzz & Correct**, **Buzz & Incorrect** – pendant le compte à rebours d’une question ouverte (fastest finger) : faire buzzer le joueur, et éventuellement juger sa réponse aussitôt.
+- **Rôtissage IA doux** / **Rôtissage IA moyen** – si vous avez envie de vous amuser, laissez l’IA « charrier » publiquement un joueur après une mauvaise réponse, gentiment ou aussi méchamment qu’une IA en est capable. Le texte tient compte de la question, du nom du joueur et de la mauvaise réponse, et il est lu à voix haute avec une voix générée par IA.
+- **Rejeter Avatar** – supprimer la photo de profil du joueur. Le joueur peut en choisir une nouvelle.
+- **Bloquer l'avatar** – supprimer la photo de profil et ignorer les nouvelles photos de ce joueur.
 
 !!! note
-
-    cette option nécessite 5 crédits IA (disponibles dans notre boutique) et une connexion Internet fonctionnelle.*
+    Le charriage par IA nécessite 5 crédits IA (disponibles dans notre boutique) et une connexion Internet fonctionnelle.

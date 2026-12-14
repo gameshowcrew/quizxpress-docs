@@ -1,21 +1,38 @@
 # La vue Questions
 
-L’onglet « Questions » offre un aperçu de toutes les questions du quiz chargé. Vous pouvez voir les miniatures de toutes les diapositives et, si vous sélectionnez une question, la question, les réponses et la documentation s’affichent dans le volet de droite (notez qu’il ne s’agit pas d’une représentation graphique complète).
+L’onglet ‘Questions’ donne un aperçu de toutes les diapositives du quiz chargé. Sélectionnez une diapositive dans la liste pour voir sa question, ses réponses et ses notes dans le volet de droite (il ne s’agit pas d’une représentation graphique complète de la diapositive).
 
 ![](../../assets/images/image442.webp){ width="582" loading=lazy }
 
-La barre d’outils permet d’effectuer les actions suivantes :
+## Barre d’outils
 
-- **Go to question : accéder à une question précise (possible uniquement lorsqu’aucune question n’est en cours de compte à rebours). Pour cela, cliquez sur une autre question dans la liste, puis sur « Go to question ».**
+- **Aller à la question** – passer à une question précise (uniquement lorsqu’aucune question n’est en cours de compte à rebours). Cliquez sur une autre question dans la liste, puis sur ‘Aller à la question’.
+- **Aller à la fin** – passer à la fin du quiz (uniquement lorsqu’aucune question n’est en cours de compte à rebours). Le récapitulatif des scores finaux s’affiche.
+- **Modifier la question** – modifier sur-le-champ la question sélectionnée : corriger une faute d’orthographe, changer la bonne réponse, etc.
+- **Changer compte à rebours** – ajuster la durée du compte à rebours de vos questions.
+- **Mise en page : Horizontal / Vertical** – placer la liste et le volet de droite côte à côte ou l’un au-dessus de l’autre.
+- **Thème** (à droite) – couleurs ‘Clair’, ‘Sombre’ ou ‘Automatique (comme Windows)’ pour Director. Voir [Thème et options de Director](quizxpress-director-dark-mode.md).
 
-- **Go to end : accéder à la fin du quiz (possible uniquement lorsqu’aucune question n’est en cours de compte à rebours). Un clic sur ce bouton affiche l’aperçu des scores finaux.**
+## La liste des diapositives
 
-- **Edit question : modification immédiate de la question sélectionnée (corriger l’orthographe, changer la bonne réponse, etc.)**
+La liste affiche en vert les diapositives déjà jouées et en jaune la diapositive en cours, dans le thème clair comme dans le thème sombre.
 
-- **Edit timing** : ajuster le chronométrage de vos questions (durée du compte à rebours)
+Double-cliquez sur une diapositive pour la modifier, comme avec ‘Modifier la question’ :
 
-- **Layout Horizontal/Vertical : basculer entre une disposition horizontale et verticale**
+- Une question ouvre la fenêtre de modification de cette question.
+- Une diapositive de mini-jeu ouvre la configuration de ce mini-jeu, pour la modifier « à la volée ». Par exemple, dans un quiz avec plusieurs mini-jeux Wheel of Fortune qui distribuent des lots aux gagnants des manches, vous pouvez retirer un lot de la roue suivante une fois qu’il a été gagné.
+- Une diapositive Bingo ouvre les paramètres de la manche de Bingo, par exemple pour changer les motifs avant le début de la manche. Voir [Modifier les motifs de Bingo pendant une session de Bingo](../../studio/slide-and-game-formats/bingo-round.md#modifier-les-motifs-de-bingo-pendant-une-session-de-bingo).
+- Une diapositive Trivia Feud ouvre son sondage et son titre, sauf pendant que cette diapositive est jouée.
+- Les manches Trivia Ladder, Trivia Board et les vidéos plein écran n’ont rien à modifier : Director indique ‘Il n'y a rien à modifier sur cette diapositive.’
 
-La liste des questions indique visuellement les questions déjà visitées (en vert) ainsi que la question en cours (en jaune).
+## Le volet de droite
 
-Lorsque la diapositive sélectionnée est une diapositive de mini-jeu, vous pouvez double-cliquer sur cette entrée pour modifier « à la volée » la configuration enregistrée. Un exemple d’utilisation : un quiz comportant plusieurs mini-jeux Wheel of Fortune servant à distribuer une série de lots aux gagnants des manches : une fois un lot attribué, vous pouvez vouloir le retirer de la Wheel of Fortune suivante si vous n’avez qu’un exemplaire de ce lot.
+Le volet de droite affiche la diapositive sélectionnée :
+
+- Le texte de la question, avec les réponses en dessous. Les bonnes réponses sont marquées en vert.
+- Les notes de la diapositive (rédigées dans Quiz Studio), sous les réponses. Utilisez les boutons de zoom au-dessus des notes pour agrandir ou réduire le texte.
+- Pour une diapositive Bingo : le type de Bingo, le premier motif et, si la manche utilise des cartes papier, le nombre de ‘Printed cards’ (cartes imprimées).
+- Pour une diapositive Trivia Feud : un aperçu du tableau du sondage.
+- Pour une diapositive de mini-jeu : le nom du mini-jeu ; double-cliquez pour modifier sa configuration.
+
+À la fin d’une question avec vote, les statistiques des votes apparaissent sous les onglets. Voir [Statistiques des votes](index.md#statistiques-de-vote).

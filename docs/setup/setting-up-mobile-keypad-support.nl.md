@@ -42,7 +42,7 @@ Wanneer de gebruiker verbinding maakt, wordt een gegevensinvoerscherm getoond, z
 
 ## Server en verbindingstest
 
-Bij gebruik van de modus ‘Via server op het Internet’ kunt u de server selecteren waarop uw quizsessie wordt gehost door op de knop ‘Configureer proxy / server’ te klikken. De standaardserver is [www.buzzerpad.com](http://www.buzzerpad.com). Deze server staat in het zuidelijk-centrale deel van de VS. Als u in Europa woont, kunt u beter overschakelen naar [www.buzzerpad.eu](http://www.buzzerpad.eu) voor een lagere latentie.
+Bij gebruik van de modus ‘Via server op het Internet’ kunt u de server selecteren waarop uw quizsessie wordt gehost door op de knop ‘Configureer proxy / server’ te klikken. De standaardserver is [www.buzzerpad.com](http://www.buzzerpad.com). Deze server staat in de VS. Kies voor een lagere latentie [www.buzzerpad.eu](https://www.buzzerpad.eu) in Europa of [www.buzzerpad.au](https://www.buzzerpad.au) in Australië en Azië-Pacific.
 
 In hetzelfde dialoogvenster kunt u ‘Verbinden via proxy server’ aanvinken wanneer uw netwerk het internet alleen via een proxy bereikt, en de URL, gebruikersnaam en het wachtwoord daarvan invoeren.
 
@@ -68,7 +68,7 @@ Met ‘Toevoegen’ en ‘Verwijderen’ voegt u groepen toe of verwijdert u ze,
 
 ### De mobiele app voorzien van uw eigen branding
 
-Wanneer u speelt met de QuizXpress Smart Buzzer-app, klikt u op ‘App branding’ om uw eigen branding in te stellen: de kleuren, de welkomstafbeelding (getoond terwijl spelers op de eerste vraag wachten), de achtergrondafbeelding achter de vragen en het logo in de voettekst. ‘Exporteren’ slaat een branding op in een bestand en ‘Importeren’ leest die weer in, bijvoorbeeld op een andere computer; ‘Herstellen’ zet de QuizXpress-branding terug:
+Wanneer u speelt met de QuizXpress Smart Buzzer-app, klikt u op ‘App branding’ om uw eigen branding in te stellen: de welkomstafbeelding (getoond terwijl spelers op de eerste vraag wachten), de achtergrondafbeelding achter de vragen en het logo in de voettekst. ‘Exporteren’ slaat een branding op in een bestand en ‘Importeren’ leest die weer in, bijvoorbeeld op een andere computer; ‘Herstellen’ zet de QuizXpress-branding terug:
 
 ![Het dialoogvenster voor de huisstijl van de app](../assets/images/setup-app-branding-dialog.webp){ width="400" loading=lazy }
 

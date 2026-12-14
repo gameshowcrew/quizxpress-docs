@@ -8,7 +8,7 @@ Dit tabblad in Director toont de QuizXpress-mediaspeler. Met de mediaspeler kunt
 
 - Een MP3-bestand afspelen
 
-- Een promo-afbeelding tonen in de Smart Buzzer-app
+- Een promo-afbeelding of -video tonen op de mobiele apparaten met ‘Weergeven op mobiel’ (bestanden tot 5 MB, zie [Promo’s](../using-mobile-keypads/using-the-mobile-apps.md#promos))
 
 - De video op de huidige dia opnieuw afspelen/hervatten
 
@@ -30,7 +30,7 @@ Bij veel mediabestanden gebruikt u het zoekveld boven de lijst om snel een besta
 
 ![Medialijst gefilterd met het zoekveld](../../assets/images/media-player-search.webp){ width="605" loading=lazy }
 
-Terwijl u in het zoekveld typt, gaan toetsen zoals Spatie, 'C' en 'S' naar het veld en activeren ze de Director-sneltoetsen niet. Het zoeken filtert alleen de lijst; het soundboard behoudt al zijn pads.
+Terwijl u in het zoekveld typt, gaan toetsen zoals de spatiebalk, 'C' en 'S' naar het veld en activeren ze de Director-sneltoetsen niet. Het zoeken filtert alleen de lijst; het soundboard behoudt al zijn pads.
 
 ## Het soundboard
 
@@ -41,6 +41,8 @@ Naast de lijst heeft het tabblad Media speler een soundboard: een raster van kle
 - Het pad dat wordt afgespeeld licht op en toont de resterende tijd en een voortgangsbalk. Een gepauzeerd pad toont een pauzesymbool.
 - Klik nogmaals op een afspelend pad om het te stoppen.
 - Pads die niet actief zijn tonen de lengte van hun bestand.
+- Klik op een leeg pad om er een bestand voor te kiezen.
+- Staat het bestand van een pad niet meer in de mediamap, dan meldt het pad dat.
 
 Als u op een pad klikt, wordt ook het bijbehorende bestand in de lijst geselecteerd, zodat de knoppen voor afspelen, pauzeren, stoppen en terugspoelen in de werkbalk op dat bestand werken.
 
@@ -53,7 +55,7 @@ Met de knoppen 'Lijst' en 'Soundboard' rechts in de werkbalk toont u de lijst, h
 De eerste keer dat u het soundboard opent, wordt het automatisch gevuld met uw mediabestanden. Zo rangschikt u het zelf:
 
 - Sleep een bestand uit de lijst naar een pad.
-- Sleep bestanden rechtstreeks vanuit Windows Verkenner naar een pad. Ze worden aan de medialijst toegevoegd (gekopieerd naar de mediamap, net als met 'Toevoegen') en op dat pad gezet. Als u meerdere bestanden tegelijk loslaat, komen de overige op de volgende lege pads terecht.
+- Sleep bestanden rechtstreeks vanuit Windows Verkenner naar een pad. Ze worden aan de medialijst toegevoegd (gekopieerd naar de mediamap, net als met 'Bestanden toevoegen') en op dat pad gezet. Als u meerdere bestanden tegelijk loslaat, komen de overige op de volgende lege pads terecht.
 - Sleep een pad naar een ander pad om ze te verwisselen.
 
 Zodra u het bord zelf heeft aangepast, worden nieuwe mediabestanden er niet meer automatisch aan toegevoegd. Gebruik 'Lege pads vullen met mediabestanden' (zie hieronder) om ze toe te voegen.
@@ -65,7 +67,7 @@ Zodra u het bord zelf heeft aangepast, worden nieuwe mediabestanden er niet meer
 Klik met de rechtermuisknop op een pad om:
 
 - Het te laten 'Afspelen' of te 'Stoppen'.
-- 'Bestand': te kiezen welk mediabestand het pad afspeelt. Naast uw mediabestanden kan een pad ook het geluid of de video van de huidige dia bedienen ('Dia-geluid' en 'Dia-video').
+- 'Bestand': te kiezen welk mediabestand het pad afspeelt. Naast uw mediabestanden kan een pad ook het geluid of de video van de huidige dia bedienen ('Slide geluid' en 'Slide Video').
 - 'Label': het pad een korte naam te geven, bijvoorbeeld 'Applaus' in plaats van een lange bestandsnaam. Laat het leeg om weer de bestandsnaam te tonen.
 - 'Kleur': een kleur te kiezen, of 'Automatisch' om de pads per kolom te kleuren.
 - 'Pad leegmaken': het bestand van het pad te verwijderen. Het bestand blijft in de medialijst staan.
@@ -73,7 +75,7 @@ Klik met de rechtermuisknop op een pad om:
 Hetzelfde menu, dat ook beschikbaar is als u met de rechtermuisknop op het bord rond de pads klikt, heeft opties voor het hele bord:
 
 - 'Rastergrootte': van 3 × 4 tot 8 × 8 pads. Pads behouden hun plaats wanneer u de grootte wijzigt.
-- 'Klikken op een afspelend pad': kies of een klik op een afspelend pad het stopt (de standaard), opnieuw start, of pauzeert en hervat.
+- 'Klikken op een spelende pad': kies of een klik op een afspelend pad het stopt (de standaard), opnieuw start, of pauzeert en hervat.
 - 'Lege pads vullen met mediabestanden': zet de mediabestanden die nog niet op het bord staan op de lege pads.
 - 'Alle pads leegmaken': maakt het bord leeg. Uw mediabestanden blijven behouden.
 

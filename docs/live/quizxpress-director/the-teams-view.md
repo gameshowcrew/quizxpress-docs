@@ -1,53 +1,64 @@
-# The Teams view
+# The Players / Teams view
 
-The ‘Teams’ view provides an overview of all the players/teams currently active on the system. You can see their name, the (optional) group they’re in, assigned keypad, score, last recorded response, and total time spent answering (teams are ranked by score; if scores are equal, the total time spent across all questions is taken into consideration), as well as whether a player is enabled.
+The ‘Players / Teams’ tab provides an overview of all the players/teams currently active on the system. You see their name, the (optional) group they're in, the assigned keypad, the score, the last response, the total time spent answering and whether a player is enabled. Players are ranked by score; with equal scores, the total time spent on all questions decides. Click a column header to sort on that column.
 
 ![](../../assets/images/image443.webp){ width="592" loading=lazy }
 
-With the toolbar, you can perform the following actions:
+Two columns only appear when they are used:
 
-- **Disable/Enable** a player
+- **Avatar** – the profile picture a player chose on a mobile or web buzzer. Point at a picture to see it larger, with a ‘Reject Avatar’ button below it.
+- **Ticket** – the ticket of each player, when you [sell tickets](../using-mobile-keypads/making-money-by-selling-tickets.md) for the session.
 
-- **Disable Others – disable all other players except the selected player(s).**
+## Finding a player
 
-- **Edit the details of a player: shows a window enabling you to modify team name, group (if applicable), keypad, and score. Double-clicking the list also shows the same form:**
+With many players, use the search fields above the list: ‘Search players…’ filters on the name, ‘Search groups…’ on the group. Type part of the text; upper and lower case don't matter. For more control, type a regular expression between slashes: for example, `/^[^0-9]*$/` finds names without a number. While a filter is active, the bar shows how many players are shown, for example ‘3 of 20’. Press Esc or click the clear button to show all players again.
 
-> ![](../../assets/images/image444.webp){ width="355" loading=lazy }
+## Toolbar
 
-- **Add a new player/team during a quiz: shows the same window as when editing a team/player. Adding a player may come in handy if a new player needs to be added while the quiz show is already in progress. If the assigned keypad is out of range for the receiver’s current configuration (for example, you cannot add keypad 105 if your keypad configuration states “1-100”), the keypad will be added to the configuration and the receiver will reinitialize.**
+- **Refresh** – reload the list.
+- **Disable** / **Enable** – disable or enable the selected player(s). A disabled player can't answer, but stays in the score overviews.
+- **Disable Others** – disable all other players, so only the selected player(s) can answer.
+- **Edit Team** – edit the selected player in the ‘Edit player/team data’ window (see below). Double-clicking a player does the same. With several players selected, it opens ‘Edit multiple player/team data’ (see below).
+- **Add Team** – add a new player/team during the quiz, in the same window. This comes in handy when a new player joins while the quiz show is already in progress. If the keypad is out of range for the receiver's current configuration (for example, keypad 105 when your keypad configuration is ‘1-100’), Director offers to extend the range; the receiver then restarts.
+- **Delete Team** – delete the selected player/team. Unlike disabling, this removes the player for good: it is no longer shown in score overviews.
+- **Undo last question** – undo the score changes of the last question, for example when the quiz contains an error.
+- **Edit Scores** – edit the scores of all players in a table:
 
-- **Delete team: deletes a player/team. Unlike disabling/enabling teams, this permanently removes the team — it will no longer be shown in score overviews.**
+    ![](../../assets/images/image446.webp){ width="229" loading=lazy }
 
-- **Show Bingo card: when playing a Bingo round, you can request the Bingo card for the selected player. The played cells are marked green. You cannot see the player’s marked cells.**
+- **Reset Scores** – reset all scores and the total time spent to 0.
+- **Import Scores** – import the players, their scores and optionally their keypads from a previous session. Only available on the welcome screen. After the import, the keypad registration screen is skipped.
+- **Show Bingo card** – during a Bingo round, show the Bingo card of the selected player. The played cells are marked green; you can't see which cells the player marked.
 
-> ![](../../assets/images/image445.webp){ width="201" loading=lazy }
+    ![](../../assets/images/image445.webp){ width="201" loading=lazy }
 
-- **Undo the score changes made during the last question. This can help undo points if, for example, the quiz has an error.**
+## Editing a player
 
-- **Reset scores**: resets all scores and the total time spent to 0.
+The ‘Edit player/team data’ window has the player's ‘Name’, ‘Group’, ‘Keypad’ and ‘Score’, the ‘Galaxy device’ and ‘Scoreboard’ numbers (only available when Galaxy devices or wireless scoreboards are enabled), and ‘Notes’ (the notes entered for the team in Quiz Setup). The keypad of a mobile player can't be changed.
 
-- **Edit Scores: easily edit the scores of all teams in a table**
+![](../../assets/images/image444.webp){ width="355" loading=lazy }
 
-![](../../assets/images/image446.webp){ width="229" loading=lazy }
+## Editing several players at once
 
-- **Import**: import the results (points and keypad assignment) from a previous quiz.
+Select several players with Shift+click and/or Ctrl+click, then click ‘Edit Team’ to open ‘Edit multiple player/team data’:
 
-- **Add/subtract points for multiple teams, or group teams dynamically. Select multiple rows using Shift and/or Ctrl+click, then click the Edit button in the toolbar to open the following form:**
+![](../../assets/images/image447.webp){ width="478" loading=lazy }
 
-> ![](../../assets/images/image447.webp){ width="478" loading=lazy }
->
-> Enter a group name (or select an existing group from the list) or change the Score Addition field to modify the points of all the selected teams.
->
-> When you right-click, you will see a popup menu containing a subset of the buttons shown above, along with some other features, such as:
+Enter a group name (or select an existing group from the list) to put the selected players in a group, or fill in ‘Score Addition’ to add or subtract points for all of them.
 
-- Easily add or subtract points (useful, for example, for activity taking place outside the quiz). The add points and subtract points options each have a submenu with preset values. When you choose one of the preset values, the Add and Subtract options shown in the menu are replaced with that value, to be used as a shortcut for future changes.
+## Context menu
 
-- The add points and animate option shows a big green checkmark in the center of the screen. Subtract and animate also shows a big red cross centered on the screen.
+Right-click a player for these commands:
 
-- The vote option enables you to enter a vote for a player (can, for example, be used for testing)
-
-- If you’re up for some fun, you can let AI ‘roast’ a player publicly after they’ve given a wrong answer. You can select a gentle or mean roast (the ‘meanest’ an AI can do). The generation takes into account the question asked, the player’s name, and the wrong answer given, and is read aloud with an AI-generated voice.
+- **Enable**, **Disable**, **Disable others**, **Enable all** (enables every player).
+- **Edit**, **Delete**.
+- **Add points** / **Subtract points** – each with a submenu of preset values (1, 2, 5, 10, 25, 50, 100), useful for activities outside the quiz. After you used a value, it is also offered directly at the top of the menu (for example ‘Add 5 points’), as a shortcut.
+- **Add points & animate** / **Subtract points & animate** – the same, with a big green check mark or a big red cross in the center of the quiz screen.
+- **Vote** – while a multiple choice question is counting down: enter an answer for the player, for example for testing.
+- **Buzz-in!**, **Buzz & Correct**, **Buzz & Incorrect** – while an open (fastest finger) question is counting down: let the player buzz in, and optionally judge the answer right away.
+- **Gentle AI Roast** / **Mean AI Roast** – if you're up for some fun, let AI ‘roast’ a player publicly after they've given a wrong answer, gently or as mean as an AI can be. The roast takes the question, the player's name and the wrong answer into account and is read aloud with an AI-generated voice.
+- **Reject Avatar** – remove the player's profile picture. The player can choose a new one.
+- **Block Avatar** – remove the profile picture and ignore new ones from this player.
 
 !!! note
-
-    this option requires 5 AI credits (available from our shop) and a working internet connection.*
+    The AI roast requires 5 AI credits (available from our shop) and a working internet connection.

@@ -42,7 +42,7 @@ Lorsque l'utilisateur se connecte, un écran de saisie de données lui est prés
 
 ## Serveur et test de connectivité
 
-En mode ‘Serveur distant’, vous pouvez sélectionner le serveur utilisé pour héberger votre session de quiz en cliquant sur le bouton ‘Configurer le proxy/serveur’. Le serveur par défaut est [www.buzzerpad.com](http://www.buzzerpad.com). Ce serveur est situé dans le centre-sud des États-Unis. Si vous êtes en Europe, vous pouvez passer à [www.buzzerpad.eu](http://www.buzzerpad.eu) pour une latence plus faible.
+En mode ‘Serveur distant’, vous pouvez sélectionner le serveur utilisé pour héberger votre session de quiz en cliquant sur le bouton ‘Configurer le proxy/serveur’. Le serveur par défaut est [www.buzzerpad.com](http://www.buzzerpad.com). Ce serveur est situé aux États-Unis. Pour une latence plus faible, choisissez [www.buzzerpad.eu](https://www.buzzerpad.eu) en Europe ou [www.buzzerpad.au](https://www.buzzerpad.au) en Australie et en Asie-Pacifique.
 
 Dans la même boîte de dialogue, vous pouvez cocher ‘Se connecter via un serveur proxy’ lorsque votre réseau n'accède à Internet que par un proxy, puis saisir son URL, le nom d'utilisateur et le mot de passe.
 
@@ -68,7 +68,7 @@ Ajoutez et supprimez des groupes avec ‘Ajouter’ et ‘Supprimer’, ou cliqu
 
 ### Personnaliser l'image de marque de l'application mobile
 
-Lorsque vous jouez avec l'application QuizXpress Smart Buzzer, cliquez sur ‘App Design’ pour configurer votre propre image de marque : les couleurs, l'image de bienvenue (affichée pendant que les joueurs attendent la première question), l'image de fond derrière les questions et le logo de pied de page. ‘Exporter’ enregistre une image de marque dans un fichier et ‘Importer’ la relit, par exemple sur un autre ordinateur ; ‘Réinitialiser’ rétablit l'image de marque QuizXpress :
+Lorsque vous jouez avec l'application QuizXpress Smart Buzzer, cliquez sur ‘App Design’ pour configurer votre propre image de marque : l'image de bienvenue (affichée pendant que les joueurs attendent la première question), l'image de fond derrière les questions et le logo de pied de page. ‘Exporter’ enregistre une image de marque dans un fichier et ‘Importer’ la relit, par exemple sur un autre ordinateur ; ‘Réinitialiser’ rétablit l'image de marque QuizXpress :
 
 ![La fenêtre de personnalisation de l'application](../assets/images/setup-app-branding-dialog.webp){ width="400" loading=lazy }
 

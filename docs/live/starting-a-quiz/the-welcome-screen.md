@@ -1,21 +1,32 @@
 # The Welcome screen
 
-When the application starts, the first screen you see is the Welcome screen, shown in the screenshot below. Various elements on the Welcome screen can be customized using Quiz Setup; the customizable elements are visually marked in the screenshot.
+When QuizXpress Live starts, the first screen you see is the Welcome screen. Several of its elements are set on the [Screens tab](../../setup/customizing-the-look-the-screens-tab-page.md) of Quiz Setup; they are numbered in the screenshot below:
 
-1.  A header text.
+1. A header text.
+2. A logo next to the header text.
+3. The introduction movie or picture.
+4. The pictures of the slideshow.
+5. A footer text (shown on a strip at the bottom).
 
-2.  A logo is shown next to the header text.
+The logo (2) and the slideshow (4) only appear when they are set; the example below has neither.
 
-3.  The introduction movie or picture shown.
+![](../../assets/images/image402.webp){ width="605" loading=lazy }
 
-4.  The pictures shown in the slideshow.
+To go to the next screen (the [registration screen](the-keypad-and-buzzer-registration-screen.md)), click the button at the bottom right of the screen or press the spacebar.
 
-5.  A footer text (if you set a footer text, it will be shown on a blue strip)
-
-> ![](../../assets/images/image402.webp){ width="605" loading=lazy }
-
-To advance to the next screen (the buzzer registration screen), press the button at the bottom right of the screen or press the spacebar on the keyboard.
+You can skip the Welcome screen: untick ‘Show the QuizXpress welcome screen’ on the [Screens tab](../../setup/customizing-the-look-the-screens-tab-page.md) of Quiz Setup. The command line option `-quickstart` and Studio's ‘Quickstart’ test option also skip it.
 
 !!! note
+    If you see a blinking buzzer/keypad icon at the bottom right of the screen, the system did not find the wireless receiver. Check that the hardware is connected properly and that the buzzer system is set correctly in Quiz Setup.
 
-    If you see a blinking buzzer/keypad icon at the bottom right of the screen, this means the system did not find the wireless receiver. In this case, check that the hardware is connected properly and that the buzzer configuration is set correctly in Quiz Setup.*
+## The context menu
+
+Right-click the QuizXpress Live window, on this or any other screen, for a menu with:
+
+| Menu | Key | What it does |
+|---|---|---|
+| ‘Open Director screen’ | D | Opens [QuizXpress Director](../quizxpress-director/index.md), or brings it to the front. |
+| ‘Advance’ | Space | Goes to the next screen or slide. |
+| ‘Toggle Fullscreen’ | M | Switches between full screen and a normal window. |
+| ‘Show/hide QR code’ | Q | Shows or hides the QR code and PIN that players use to join. Only with mobile keypads over the internet. |
+| ‘Exit’ | | Closes QuizXpress Live, after asking ‘Are you sure you want to exit the quiz player?’. |

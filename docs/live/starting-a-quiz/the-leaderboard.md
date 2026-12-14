@@ -1,70 +1,63 @@
 # The leaderboard
 
-When a question ends — either because someone answered correctly (fastest-finger), everyone gave their answer (voting), or the countdown reached zero (time-out) — the leaderboard score screen can be shown by pressing the ‘S’ key. Initially, the leaderboard shows the top 20 teams (or fewer, if there are fewer teams/players); however, you can scroll up and down using the arrow keys on the keyboard or the up/down buttons on the quizmaster remote control.
+When a question has ended (someone answered correctly on a fastest-finger question, everyone answered a voting question, or the time ran out), press S to show the leaderboard. Press S again, or Esc, to hide it.
 
-You can also open this screen with Shift-S, in which case the leaderboard initially shows the lowest ranks, building more suspense. When rounds are present in a quiz (End of Round slides are present), pressing Ctrl-S shows the scores of the players in the current round. Shift-Ctrl-S shows the round scores in reverse order (lowest to highest). Pressing Ctrl-E shows the winner of each round.
+The leaderboard shows as many players as fit on the screen, in two columns from 10 players on (unless the skin uses a single column). Scroll with the arrow keys, PageUp/PageDown or the up/down buttons on the quizmaster remote control. End jumps to the bottom of the list.
 
-Pressing ‘S’ again hides the leaderboard.
+| Key | Shows |
+|---|---|
+| S | The scores of the whole quiz, highest first. |
+| Shift+S | The same, starting with the lowest ranks, to build suspense. |
+| Ctrl+S | The scores of the current round (when the quiz has End of Round slides). |
+| Shift+Ctrl+S | The round scores, lowest first. |
+| Ctrl+E | The [round winners](round-winners-screen.md). |
 
-## Score control screens
+More about the leaderboard:
 
-The main leaderboard can only be used to display information, not to change anything. In some scenarios, you may also need to update scores — for example, when the audience is challenged with a test outside of QuizXpress and, once the challenge is completed, you want to register the results in QuizXpress. For that purpose, four extra screens are available, accessible through the ‘E’, ‘R’, ‘T’, and ‘W’ keys. These keys all trigger the same screen; however, the layout differs per key. (Note: a more convenient way to update the scores is by using the Teams tab in QuizXpress Director.)
+- **Rank differences.** With ‘Show rank differences on intermediate scoreboards’ ticked on the [Scoreboards tab](../../setup/scoreboards-tab.md#general) of Quiz Setup, the leaderboard shows for each player how many places they went up or down since the previous leaderboard.
+- **Groups.** When the players are divided into groups, the leaderboard shows the group totals.
+- **Players on a phone or tablet** see the leaderboard on their own screen too, and with a profile picture they are shown with it. When the slide has no sound of its own, the jingle of the leader plays.
 
-The score control screens (except the ‘W’ screen) also show more information than just the scores.
+![The leaderboard with rank differences](../../assets/images/leaderboard-rank-differences.webp){ width="605" loading=lazy }
 
-The different screen layouts are:
+## Score control screens { #score-control-screens }
 
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 49%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><img src="../../../assets/images/image421.webp" alt="" width="300" loading="lazy"></th>
-<th><img src="../../../assets/images/image422.webp" alt="" width="296" loading="lazy"></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p><strong>Score screen ‘T’</strong></p>
-<p>This screen shows the last response, the time at which the response was received, the total score, and the points for the last question.</p></td>
-<td><p><strong>Score screen ‘R’</strong></p>
-<p>This screen shows the last response, the time at which the response was received, and the points for the last question.</p></td>
-</tr>
-<tr class="even">
-<td><img src="../../../assets/images/image423.webp" alt="" width="287" loading="lazy"></td>
-<td><img src="../../../assets/images/image424.webp" alt="" width="288" loading="lazy"></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Score screen ‘E’</strong></p>
-<p>This screen shows only the score for each team.</p></td>
-<td><p><strong>Score screen ‘W’</strong></p>
-<p>This screen shows the score for up to 50 teams at once (note: scores cannot be modified here).</p></td>
-</tr>
-</tbody>
-</table>
+The leaderboard only shows information. To change scores, for example after a challenge outside QuizXpress, use the score control screens, opened with E, R, T and W. They work the same way, but each shows other information. A more convenient way to change scores is the [Players / Teams view](../quizxpress-director/the-teams-view.md) of QuizXpress Director.
 
-To scroll through the list of teams, you can:
+| | |
+|---|---|
+| ![](../../assets/images/image421.webp){ width="300" loading=lazy } | ![](../../assets/images/image422.webp){ width="296" loading=lazy } |
+| **Score screen ‘T’**: the last response, the time it was received, the total score and the points for the last question. | **Score screen ‘R’** (or F8): the last response, the time it was received and the points for the last question. |
+| ![](../../assets/images/image423.webp){ width="287" loading=lazy } | ![](../../assets/images/image424.webp){ width="288" loading=lazy } |
+| **Score screen ‘E’** (or F7): only the score of each team. | **Score screen ‘W’**: the scores of up to 50 teams at once. Scores cannot be changed here. |
 
-- Use the mouse scroll wheel.
+To scroll through the teams, use the mouse wheel, the up/down arrow keys or PageUp/PageDown. Home and End jump to the first and the last team.
 
-- Use the up/down arrow keys.
+### Changing scores with the keyboard
 
-- Use the page up/page down keys.
+| Key | What it does |
+|---|---|
+| + and - on the numeric keypad | Add or subtract 1 point for the selected team. |
+| Ctrl with + or - | Add or subtract 10 points. |
+| Alt with + or - | Add or subtract 100 points. |
+| Pause | Start or stop scrolling the list automatically. |
+| Enter | Close the screen and keep the changes. |
+| Esc | Close the screen and discard the changes. |
 
-The toolbar at the top of the screen allows you to make changes to the selected team. The following functions are available:
+### The toolbar
 
-| ![](../../assets/images/image425.webp){ .inline-icon width="38" } | Disable (pause) the team/player. When a player is disabled, they can no longer answer questions                                                   |
-|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](../../assets/images/image426.webp){ .inline-icon width="39" } | Resume participation of the player/team                                                                                                           |
-| ![](../../assets/images/image427.webp){ .inline-icon width="38" } | Decrease the score by one point                                                                                                                   |
-| ![](../../assets/images/image428.webp){ .inline-icon width="39" } | Increase the score by one point                                                                                                                   |
-| ![](../../assets/images/image429.webp){ .inline-icon width="40" } | Reset all scores to 0                                                                                                                             |
-| ![](../../assets/images/image430.webp){ .inline-icon width="38" } | Toggle auto-scrolling in the score list (useful if you have a break in your quiz show and want to continuously display the scores of all players) |
-| ![](../../assets/images/image431.webp){ .inline-icon width="39" } | Close the screen and confirm changes (equivalent to pressing the ‘Enter’ key). If you made changes to the scores, these will be applied.          |
-| ![](../../assets/images/image432.webp){ .inline-icon width="40" } | Close the screen and discard changes (equivalent to pressing the ‘Escape’ key).                                                                   |
+The toolbar at the top of the screen changes the selected team:
+
+| | |
+|---|---|
+| ![](../../assets/images/image425.webp){ .inline-icon width="38" } | Disable (pause) the team. A disabled team can no longer answer questions. |
+| ![](../../assets/images/image426.webp){ .inline-icon width="39" } | Let the team play again. |
+| ![](../../assets/images/image427.webp){ .inline-icon width="38" } | Subtract one point. |
+| ![](../../assets/images/image428.webp){ .inline-icon width="39" } | Add one point. |
+| ![](../../assets/images/image429.webp){ .inline-icon width="40" } | Reset all scores to 0. |
+| ![](../../assets/images/image430.webp){ .inline-icon width="38" } | Scroll the list automatically, for example to show the scores of all players during a break. |
+| ![](../../assets/images/image431.webp){ .inline-icon width="39" } | Close the screen and keep the changes (the same as Enter). |
+| ![](../../assets/images/image432.webp){ .inline-icon width="40" } | Close the screen and discard the changes (the same as Esc). |
 
 !!! note
-
-    a more convenient way to change points and enable/disable teams is by using QuizXpress Director or the Director mobile app.
+    Changing points and enabling or disabling teams is easier in QuizXpress Director or the Director mobile app.

@@ -1,6 +1,6 @@
 # La pestaña Media Player
 
-Esta pestaña de Director muestra el reproductor multimedia de QuizXpress. Con el reproductor multimedia puede:
+Esta pestaña de Director muestra el reproductor multimedia de QuizXpress. Con el reproductor multimedia puedes:
 
 - Lanzar un vídeo a pantalla completa en la pantalla principal
 
@@ -8,7 +8,7 @@ Esta pestaña de Director muestra el reproductor multimedia de QuizXpress. Con e
 
 - Reproducir un archivo MP3
 
-- Presentar una imagen promocional en la aplicación Smart Buzzer
+- Presentar una imagen o un vídeo promocional en los dispositivos móviles con ‘Mostrar en el móvil’ (archivos de hasta 5 MB, consulta [Promociones](../using-mobile-keypads/using-the-mobile-apps.md#promociones))
 
 - Repetir/reanudar el vídeo de la diapositiva actual
 
@@ -18,64 +18,66 @@ Esta pestaña de Director muestra el reproductor multimedia de QuizXpress. Con e
 
 - Mantener una lista de archivos multimedia
 
-- Reproducir archivos con un solo clic desde la [mesa de sonido](#la-mesa-de-sonido)
+- Reproducir archivos con un solo clic desde el [panel de sonidos](#el-panel-de-sonidos)
 
-Cuando añade archivos a la lista, en realidad se copian a la carpeta local de datos de la aplicación QuizXpress (ruta del Explorador %AppData%\QuizXpress\Media). Esto evita problemas cuando los archivos originales se mueven, se eliminan, etc. Por lo tanto, si elimina un archivo de la lista, se eliminará del almacenamiento de QuizXpress, pero el archivo original permanecerá intacto.
+Cuando añades archivos a la lista, en realidad se copian a la carpeta local de datos de la aplicación QuizXpress (ruta del Explorador %AppData%\QuizXpress\Media). Así se evitan problemas cuando los archivos originales se mueven, se eliminan, etc. Por eso, si eliminas un archivo de la lista, se elimina del almacenamiento de QuizXpress, pero el archivo original queda intacto.
 
 ![](../../assets/images/image454.webp){ width="605" loading=lazy }
 
-## Búsqueda en la lista
+## Buscar en la lista
 
-Si tiene muchos archivos multimedia, utilice el campo de búsqueda situado encima de la lista para encontrar uno rápidamente. Escriba parte del nombre de un archivo y la lista solo mostrará los archivos que lo contengan; por ejemplo, 'chris' encuentra tanto 'Chris Rea - Driving home for christmas' como 'Band Aid 30 - Do They Know It's Christmas'. No se distingue entre mayúsculas y minúsculas. Pulse Esc o borre el campo para volver a mostrar todos los archivos.
+Si tienes muchos archivos multimedia, usa el campo de búsqueda encima de la lista para encontrar uno rápidamente. Escribe parte del nombre de un archivo y la lista solo muestra los archivos que lo contienen; por ejemplo, 'chris' encuentra tanto 'Chris Rea - Driving home for christmas' como 'Band Aid 30 - Do They Know It's Christmas'. Da igual que uses mayúsculas o minúsculas. Pulsa Esc o borra el campo para volver a mostrar todos los archivos.
 
 ![Lista multimedia filtrada con el campo de búsqueda](../../assets/images/media-player-search.webp){ width="605" loading=lazy }
 
-Mientras escribe en el campo de búsqueda, teclas como Space, 'C' y 'S' van al campo y no activan los atajos de Director. La búsqueda solo filtra la lista; la mesa de sonido conserva todos sus pads.
+Mientras escribes en el campo de búsqueda, teclas como Espacio, 'C' y 'S' van al campo y no activan los atajos de Director. La búsqueda solo filtra la lista; el panel de sonidos conserva todos sus botones.
 
-## La mesa de sonido
+## El panel de sonidos
 
-Junto a la lista, la pestaña Media Player tiene una mesa de sonido: una cuadrícula de pads de colores brillantes, como los launch pads que usan los DJ. Un clic en un pad reproduce su sonido, vídeo o imagen, de modo que jingles, aplausos y música de entrada siempre están al alcance de su mano.
+Junto a la lista, la pestaña Media Player tiene un panel de sonidos: una cuadrícula de botones de colores brillantes, como los launch pads que usan los DJ. Un clic en un botón reproduce su sonido, vídeo o imagen, de modo que las sintonías, los aplausos y la música de entrada siempre están a mano.
 
-![Mesa de sonido con un pad en reproducción y otro en pausa](../../assets/images/media-player-sound-board.webp){ loading=lazy }
+![Panel de sonidos con un botón en reproducción y otro en pausa](../../assets/images/media-player-sound-board.webp){ loading=lazy }
 
-- El pad que se está reproduciendo se ilumina y muestra el tiempo restante y una barra de progreso. Un pad en pausa muestra un símbolo de pausa.
-- Haga clic de nuevo en un pad en reproducción para detenerlo.
-- Los pads inactivos muestran la duración de su archivo.
+- El botón que se está reproduciendo se ilumina y muestra el tiempo restante y una barra de progreso. Un botón en pausa muestra un símbolo de pausa.
+- Vuelve a hacer clic en un botón en reproducción para detenerlo.
+- Los botones inactivos muestran la duración de su archivo.
+- Haz clic en un botón vacío para elegir un archivo para él.
+- Cuando el archivo de un botón ya no está en la carpeta multimedia, el botón lo indica.
 
-Al hacer clic en un pad también se selecciona su archivo en la lista, de modo que los botones de reproducir, pausar, detener y rebobinar de la barra de herramientas actúan sobre ese archivo.
+Al hacer clic en un botón también se selecciona su archivo en la lista, de modo que los botones de reproducir, pausar, detener y rebobinar de la barra de herramientas actúan sobre ese archivo.
 
-### Mostrar la lista, la mesa de sonido o ambas
+### Mostrar la lista, el panel de sonidos o ambos
 
-Utilice los botones 'List' y 'Sound board' a la derecha de la barra de herramientas para mostrar la lista, la mesa de sonido o ambas una junto a otra. Siempre se muestra al menos una de ellas. Cuando se muestran ambas, arrastre el divisor entre ellas para dar más espacio a una u otra. Director recuerda su elección.
+Usa los botones ‘Lista’ y ‘Panel de sonidos’ a la derecha de la barra de herramientas para mostrar la lista, el panel de sonidos o ambos uno al lado del otro. Siempre se muestra al menos uno de ellos. Cuando se muestran los dos, arrastra el divisor entre ellos para dar más espacio a uno u otro. Director recuerda tu elección.
 
-### Colocar archivos en los pads
+### Colocar archivos en los botones
 
-La primera vez que abre la mesa de sonido, se rellena automáticamente con sus archivos multimedia. Para organizarla usted mismo:
+La primera vez que abres el panel de sonidos, se llena automáticamente con tus archivos multimedia. Para organizarlo tú mismo:
 
-- Arrastre un archivo de la lista a un pad.
-- Arrastre archivos directamente desde el Explorador de Windows a un pad. Se añaden a la lista multimedia (se copian a la carpeta multimedia, igual que con 'Add') y se colocan en ese pad. Si suelta varios archivos, los demás van a los siguientes pads vacíos.
-- Arrastre un pad sobre otro pad para intercambiarlos.
+- Arrastra un archivo de la lista a un botón.
+- Arrastra archivos directamente desde el Explorador de Windows a un botón. Se añaden a la lista multimedia (se copian a la carpeta multimedia, igual que con ‘Añadir’) y se colocan en ese botón. Si sueltas varios archivos, los demás van a los siguientes botones vacíos.
+- Arrastra un botón sobre otro para intercambiarlos.
 
-Una vez que haya modificado la mesa usted mismo, los nuevos archivos multimedia ya no se añaden a ella automáticamente. Utilice 'Fill empty pads with media files' (véase más abajo) para añadirlos.
+Una vez que hayas cambiado el panel tú mismo, los archivos multimedia nuevos ya no se añaden a él automáticamente. Usa ‘Llenar los botones vacíos con archivos multimedia’ (ver más abajo) para añadirlos.
 
-![Mesa de sonido junto a la lista, con el menú del pad](../../assets/images/media-player-sound-board-menu.webp){ loading=lazy }
+![Panel de sonidos junto a la lista, con el menú del botón](../../assets/images/media-player-sound-board-menu.webp){ loading=lazy }
 
-### Opciones de pad y de mesa
+### Opciones del botón y del panel
 
-Haga clic con el botón derecho en un pad para:
+Haz clic con el botón derecho en un botón para:
 
-- 'Play' o 'Stop' para reproducirlo o detenerlo.
-- 'File': elegir qué archivo multimedia reproduce el pad. Además de sus archivos multimedia, un pad también puede controlar el sonido o el vídeo de la diapositiva actual ('Slide Sound' y 'Slide Video').
-- 'Label': dar al pad un nombre corto, por ejemplo 'Applause' en lugar de un nombre de archivo largo. Déjelo vacío para volver a mostrar el nombre del archivo.
-- 'Color': elegir un color, o 'Automatic' para colorear los pads por columna.
-- 'Clear pad': quitar el archivo del pad. El archivo permanece en la lista multimedia.
+- ‘Reproducir’ o ‘Detener’ el botón.
+- ‘Archivo’: elegir qué archivo multimedia reproduce el botón. Además de tus archivos multimedia, un botón también puede controlar el sonido o el vídeo de la diapositiva actual (‘Sonido de la diapositiva’ y ‘Vídeo de la diapositiva’).
+- ‘Etiqueta’: dar al botón un nombre corto, por ejemplo ‘Aplausos’ en lugar de un nombre de archivo largo. Déjala vacía para volver a mostrar el nombre del archivo.
+- ‘Color’: elegir un color, o ‘Automático’ para colorear los botones por columna.
+- ‘Vaciar botón’: quitar el archivo del botón. El archivo sigue en la lista multimedia.
 
-El mismo menú, que también está disponible al hacer clic con el botón derecho en la mesa alrededor de los pads, tiene opciones para toda la mesa:
+El mismo menú, que también aparece al hacer clic con el botón derecho en el panel alrededor de los botones, tiene opciones para todo el panel:
 
-- 'Grid size': de 3 × 4 hasta 8 × 8 pads. Los pads conservan su lugar al cambiar el tamaño.
-- 'Clicking a playing pad': elegir si un clic en un pad en reproducción lo detiene (opción predeterminada), lo reinicia, o lo pausa y reanuda.
-- 'Fill empty pads with media files': coloca en los pads vacíos los archivos multimedia que aún no están en la mesa.
-- 'Clear all pads': vacía la mesa. Sus archivos multimedia se conservan.
+- ‘Tamaño de la cuadrícula’: de 3 × 4 a 8 × 8 botones. Los botones conservan su lugar cuando cambias el tamaño.
+- ‘Al hacer clic en un botón que suena’: elige si un clic en un botón en reproducción lo detiene (opción predeterminada), lo reinicia, o lo pausa y lo reanuda.
+- ‘Llenar los botones vacíos con archivos multimedia’: coloca en los botones vacíos los archivos multimedia que aún no están en el panel.
+- ‘Vaciar todos los botones’: vacía el panel. Tus archivos multimedia se conservan.
 
 !!! note
-    La mesa de sonido se guarda en este ordenador, junto a la carpeta multimedia (%AppData%\QuizXpress\SoundBoard.xml), por lo que seguirá allí la próxima vez que dirija un show. Cuando elimina un archivo de la lista multimedia, también se quita de sus pads.
+    El panel de sonidos se guarda en este ordenador, junto a la carpeta multimedia (%AppData%\QuizXpress\SoundBoard.xml), así que seguirá ahí la próxima vez que hagas un show. Cuando eliminas un archivo de la lista multimedia, también se quita de sus botones.

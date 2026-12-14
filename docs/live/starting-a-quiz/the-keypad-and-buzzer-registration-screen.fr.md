@@ -1,44 +1,54 @@
-# L'écran d'enregistrement des keypads et buzzers
+# L’écran d’enregistrement des keypads et buzzers
 
-Le but de l'écran d'enregistrement est de déterminer quels buzzers/keypads participent au quiz. En demandant aux participants de s'enregistrer explicitement, le logiciel sait combien d'appareils sont présents. Il existe trois « variantes » d'écrans d'attribution des buzzers :
+L’écran d’enregistrement détermine quels keypads ou buzzers participent au quiz. Chaque joueur appuie sur une touche pour s’enregistrer : QuizXpress Live sait ainsi combien de joueurs sont présents. Il a besoin de ce nombre pour terminer une question dès que tout le monde a répondu.
 
-- Écran Sony Buzzer Assignment
+Il existe trois versions de l’écran d’enregistrement :
 
-- Écran Buzzer Assignment pour moins de 100 participants
+- La grille, jusqu’à 150 keypads.
+- Le compteur, au-delà de 150 keypads.
+- Le carrousel d’attribution des buzzers Sony.
 
-- Écran Buzzer Assignment pour plus de 100 équipes
+Les joueurs sur téléphone ou tablette sont enregistrés dès qu’ils rejoignent la partie ; s’ils ont une photo de profil, elle s’affiche sur leur case.
 
-## Écran Sony Buzzer Assignment
+## La grille : jusqu’à 150 keypads
 
-Avec des buzzers Sony, les noms peuvent être saisis dans le programme Quiz Setup pour chaque participant/équipe. Comme un buzzer Sony ne possède pas d'identifiant explicite, il n'est pas possible d'associer un nom d'équipe à un buzzer précis lors de la définition des noms d'équipes dans Quiz Setup. L'écran Buzzer Assignment résout ce problème : il affiche les noms des équipes un par un, et lorsqu'une équipe voit son nom apparaître à l'avant du « Buzzer Assignment Carousel », elle doit appuyer sur le buzzer pour s'enregistrer et participer au quiz. Vous trouverez ci-dessous une capture d'écran de l'écran Sony Buzzer Assignment.
+Chaque keypad a son propre numéro, que QuizXpress Live utilise pour identifier le joueur (par exemple keypad 1 : Équipe 1). Lorsque 150 keypads au maximum sont configurés dans l’[onglet Buzzers](../../setup/configuring-your-hardware-the-buzzers-tab-page.md) de Quiz Setup, une grille avec tous les numéros de keypads s’affiche.
+
+Lorsqu’une touche est pressée sur un keypad, une coche apparaît dans la grille à son numéro.
+
+Le bouton en bas de l’écran démarre le quiz. Les captures d’écran montrent l’écran avant que quiconque se soit enregistré, puis une fois que tout le monde s’est enregistré.
+
+| ![](../../assets/images/image404.webp){ loading=lazy } | ![](../../assets/images/image405.webp){ loading=lazy } |
+|---|---|
+
+## Le compteur : plus de 150 keypads
+
+Au-delà de 150 keypads, une grille devient difficile à lire. QuizXpress Live affiche alors à la place un compteur avec le nombre de keypads enregistrés. Le bouton en bas de l’écran démarre le quiz.
+
+## Écran d’attribution des buzzers Sony
+
+Un buzzer Sony n’a pas de numéro propre : les noms d’équipes que vous saisissez dans Quiz Setup ne peuvent donc pas être associés à un buzzer à l’avance. L’écran d’attribution résout ce problème : il affiche les noms des équipes un par un dans un carrousel, et lorsqu’une équipe voit son nom à l’avant, elle appuie sur son buzzer pour s’enregistrer.
 
 ![](../../assets/images/image403.webp){ width="605" loading=lazy }
 
-En bas, vous voyez deux boutons : celui de gauche (la flèche circulaire) réinitialise les données afin que l'attribution des buzzers recommence ; le bouton le plus à droite est le bouton « start », qui démarre le quiz.
+En bas se trouvent deux boutons : la flèche circulaire réinitialise l’attribution pour recommencer, et le bouton de droite démarre le quiz.
 
-## Écran Buzzer Assignment, moins de 100 participants
+Si ‘Equipes anonymes’ est coché dans l’[onglet Teams](../../setup/setting-up-teams-the-teams-tab-page.md) de Quiz Setup, les buzzers Sony utilisent la grille ou le compteur à la place.
 
-Chaque keypad Reply/QuizXpress possède un identifiant unique, également utilisé dans le logiciel QuizXpress Live pour identifier un participant (par exemple, buzzer avec l'ID 1 : Équipe 1). Lorsque moins de 100 buzzers participent au quiz (selon le paramètre « Keypads » saisi dans Quiz Setup), une grille avec tous les identifiants de buzzers est affichée.
+## Touches
 
-Lorsqu'une touche d'un keypad est pressée, il est enregistré comme actif dans le système QuizXpress Live. Une coche apparaît dans la grille au numéro correspondant à l'ID du buzzer utilisé.
+| Touche | Fonction |
+|---|---|
+| Espace, Entrée, B ou Page suivante | Démarre le quiz. |
+| Échap ou F5 | Réinitialise l’enregistrement, pour que tout le monde puisse s’enregistrer à nouveau. |
+| F1 | Enregistre d’un coup tous les keypads configurés dans Quiz Setup, pratique pour les tests. |
 
-À strictement parler, il n'est pas nécessaire que les buzzers se connectent explicitement. Cependant, le logiciel QuizXpress Live doit savoir exactement combien d'équipes participent, afin de déterminer quand toutes les équipes ont répondu à une question et d'arrêter le compte à rebours.
+## Quand l’écran d’enregistrement est passé
 
-Le bouton affiché en bas de l'écran est le bouton « start », qui démarre le quiz. Vous trouverez ci-dessous deux captures d'écran, l'une montrant l'écran avant que quiconque se soit connecté, l'autre montrant l'état de l'écran une fois que tout le monde s'est connecté.
+L’écran d’enregistrement ne s’affiche pas :
 
-| ![](../../assets/images/image404.webp){ loading=lazy } | ![](../../assets/images/image405.webp){ loading=lazy } |
-|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+- lorsque ‘Enregistrer automatiquement toutes les manettes configurées et passer l’écran d’enregistrement’ est coché dans l’[onglet Advanced](../../setup/other-settings-the-advanced-tab-page.md#enregistrer-automatiquement-toutes-les-manettes-configurees-et-passer-lecran-denregistrement) de Quiz Setup ;
+- avec les systèmes de buzzers ‘Clavier’ et ‘Manette’ (Game port), dont l’attribution est fixe ;
+- en mode headless, et avec un skin papier.
 
-!!! note
-
-    à des fins de test, vous pouvez attribuer les 100 buzzers en une seule fois en appuyant sur F1, ou tous les buzzers configurés dans Quiz Setup en appuyant sur F2.*
-
-## Écran Buzzer Assignment, plus de 100 participants
-
-Lorsque plus de 100 buzzers sont utilisés, une grille devient de plus en plus difficile à lire. C'est pourquoi QuizXpress Live utilise dans ce cas un écran Buzzer Assignment différent. Voir ci-dessous pour une capture d'écran.
-
-Le bouton affiché en bas de l'écran est le bouton « start », qui démarre le quiz.
-
-!!! note
-
-    aucun écran d'attribution des buzzers n'est affiché lors de l'utilisation de buzzers de type Keyboard ou Game port, car ces systèmes ont une attribution fixe.*
+Dans ces cas, tous les keypads configurés sont enregistrés automatiquement.

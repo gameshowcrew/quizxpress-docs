@@ -1,5 +1,9 @@
 # The countdown screen
 
-After the keypad registration screen, a countdown video is shown to build some suspense. If you do not want to see this video before the quiz starts, please uncheck the ‘Show 3-2-1 Quiz countdown screen’ on the ‘Screens’ page of Quiz Setup. You can end the screen by pressing the spacebar during the video.
+After the registration screen, a 3-2-1 countdown video builds some suspense before the first question. Press the spacebar to end it early.
 
 ![](../../assets/images/image406.webp){ loading=lazy }
+
+To start the quiz without this video, untick ‘Show 3 - 2 - 1 'Quiz!' countdown screen’ on the [Advanced tab](../../setup/other-settings-the-advanced-tab-page.md#show-3-2-1-quiz-countdown-screen) of Quiz Setup. The command line option `-quickstart` and Studio's ‘Quickstart’ test option also skip it.
+
+The video itself comes from the skin, so you can replace it with your own video in a custom skin (see [Skinning](../../advanced/skinning/index.md)).

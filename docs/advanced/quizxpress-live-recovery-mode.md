@@ -9,8 +9,22 @@ The snapshot file is removed if the application ends *normally*. If the system e
 When you answer ‘Yes’, the system reloads the snapshot and you can continue where you left off. Answering ‘No’ starts the system normally and deletes the snapshot. ‘Cancel’ closes QuizXpress Live and keeps the snapshot, so you can still decide later. If the quiz uses mobile keypads, the question also shows the PIN and the server of the session that will be continued. So, whatever happens, you don’t have to bother your audience by replaying part of your quiz.
 
 !!! note
+    Recovery mode is not active when you test your quiz from QuizXpress Studio (‘Test’ or ‘Test Current Question’): a test run writes no snapshot. For a real audience, start the quiz with ‘Run Production’ in QuizXpress Studio, by double-clicking the .qx file, or by starting QuizXpress Live and selecting the file.
 
-    this recovery mode is not active when you start your quiz from QuizXpress Studio in test mode. When running your quiz for a real audience, it is therefore advised to start it by double-clicking the .qx file, by starting Quiz Show.exe and selecting a file manually, or by starting the quiz with ‘Run Production’ from within QuizXpress Studio.
+## Without the question
+
+Two [command line options](../live/command-line-options.md) change this behavior:
+
+- `-nosnapshot` writes no snapshot and doesn't look for one, so the question is never asked.
+- `-suppressdialogs` doesn't ask the question and starts the quiz from the beginning.
+
+A custom skin can also answer the question for you, with the `load-snapshot` setting of its `behaviour` element: `Prompt` asks the question (the default), `Restore` always continues from the snapshot, and `Discard` always starts from the beginning and deletes the snapshot. For example:
+
+```xml
+<behaviour load-snapshot="Restore" />
+```
+
+See [Skinning](skinning/index.md) for how to make a custom skin.
 
 ## Continuing on another computer with a USB stick
 
@@ -32,7 +46,7 @@ Do this before the event:
 
 - Install the same version of QuizXpress and make sure it is [activated](../installation/licensing.md).
 - Copy the quiz file to it. It must be an exact copy with **exactly the same file name**, because the snapshot is found by the name of the quiz. If your quiz uses linked sounds or videos, copy those too, or use a [packed quiz](../studio/other-functionality/packing-and-unpacking-a-quiz.md) on both computers.
-- Transfer your settings with the Export and Import buttons in [QuizXpress Setup](../setup/index.md).
+- Transfer your settings with the Export and Import buttons in [Quiz Setup](../setup/index.md).
 
 The USB stick only receives the snapshot, not the quiz itself. You can of course put a copy of the quiz on the same stick.
 

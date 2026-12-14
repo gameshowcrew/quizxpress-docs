@@ -1,42 +1,45 @@
 # Personnaliser l'apparence du site web buzzerpad
 
-Il existe trois façons de créer une apparence personnalisée pour le site web buzzerpad de QuizXpress :
+Il existe trois façons de donner votre propre style au site web buzzerpad (le keypad web) :
 
-1)  Nous pouvons acheter un nom de domaine personnalisé pour vous et créer une version à votre marque derrière ce domaine. Contactez-nous à info@gameshowcrew.com pour les détails et les tarifs.
+1. **Votre propre domaine.** Nous pouvons enregistrer un nom de domaine pour vous et y héberger une version du site à votre image. Contactez-nous à info@gameshowcrew.com pour les détails et les tarifs.
+2. **Paramètres d'URL.** Vous ajoutez des paramètres au lien vers le site (voir le tableau ci-dessous). Faites un lien vers celui-ci depuis votre propre site web, pour que vos joueurs n'aient pas à manipuler le long lien, ou masquez les paramètres avec un raccourcisseur de liens tel que https://tinyurl.com/.
+3. **Un iFrame.** Vous intégrez le site dans un iFrame sur votre propre page et transmettez les paramètres dans le lien de l'iFrame. Cela vous permet aussi d'afficher votre flux de diffusion (par exemple YouTube) sur la même page. Si vous avez besoin de plus d'informations à ce sujet, contactez-nous à info@gameshowcrew.com.
 
-2)  Vous pouvez passer des paramètres dans l'URL pour personnaliser l'apparence et créer un lien vers celle-ci depuis votre propre site web (vous ne voulez pas que vos clients aient à utiliser le long lien) ou utiliser un site comme https://tinyurl.com/ pour masquer les paramètres de l'URL. Si vous affichez un QR code à l'écran (appuyez sur Q lorsque le quiz est en cours dans le quiz player) pour permettre aux joueurs d'accéder facilement au buzzer web, vous pouvez indiquer les paramètres de personnalisation du QR code dans QuizXpress Director. Dans l'onglet Mobile, appuyez sur Settings et, dans la boîte de dialogue de configuration qui s'affiche, saisissez les paramètres dans le champ URL Extension. Pour plus d'informations, reportez-vous à [L’onglet Mobile](../quizxpress-director/the-mobile-tab.md#parametres).
+L'image d'accueil définie avec ‘App Design’ dans Quiz Setup s'affiche aussi sur le keypad web, pendant que les joueurs attendent la première question (voir [Personnaliser l'image de marque de l'application mobile](../../setup/setting-up-mobile-keypad-support.md#personnaliser-limage-de-marque-de-lapplication-mobile)). L'image de marque n'est pas disponible avec une licence QuizXpress Home.
 
-3)  Intégrer le site web buzzerpad dans un iFrame et transmettre les paramètres depuis la
+## Le QR code
 
-> référence de l'iFrame. Cela vous permet également d'ajouter votre flux de diffusion (comme YouTube) sur la même
->
-> page. Si vous avez besoin de plus d'informations à ce sujet, n'hésitez pas à nous contacter à info@gameshowcrew.com.
+Lorsque vous affichez un QR code à l'écran (appuyez sur Q dans Quiz Show), les joueurs qui le scannent arrivent sur le keypad web avec le code PIN déjà renseigné. Pour personnaliser aussi cette page, ajoutez vos paramètres au QR code dans QuizXpress Director : dans l'onglet Mobile, cliquez sur ‘Réglages’ et saisissez les paramètres sous ‘Paramètres d'affichage du code QR’ à ‘Extension d'URL’, sans le `?` initial (par exemple `compact=1&themecolor=E46C0A`). ‘URL personnalisée (facultatif)’ remplace l'adresse du serveur dans le QR code, par exemple par l'adresse de votre propre page ou d'un lien court. Voir [L’onglet Mobile](../quizxpress-director/the-mobile-tab.md#reglages).
 
-Personnalisation avec des paramètres d'URL
+## Personnaliser avec des paramètres d'URL
 
-Vous pouvez passer plusieurs paramètres au site web buzzerpad pour en personnaliser l'apparence selon vos besoins. Les paramètres sont les suivants :
+Voici les paramètres acceptés par le site :
 
-| **Nom**     | **Description**                                                                                           | **Exemple**                                                 |
-|-------------|-----------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|
-| name        | Transmet le nom du joueur                                                                                 | name=John                                                   |
-| fname       | Transmet le nom du joueur et rend le champ de saisie en lecture seule                                     | fname=Peter                                                 |
-| themecolor  | La couleur principale du site                                                                             | themecolor=FE5602                                           |
-| about       | Le texte « à propos » affiché sur la page de connexion (veillez à utiliser l'échappement HTML pour le caractère espace, etc.) | about=About%20QuizXpress                    |
-| abouturl    | L'URL vers laquelle le texte « à propos » doit pointer                                                    | abouturl=https://www.quizxpress.com                         |
-| gotext      | Le texte du bouton GO                                                                                     | gotext=ENTER (remarque : veillez à encoder correctement la chaîne) |
-| compact     | Passez 1 pour rendre la disposition de l'écran de connexion plus compacte                                 | compact=1                                                   |
-| logo        | URL de votre propre logo. Assurez-vous que le logo fait 120 pixels de haut, avec un fond transparent      | logo=https://www.quizxpress.com/logo.png                    |
-| pin         | Transmet le code PIN afin que le joueur n'ait pas besoin de le saisir                                     | pin=12345                                                   |
-| ticket      | Transmet le code du billet                                                                                | ticket=AG1234F                                              |
-| uid         | Transmet une identité d'utilisateur fixe sous forme de GUID (le format hexadécimal est XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX) | uid=aed6373a-db53-499d-9428-a7ad22289272  |
-| autoconnect | Lorsque vous transmettez *fname*, *pin* et *autoconnect*=1, le keypad se connecte automatiquement         | pin=12345&fname=Player1&autoconnect=1                       |
+| Nom | Description | Exemple |
+|---|---|---|
+| name | Le nom du joueur. | name=John |
+| fname | Le nom du joueur ; le champ du nom ne peut pas être modifié. | fname=Peter |
+| themecolor | La couleur principale du site, en hexadécimal sans `#`. Désactive aussi l'animation pulsée de l'écran de connexion. | themecolor=FE5602 |
+| logincolor | La couleur de fond de la zone de connexion, en hexadécimal sans `#`. | logincolor=FFFFFF |
+| loginbordercolor | La couleur de bordure de la zone de connexion, en hexadécimal sans `#`. | loginbordercolor=E46C0A |
+| about | Le texte « à propos » de l'écran de connexion. Encodez les espaces et autres caractères spéciaux (une espace s'écrit `%20`). | about=About%20QuizXpress |
+| abouturl | L'adresse web vers laquelle pointe le texte « à propos ». Masque aussi le lien ‘Installez notre appli’. | abouturl=https://www.quizxpress.com |
+| gotext | Le texte du bouton GO (à encoder comme le texte « à propos »). | gotext=ENTER |
+| compact | Passez 1 pour un écran de connexion plus compact. | compact=1 |
+| logo | L'adresse web complète de votre propre logo, commençant par `http://` ou `https://`. Le logo doit faire 120 pixels de haut, avec un fond transparent. Toute autre valeur supprime le logo. | logo=https://www.quizxpress.com/logo.png |
+| pin | Le code PIN, pour que le joueur n'ait pas à le saisir. Le champ du code PIN est alors masqué. | pin=12345 |
+| ticket | Le code du billet (voir [Gagner de l'argent en vendant des billets](making-money-by-selling-tickets.md)). | ticket=AG1234F |
+| tickets | Passez 1 pour afficher un champ ‘TICKET’ sur l'écran de connexion, afin que les joueurs y saisissent leur billet plutôt que dans une fenêtre après avoir appuyé sur GO. Ne s'utilise pas avec *ticket*. | tickets=1 |
+| uid | Une identité d'utilisateur fixe sous forme de GUID (format hexadécimal XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX). | uid=aed6373a-db53-499d-9428-a7ad22289272 |
+| connect | Passez 1, avec *pin* et *fname* (ou *name*), pour se connecter automatiquement. | pin=12345&fname=Player1&connect=1 |
 
 Par exemple :
 
-[https://buzzerpad.eu/?compact=1&logo=https://quizxpress.com/files/quiztime.png&themecolor=E46C0A&about=About%20Quiz%20Time](https://buzzerpad.eu/?compact=1&logo=https://quizxpress.com/files/quiztime.png&themecolor=E46C0A&about=About%20Quiz%20Time%20)
+[https://buzzerpad.eu/?compact=1&logo=https://quizxpress.com/files/quiztime.png&themecolor=E46C0A&about=About%20Quiz%20Time](https://buzzerpad.eu/?compact=1&logo=https://quizxpress.com/files/quiztime.png&themecolor=E46C0A&about=About%20Quiz%20Time)
 
-Le rendu sera le suivant :
+Le rendu est le suivant :
 
 ![](../../assets/images/image397.webp){ width="286" loading=lazy }
 
-L'image du logo « quiz time » a été téléversée sur le site quizxpress.com afin de pouvoir être utilisée comme logo personnalisé. Votre logo doit être hébergé quelque part sur votre propre site web.
+Le logo « Quiz Time » a été téléversé sur le site quizxpress.com pour pouvoir servir de logo personnalisé. Hébergez votre logo sur votre propre site web.

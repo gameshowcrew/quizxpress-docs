@@ -1,172 +1,128 @@
 # De quiz bedienen
 
-In verschillende fasen van een quiz moet de quizmaster verschillende acties uitvoeren (of kan hij ervoor kiezen die uit te voeren), bijvoorbeeld:
+Tijdens een quiz geeft de quizmaster QuizXpress Live opdrachten, bijvoorbeeld om:
 
-- Een grafiek tonen
+- een grafiek te tonen;
+- de scores te tonen en erdoor te scrollen;
+- naar de volgende vraag te gaan;
+- gegeven antwoorden te beoordelen (goed of fout).
 
-- Een scoreoverzicht tonen/door de scores scrollen
+U geeft deze opdrachten met het toetsenbord, met een draadloze afstandsbediening (de QuizXpress-quizmasterafstandsbediening of een PowerPoint-presenter), of vanuit [QuizXpress Director](quizxpress-director/index.md) en de mobiele Director-app.
 
-- Doorgaan naar de volgende vraag
-
-- Gegeven antwoorden beoordelen (juist/onjuist)
-
-Deze opdrachten kunt u op een paar manieren aan QuizXpress Live geven: met het toetsenbord, of met een draadloze afstandsbediening zoals een draadloze PowerPoint-presenter of de QuizXpress-quizmasterafstandsbediening.
-
-Als leerhulp kunnen na elke vraag quizmasterhints worden getoond, die u instelt in Quiz Setup. Meer over quizmasterhints leest u in [Quizmaster-hulpmenu](#quizmaster-hulpmenu).
+Om de opdrachten te leren kennen, kunt u QuizXpress Live ze op het scherm laten tonen in het [quizmaster-hulpmenu](#quizmaster-help-menu).
 
 ## Het toetsenbord gebruiken
 
-QuizXpress Live kan met het toetsenbord worden bediend. De volgende toetsenbordopdrachten zijn beschikbaar:
+### Altijd
 
-<table>
-<colgroup>
-<col style="width: 52%" />
-<col style="width: 47%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Functie</th>
-<th>Toets</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Volgende vraag/volgend scherm</td>
-<td>Spatie</td>
-</tr>
-<tr class="even">
-<td><p>Buzzer-toewijzingsscherm: automatisch aanmelden van alle buzzers; alleen Reply/QuizXpress-buzzers.</p>
-<p>In het quizscherm toont F1 het quizmaster-hulpmenu (alleen wanneer het aftellen niet actief is).</p></td>
-<td>F1</td>
-</tr>
-<tr class="odd">
-<td>Buzzer-toewijzingsscherm: automatisch aanmelden van alle buzzers die in de keypadreeks in Quiz Setup zijn gedefinieerd; alleen Reply/QuizXpress-buzzers</td>
-<td>F2</td>
-</tr>
-<tr class="even">
-<td>Buzzer-toewijzingsscherm: resetten; alleen Sony-buzzers</td>
-<td>Escape</td>
-</tr>
-<tr class="odd">
-<td>Gegeven antwoord op een open vraag beoordelen: juist</td>
-<td>Y/J</td>
-</tr>
-<tr class="even">
-<td>Gegeven antwoord op een open vraag beoordelen: onjuist</td>
-<td>N</td>
-</tr>
-<tr class="odd">
-<td>Ranglijst tonen</td>
-<td>S of Shift+S (voor omgekeerde rangorde), gebruik de pijltjestoetsen of PageUp/PageDown om te scrollen</td>
-</tr>
-<tr class="even">
-<td>Rondescores tonen</td>
-<td>Ctrl-S of Shift-Ctrl-S (voor omgekeerde volgorde), gebruik de pijltjestoetsen of PageUp/PageDown om te scrollen</td>
-</tr>
-<tr class="odd">
-<td>Rondewinnaars tonen</td>
-<td>Ctrl-E</td>
-</tr>
-<tr class="even">
-<td>Grafiek van de antwoorden tonen</td>
-<td>C (nogmaals drukken om de grafiek te sluiten)</td>
-</tr>
-<tr class="odd">
-<td>Scoregrafiek van de demografische groepen tonen</td>
-<td>G (nogmaals drukken om de grafiek te sluiten)</td>
-</tr>
-<tr class="even">
-<td>Het juist/onjuist-raster tonen voor meerkeuzevragen waarop iedereen antwoordt</td>
-<td>A of F6</td>
-</tr>
-<tr class="odd">
-<td>De deelnemer selecteren die in het scherm Einde ronde afvalt</td>
-<td>Pijl omhoog/omlaag</td>
-</tr>
-<tr class="even">
-<td>De deelnemer bevestigen die in het scherm Einde ronde afvalt</td>
-<td>Spatie</td>
-</tr>
-<tr class="odd">
-<td>Het afvallen van een deelnemer in het scherm Einde ronde annuleren (er valt niemand af)</td>
-<td>Escape</td>
-</tr>
-<tr class="even">
-<td>QuizXpress Live sluiten (let op: er wordt geen bevestiging gevraagd!)</td>
-<td>Alt – F4</td>
-</tr>
-<tr class="odd">
-<td>Het aftellen pauzeren</td>
-<td>P (tijdens de pauze kunt u de vraag overslaan door met de spatiebalk naar de volgende vraag te gaan)</td>
-</tr>
-<tr class="even">
-<td>Scorebeheerschermen tonen</td>
-<td>E of F7, R of F8, T, W (‘Escape’ om wijzigingen te annuleren, ‘Enter’ om wijzigingen door te voeren) gebruik ‘+’ en ‘-‘ om de score van het geselecteerde team te verhogen/verlagen. Houd de ‘Control’-toets ingedrukt met de ‘+’- of ‘-‘-toets om met 10 punten te verhogen/verlagen, of ‘Alt’ om met 100 punten te verhogen/verlagen. Druk op het pauzescherm wanneer een team is geselecteerd om het team uit het spel te zetten.</td>
-</tr>
-<tr class="odd">
-<td>Schakelen tussen exclusieve volledig-schermmodus en vensterweergave</td>
-<td>F</td>
-</tr>
-<tr class="even">
-<td>Schakelen tussen gemaximaliseerd/normaal in vensterweergave</td>
-<td>M</td>
-</tr>
-<tr class="odd">
-<td>Het buzzersysteem resetten en opnieuw verbinden. Gebruik deze functie nadat het buzzersysteem per ongeluk is losgekoppeld, of bij een algemene hardwarestoring</td>
-<td>F12</td>
-</tr>
-</tbody>
-</table>
+| Toets | Wat het doet |
+|---|---|
+| Spatiebalk | Volgende: het volgende scherm of de volgende vraag. Loopt de [binnenkomstanimatie](../studio/other-functionality/entrance-animations.md) van een slide nog, dan toont de eerste druk de slide meteen volledig. |
+| D | Opent QuizXpress Director, of haalt het naar voren. |
+| M of F | Schakelt tussen volledig scherm en een gewoon venster. Als Director open is, werkt M als de knop ‘Volledig scherm’ daarvan. |
+| Q | Toont of verbergt de QR-code en pincode waarmee spelers deelnemen (met mobiele keypads). |
+| F12 | Reset het buzzersysteem en verbindt het opnieuw, bijvoorbeeld nadat de ontvanger per ongeluk is losgekoppeld. |
+| Alt+F4 | Sluit QuizXpress Live. |
+
+U kunt ook met de rechtermuisknop op het venster van QuizXpress Live klikken voor een menu met een deel van deze opdrachten (zie [Het contextmenu](starting-a-quiz/the-welcome-screen.md#het-contextmenu)). Sluit u het venster met ‘Sluiten’ in dat menu of met de sluitknop van het venster, dan wordt eerst om bevestiging gevraagd.
+
+### Registratiescherm
+
+| Toets | Wat het doet |
+|---|---|
+| Spatiebalk, Enter, B of PageDown | Start de quiz. |
+| Esc of F5 | Reset de registratie. |
+| F1 | Registreert in één keer alle keypads die in Quiz Setup zijn geconfigureerd. |
+
+Zie [Het keypad- en buzzerregistratiescherm](starting-a-quiz/the-keypad-and-buzzer-registration-screen.md).
+
+### Tijdens een vraag
+
+| Toets | Wat het doet |
+|---|---|
+| P | Pauzeert het aftellen of hervat het. Tijdens de pauze gaat u met de spatiebalk direct naar de volgende vraag. |
+| + / - op het numerieke toetsenblok | Tijdens de pauze: telt een seconde op bij het aftellen of haalt er een af (niet meer dan de tijd van de vraag). |
+| Y of J | Beoordeelt het gegeven antwoord als goed. |
+| N | Beoordeelt het gegeven antwoord als fout. |
+| A t/m F | Terwijl u een mondeling antwoord op een handmatig beoordeelde meerkeuzevraag beoordeelt: toont het antwoord dat de speler gaf (zie [Automatisch of handmatig beoordelen](starting-a-quiz/the-quiz-screen-voting-everybody-answers.md#automatisch-of-handmatig-beoordelen)). |
+| L | Toont de Trivia Ladder op volledig scherm, of weer terug. |
+| F1 | Toont het [quizmaster-hulpmenu](#quizmaster-help-menu) (als het aftellen niet loopt: voordat het begint, tijdens de pauze of na de vraag). |
+
+### Na een vraag
+
+| Toets | Wat het doet |
+|---|---|
+| S | Toont of verbergt [de ranglijst](starting-a-quiz/the-leaderboard.md). Shift+S begint bij de laagste plaatsen. |
+| Ctrl+S | Toont de rondescores. Shift+Ctrl+S begint bij de laagste plaatsen. |
+| F5 | Toont de ranglijst. |
+| Ctrl+E | Toont de [rondewinnaars](starting-a-quiz/round-winners-screen.md) (per groep als de spelers in groepen zijn verdeeld). |
+| C of F9 | Toont of verbergt de [grafiek van de antwoorden](starting-a-quiz/chart-screen.md). |
+| G of F10 | Toont of verbergt de [groepsgrafiek](starting-a-quiz/chart-screen.md#groepsgrafiek). |
+| A of F6 | Toont of verbergt het [responsraster](starting-a-quiz/chart-screen.md#responsraster). |
+| E of F7, R of F8, T, W | Opent een [scorebeheerscherm](starting-a-quiz/the-leaderboard.md#score-control-screens). |
+| Esc | Sluit de grafiek, de ranglijst, het responsraster, het bonuspaneel of het quizmastermenu. |
+
+### Ranglijst en scorebeheerschermen
+
+| Toets | Wat het doet |
+|---|---|
+| Pijl omhoog / omlaag | Scrolt door de lijst. |
+| PageUp / PageDown | Scrolt een pagina. |
+| Home / End | Het eerste of het laatste team (End ook op de ranglijst). |
+| + / - op het numerieke toetsenblok | Telt 1 punt op bij het geselecteerde team of trekt het af; met Ctrl 10 punten, met Alt 100 punten. |
+| Pause | Start of stopt het automatisch scrollen door de lijst. |
+| Enter | Sluit het scorebeheerscherm en bewaart de wijzigingen. |
+| Esc | Sluit het scorebeheerscherm en negeert de wijzigingen. |
+
+### Einde ronde: spelers laten afvallen
+
+| Toets | Wat het doet |
+|---|---|
+| Pijl omhoog / omlaag | Selecteert de speler die afvalt. |
+| Spatiebalk of Enter | Laat de geselecteerde speler afvallen. |
+| Esc | Annuleert: niemand valt af. |
+
+Zie [Einde ronde](starting-a-quiz/the-quiz-screen-voting-everybody-answers.md#einde-ronde).
+
+### Toetsen in QuizXpress Director
+
+Als het Director-venster de focus heeft, werken deze toetsen ook: spatiebalk (volgende), P (pauzeren of hervatten), C (grafiek), A of F6 (responsraster), G (groepsgrafiek), Y (goed), N (fout), S en Ctrl+S (scores en rondescores), E, R, T en W (scorebeheerschermen), M (volledig scherm), F1 (alle keypads registreren op het registratiescherm) en F12 (het buzzersysteem resetten). Terwijl u een mondeling antwoord op een handmatig beoordeelde meerkeuzevraag beoordeelt, tonen A t/m F het gegeven antwoord, net als op het quizscherm.
 
 ## Uw mobiele telefoon of tablet gebruiken
 
-Als u een licentie voor de mobiele apps van QuizXpress heeft, kunt u de Mobile Director-app gebruiken om de quiz te bedienen vanaf uw smartphone of tablet. Zie [Afstandsbedieningsapp – Mobile Director](using-mobile-keypads/using-the-mobile-apps.md#afstandsbedieningsapp-mobile-director) voor meer informatie.
+Met een licentie voor de mobiele apps bedient u de quiz vanaf uw smartphone of tablet met de app Mobile Director. Zie [Afstandsbedieningsapp – Mobile Director](using-mobile-keypads/using-the-mobile-apps.md#afstandsbedieningsapp-mobile-director).
 
 ## De afstandsbediening gebruiken
 
-Het QuizXpress-hardwaresysteem bevat een speciale draadloze quizmasterafstandsbediening waarmee u de belangrijkste opdrachten kunt geven.
-
-De volgende afbeelding toont de opdrachten die beschikbaar zijn op de QuizXpress-afstandsbediening:
+Het QuizXpress-hardwaresysteem bevat een draadloze quizmasterafstandsbediening voor de belangrijkste opdrachten:
 
 ![](../assets/images/image437.webp){ width="397" loading=lazy }
 
-*Houd er rekening mee dat het bereik van de afstandsbediening afwijkt van dat van de keypads en beperkt is tot ongeveer 10 meter.*
+!!! note
+    Het bereik van de afstandsbediening wijkt af van dat van de keypads en is ongeveer 10 meter.
 
-Als u geen QuizXpress-hardware gebruikt maar bijvoorbeeld de Sony-buzzers, kunt u ook een gewone PowerPoint-presenter gebruiken — zoals een Labtec® 2,4 GHz draadloze notebookpresenter, een Logitech R400 of een vergelijkbaar apparaat — met de volgende functies:
+Gebruikt u geen QuizXpress-hardware maar bijvoorbeeld de Sony-buzzers, dan kunt u ook een gewone PowerPoint-presenter gebruiken, zoals een Labtec® 2,4 GHz draadloze notebookpresenter of een Logitech R400, met de volgende functies:
 
 | ![](../assets/images/image438.webp){ loading=lazy } | ![](../assets/images/image439.webp){ width="328" loading=lazy } |
-|------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+|---|---|
 
-## Quizmaster-hulpmenu
+## Quizmaster-hulpmenu { #quizmaster-help-menu }
 
-Tijdens een quizshow in QuizXpress Live zijn in verschillende fasen meerdere opdrachten beschikbaar — denk aan het tonen van grafieken, doorgaan naar de volgende dia, het tonen van scoreoverzichten of het beoordelen van vragen. Zoals in de vorige paragrafen te zien was, hebben al deze opdrachten sneltoetsen op het toetsenbord, en sommige zijn ook te bedienen met een quizmasterafstandsbediening.
-
-Om beginnende gebruikers te begeleiden, kunnen tijdens een quiz quizmasterhints worden getoond, waarin alle beschikbare opdrachten verschijnen zodra ze van toepassing zijn. Zodra de quizmaster het systeem vertrouwd vindt, kan hij deze instelling uitschakelen, zodat het publiek de hints niet meer ziet.
-
-Standaard staan de quizmasterhints ‘aan’ op het tabblad ‘Geavanceerd’ van de toepassing Quiz Setup.
-
-Hieronder ziet u twee voorbeelden van quizmasterhints zoals die tijdens een quiz in QuizXpress Live worden getoond.
+Het quizmaster-hulpmenu toont in een ring op het scherm de opdrachten die op dat moment beschikbaar zijn, met hun toetsen. Het is bedoeld om het systeem te leren bedienen.
 
 ![](../assets/images/image440.webp){ loading=lazy }
 
-In het scherm met quizmasterhints hierboven, dat bijvoorbeeld wordt getoond als een vraag is afgelopen, zien we de volgende knoppen met de verschillende opdrachten en hun optionele ‘sneltoetsen’:
+Het menu verschijnt vanzelf als ‘Toon het quizmaster help menu na 5 seconden’ is aangevinkt op het [tabblad Geavanceerd](../setup/other-settings-the-advanced-tab-page.md#toon-het-quizmaster-help-menu-na-5-seconden) van Quiz Setup. Deze optie staat standaard uit. Omdat het publiek het menu ook zou zien, verschijnt het alleen vanzelf bij een testrun vanuit QuizXpress Studio: bij een echte show waarschuwt de [launch checker](starting-a-quiz/the-launch-checker.md) u en zet hij de optie voor die show uit.
 
-- **Volgende \[Spatie\]**: ga naar de volgende dia
+U kunt het menu altijd openen met F1 als het aftellen niet loopt (voordat het begint, tijdens de pauze of na de vraag). Esc sluit het.
 
-- **Naar einde:** ga naar het einde van de quiz (het eindscorescherm)
+Het menu heeft deze opdrachten:
 
-- **Teambeheer \[E, R, T\]: toon de teamscoreoverzichten. In deze overzichten kunnen teampunten worden aangepast en kunnen teams worden uitgesloten.**
-
-- **Afsluiten \[Alt-F4\]: QuizXpress Live afsluiten**
-
-- **Basis verbreken/opnieuw verbinden: het draadloze basisstation (de ontvanger) loskoppelen/opnieuw verbinden**
-
-- **Grafiek \[C\]: een grafiek tonen van alle gegeven antwoorden (hier uitgeschakeld, omdat de vraag een snelste-drukkervraag was)**
-
-- **Demografische grafiek \[G\]: antwoordpercentages tonen voor alle groepen (alleen van toepassing als er demografische groepen zijn)**
-
-- **Scores \[S\]: het tussentijdse scorescherm tonen (top 20)**
-
-!!! note
-
-    Wanneer QuizXpress ‘idle’ is (gepauzeerd, einde van de vraag of wachtend op het aftellen), kunt u het menu met quizmasterhints altijd tonen door op ‘F1’ te drukken.
+- ‘Volgende [Spatie]’: naar de volgende slide.
+- ‘Naar einde’: naar het einde van de quiz (het eindscorescherm).
+- ‘Team Control [E,R,T]’: de scorebeheerschermen tonen, waarin u punten kunt wijzigen en teams kunt uitschakelen.
+- ‘Sluiten [Alt+F4]’: QuizXpress Live sluiten.
+- ‘Verbreken’ / ‘Verbinden’: de draadloze ontvanger loskoppelen of opnieuw verbinden.
+- ‘Grafiek [C]’: een grafiek van alle antwoorden tonen (in het voorbeeld uitgeschakeld, omdat de vraag een snelste-drukkervraag was).
+- ‘Demografische Grafiek [G]’: de resultaten per groep tonen (alleen als de spelers in groepen zijn verdeeld).
+- ‘Scores [S]’: de ranglijst tonen.

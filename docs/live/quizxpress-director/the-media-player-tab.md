@@ -8,7 +8,7 @@ This tab in Director shows the QuizXpress media player. Using the media player, 
 
 - Start playing an MP3 file
 
-- Present a promo image on the Smart Buzzer app
+- Present a promo image or video on the mobile devices with ‘Show on Mobile’ (files up to 5 MB, see [Promotions](../using-mobile-keypads/using-the-mobile-apps.md#promotions))
 
 - Replay/resume the video on the current slide
 
@@ -41,6 +41,8 @@ Next to the list, the Media Player tab has a sound board: a grid of colorful, gl
 - The pad that is playing lights up and shows the remaining time and a progress bar. A paused pad shows a pause symbol.
 - Click a playing pad again to stop it.
 - Idle pads show the length of their file.
+- Click an empty pad to choose a file for it.
+- When the file of a pad is no longer in the media folder, the pad says so.
 
 Clicking a pad also selects its file in the list, so the play, pause, stop and rewind buttons in the toolbar act on that file.
 

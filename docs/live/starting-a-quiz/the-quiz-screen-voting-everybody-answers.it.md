@@ -76,7 +76,7 @@ Se la risposta non è ancora stata valutata quando il tempo scade, conta come ri
 
 - Il giocatore perde i ‘Punti Nessuna Risposta’ della domanda, non i punti di una risposta sbagliata.
 - Come per ogni risposta sbagliata, il giocatore viene escluso (a meno che la modalità di blocco della diapositiva consenta un altro tentativo, vedere [Proprietà avanzate della slide](../../studio/advanced-slide-properties.md)).
-- Con l’opzione ‘Domande Dito più Veloce: in caso di risposta errata, consenti la risposta al giocatore successivo nella prenotazione’ attivata in Quiz Setup ([la scheda Advanced](../../setup/other-settings-the-advanced-tab-page.md)), tocca al giocatore successivo che ha premuto, con una nuova barra. Nell’esempio sopra toccherebbe a Team 2, poi a Team 3.
+- Con l’opzione ‘Domande Dito più Veloce: in caso di risposta errata, consenti la risposta al giocatore successivo nella prenotazione’ attivata in Quiz Setup ([la scheda Avanzate](../../setup/other-settings-the-advanced-tab-page.md)), tocca al giocatore successivo che ha premuto, con una nuova barra. Nell’esempio sopra toccherebbe a Team 2, poi a Team 3.
 
 ## Tabellone { #billboard }
 

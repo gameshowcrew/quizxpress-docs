@@ -1,16 +1,16 @@
 # Azioni di fine domanda
 
-In questa scheda è possibile definire le azioni che vengono eseguite (e in quale ordine) al termine di una domanda (quando sono state ricevute tutte le risposte o è stata data una risposta corretta a una domanda aperta).
+In questa scheda definisci le azioni che vengono eseguite (e in quale ordine) al termine di una domanda (quando sono state ricevute tutte le risposte o è stata data una risposta corretta a una domanda aperta).
 
 ![](../assets/images/image345.webp){ width="604" loading=lazy }
 
-Normalmente, se le azioni non vengono sostituite, viene eseguita una sequenza di azioni standard, ad esempio l'evidenziazione della risposta corretta e la visualizzazione delle statistiche nel pannello informativo, ecc. Quando si sostituiscono le azioni standard, le azioni configurate vengono eseguite una alla volta nell'ordine impostato ogni volta che si preme il pulsante OK sul telecomando del Quizmaster, si preme la barra spaziatrice in Live o si fa clic sul pulsante ‘Next’ in Director.
+Normalmente, se le azioni non vengono sostituite, viene eseguita una sequenza di azioni standard, ad esempio l'evidenziazione della risposta corretta e la visualizzazione delle statistiche nel pannello informativo, ecc. Quando sostituisci le azioni standard, le azioni configurate vengono eseguite una alla volta, nell'ordine impostato, ogni volta che premi il pulsante OK sul telecomando del Quizmaster, la barra spaziatrice in Live o il pulsante ‘Prossimo (Spazio)’ in Director.
 
 Spunta ‘Sostituisci le azioni di fine domanda’, attiva o disattiva le azioni nella colonna ‘On/Off’ e cambiane l'ordine con i pulsanti freccia. Sono disponibili le seguenti azioni:
 
 **Mostra Risposta Corretta**
 
-Questa azione evidenzia la risposta corretta sulla diapositiva e mostra un indicatore — di solito un segno di spunta, anche se può variare in base allo stile della diapositiva. È possibile saltare questa azione se si desidera mostrare la risposta corretta in un altro modo (ad esempio, con una forma o un elemento di testo sulla diapositiva).
+Questa azione evidenzia la risposta corretta sulla diapositiva e mostra un indicatore — di solito un segno di spunta, anche se può variare in base allo stile della diapositiva. Puoi saltare questa azione se vuoi mostrare la risposta corretta in un altro modo (ad esempio, con una forma o un elemento di testo sulla diapositiva).
 
 **Rivela Punti Bonus**
 

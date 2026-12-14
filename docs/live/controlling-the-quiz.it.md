@@ -143,7 +143,7 @@ Durante lo svolgimento di uno show di quiz in QuizXpress Live sono disponibili p
 
 Per guidare gli utenti alle prime armi, durante un quiz possono essere mostrati dei suggerimenti per il Quizmaster, che visualizzano tutti i comandi disponibili man mano che diventano applicabili. Quando il Quizmaster ha acquisito sicurezza con il sistema, può disattivare questa impostazione in modo che il pubblico non veda più i suggerimenti.
 
-Per impostazione predefinita, i suggerimenti per il Quizmaster sono attivati (‘on’) nella scheda ‘Advanced’ dell’applicazione Quiz Setup.
+Per impostazione predefinita, i suggerimenti per il Quizmaster sono attivati (‘on’) nella scheda ‘Avanzate’ dell’applicazione Quiz Setup.
 
 Di seguito sono riportati due esempi di suggerimenti per il Quizmaster come appaiono in QuizXpress Live durante un quiz.
 

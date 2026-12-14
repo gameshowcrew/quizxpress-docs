@@ -4,7 +4,7 @@ Questo tipo di diapositiva avvia una normale partita di Bingo Numerico, Emoji Bi
 
 ![](../../assets/images/image99.webp){ width="518" loading=lazy }
 
-Selezionando l'elemento delle palline del Bingo nella diapositiva, nella barra multifunzione compare la scheda contestuale Bingo, dove è possibile configurare i vari aspetti del nuovo gioco del bingo come descritto nella sezione [Proprietà del Bingo](../user-interface-overview/advanced-properties-grid.md#proprieta-del-bingo).
+Quando selezioni l'elemento delle palline del Bingo nella diapositiva, nella barra multifunzione compare la scheda contestuale Bingo, dove configuri i vari aspetti del nuovo gioco del bingo come descritto nella sezione [Proprietà del Bingo](../user-interface-overview/advanced-properties-grid.md#proprieta-del-bingo).
 
 QuizXpress supporta i seguenti giochi di Bingo:
 
@@ -14,43 +14,43 @@ QuizXpress supporta i seguenti giochi di Bingo:
 
 ## Creare un gioco di Bingo
 
-È possibile creare un nuovo round bingo usando il Quiz Wizard oppure inserendo manualmente una diapositiva bingo dal selettore ‘Diapositive Quiz’ nella scheda INSERISCI della barra multifunzione.
+Puoi creare un nuovo round Bingo con il Quiz Wizard oppure inserendo a mano una diapositiva bingo dal selettore ‘Diapositive Quiz’ nella scheda INSERISCI della barra multifunzione.
 
 ![](../../assets/images/image104.webp){ width="604" loading=lazy }
 
-Per un round di Bingo Numerico o Emoji Bingo è sufficiente creare quella singola diapositiva. Basta fare clic sulle palline del Bingo e poi selezionare ‘Bingo Numerico’ o ‘Emoji Bingo’.
+Per un round di Bingo Numerico o Emoji Bingo basta creare quella singola diapositiva: fai clic sulle palline del Bingo e poi seleziona ‘Bingo Numerico’ o ‘Emoji Bingo’.
 
 ![](../../assets/images/image105.webp){ width="190" loading=lazy }
 
-Per un round di Trivia Bingo, invece, occorre creare anche le domande la cui risposta (che può essere un testo o un'immagine) comparirà nelle celle della cartella del bingo. Le domande devono essere inserite dopo la diapositiva Bingo e il round deve essere concluso con una diapositiva di *fine round*. Poiché ogni cartella ha 24 celle da riempire, servono almeno 24 domande. Creare più domande renderà le cartelle più casuali. Ad esempio, se si hanno solo 24 domande, ogni cartella avrà "Coverall" all'ultima domanda e tutti faranno Bingo. Se si creano più domande, come nel bingo normale, non tutte le risposte saranno presenti sulle cartelle.
+Per un round di Trivia Bingo, invece, devi creare anche le domande la cui risposta (che può essere un testo o un'immagine) comparirà nelle celle della cartella del bingo. Le domande devono essere inserite dopo la diapositiva Bingo e il round deve essere concluso con una diapositiva di *fine round*. Poiché ogni cartella ha 24 celle da riempire, servono almeno 24 domande. Creare più domande renderà le cartelle più casuali. Ad esempio, se si hanno solo 24 domande, ogni cartella avrà "Coverall" all'ultima domanda e tutti faranno Bingo. Se si creano più domande, come nel bingo normale, non tutte le risposte saranno presenti sulle cartelle.
 
 I tipi di domande supportati in un round di Trivia Bingo sono le domande con input Numerico, Testuale o Lettera Iniziale e le domande aperte con una sola immagine (che produrrà una cella di bingo con immagine).
 
-Per creare celle di testo sulla cartella del bingo, usare il modello di diapositiva ‘Domanda Aperta’:
+Per creare celle di testo sulla cartella del Bingo, usa il modello di diapositiva ‘Domanda Aperta’:
 
 ![](../../assets/images/image106.webp){ loading=lazy }
 
-E impostare la ‘Modalità Input’ su ‘Numerica’, ‘Lettera Iniziale’ o ‘Testuale’:
+E imposta la ‘Modalità Input’ su ‘Numerica’, ‘Lettera Iniziale’ o ‘Testuale’:
 
 ![](../../assets/images/image107.webp){ loading=lazy }
 
 Si otterrà una cella di bingo con la risposta corretta impostata per la domanda. Usare ‘Numerica’ o ‘Testuale’ non fa molta differenza, ma con ‘Lettera Iniziale’ sulla cartella del bingo comparirà solo la prima lettera.
 
-Per creare una cella della cartella del bingo con un'*immagine*, scegliere il layout seguente:
+Per creare una cella della cartella del Bingo con un'*immagine*, scegli il layout seguente:
 
 ![](../../assets/images/image108.webp){ loading=lazy }
 
-Selezionare l'elemento immagine e spuntare l’opzione ‘Nascosta’ nella sezione ‘Regola’ della barra multifunzione.
+Seleziona l'elemento immagine e spunta l’opzione ‘Nascosta’ nella sezione ‘Regola’ della barra multifunzione.
 
 ![](../../assets/images/image109.webp){ width="298" loading=lazy }
 
-In questo modo l'immagine resterà nascosta durante la presentazione del quiz al pubblico e comparirà sulla cartella del Bingo come cella immagine (è possibile scegliere di mostrare l'immagine anche sul grande schermo durante un quiz, ma in tal caso la risposta sarà molto facile da trovare sulla cartella del Bingo!).
+In questo modo l'immagine resterà nascosta durante la presentazione del quiz al pubblico e comparirà sulla cartella del Bingo come cella immagine (puoi scegliere di mostrare l'immagine anche sul grande schermo durante un quiz, ma in tal caso la risposta sarà molto facile da trovare sulla cartella del Bingo!).
 
 ![](../../assets/images/image110.webp){ loading=lazy }
 
-Il Quiz Wizard aiuta anche a creare rapidamente un round di Trivia Bingo o Bingo Musicale. Basta avviare il Quiz Wizard (scheda HOME, pulsante Quiz Wizard) e scegliere ‘Crea un nuovo Round’ e poi ‘Un Round Bingo’. È quindi possibile scegliere tra i quattro tipi di Bingo e indicare le proprie preferenze.
+Il Quiz Wizard aiuta anche a creare rapidamente un round di Trivia Bingo o Bingo Musicale. Avvia il Quiz Wizard (scheda HOME, pulsante Quiz Wizard) e scegli ‘Crea un nuovo Round’ e poi ‘Un Round Bingo’. Puoi quindi scegliere tra i quattro tipi di Bingo e indicare le tue preferenze.
 
-Quando si è terminata la creazione delle domande, è possibile visualizzare l'anteprima di una cartella (casuale) facendo clic con il pulsante destro del mouse sulla diapositiva del bingo e selezionando ‘Anteprima’ (oppure premendo F5).
+Quando hai finito di creare le domande, puoi vedere l'anteprima di una cartella (casuale): fai clic con il pulsante destro del mouse sulla diapositiva del Bingo e scegli ‘Anteprima’ (oppure premi F5).
 
 Di seguito un esempio di anteprima di una cartella di Trivia Bingo:
 
@@ -58,43 +58,43 @@ Di seguito un esempio di anteprima di una cartella di Trivia Bingo:
 
 Durante l'esecuzione del quiz, non appena viene presentata la diapositiva Bingo, il sistema crea un insieme di cartelle casuali e le distribuisce automaticamente ai giocatori.
 
-Per il Trivia Bingo è disponibile un'opzione (nella scheda BINGO della barra multifunzione) per rendere casuale l'ordine delle diapositive del round di Bingo, in modo che compaiano in un ordine diverso ogni volta che si gioca il quiz:
+Per il Trivia Bingo è disponibile un'opzione (nella scheda BINGO della barra multifunzione) per rendere casuale l'ordine delle diapositive del round di Bingo, in modo che compaiano in un ordine diverso ogni volta che giochi il quiz:
 
 ![](../../assets/images/image112.webp){ width="158" loading=lazy }
 
-È possibile personalizzare l'immagine mostrata al centro delle cartelle del Bingo nell'app mobile e usare un'immagine propria. A tale scopo, selezionare l'elemento Bingo nella diapositiva Bingo, aprire il riquadro delle proprietà avanzate (scheda VISTA, spuntare ‘Proprietà’), fare clic sulla proprietà ‘Immagine Centrale’ e quindi sul pulsante con i tre puntini per selezionare un file immagine:
+Puoi personalizzare l'immagine mostrata al centro delle cartelle del Bingo nell'app mobile e usare un'immagine tua. Per farlo, seleziona l'elemento Bingo nella diapositiva Bingo, apri il riquadro delle proprietà avanzate (scheda VISTA, spunta ‘Proprietà’), fai clic sulla proprietà ‘Immagine Centrale’ e poi sul pulsante con i tre puntini per scegliere un file immagine:
 
 ![](../../assets/images/image113.webp){ loading=lazy }
 
-Usare la propria immagine centrale per promuovere il proprio marchio tra i giocatori!
+Usa l'immagine centrale per promuovere il tuo marchio tra i giocatori!
 
 ### Schemi di Bingo supportati
 
 ![](../../assets/images/image114.webp){ width="146" loading=lazy }
 
-È possibile definire fino a cinque schemi successivi che portano al Bingo. Si possono selezionare tre schemi facendo clic sui pulsanti ‘Schema’ nelle sezioni ‘Primo Schema’, ‘Secondo Schema’ e ‘Terzo Schema’ della scheda BINGO nella barra multifunzione. Per definire un quarto e un quinto schema, è possibile farlo nel riquadro delle  Proprietà.
+Puoi definire fino a cinque schemi successivi che portano al Bingo. Tre schemi li scegli con i pulsanti ‘Schema’ nelle sezioni ‘Primo Schema’, ‘Secondo Schema’ e ‘Terzo Schema’ della scheda BINGO nella barra multifunzione. Il quarto e il quinto schema li definisci nel riquadro delle Proprietà.
 
-La selezione può avvenire tra 13 schemi predefiniti. È inoltre possibile definire schemi personalizzati.
+Puoi scegliere tra 13 schemi predefiniti, oppure definire schemi personalizzati.
 
 All'apertura degli schemi, per quelli applicabili viene mostrata un'animazione (ad esempio, lo schema della linea orizzontale è valido per ogni linea orizzontale).
 
 Durante un round Bingo, sia nel riproduttore dei quiz sia sul telefono cellulare viene mostrata un'animazione con lo schema corrente che dà Bingo.
 
-È possibile creare propri schemi di bingo. Per farlo, scegliere lo schema personalizzato dalla barra multifunzione (ultima voce del selettore degli schemi), dopodiché compare l’editor degli schemi:
+Puoi creare schemi di Bingo tuoi. Per farlo, scegli lo schema personalizzato dalla barra multifunzione (ultima voce del selettore degli schemi), dopodiché compare l’editor degli schemi:
 
 | ![](../../assets/images/image115.webp){ width="203" loading=lazy } | ![](../../assets/images/image116.webp){ width="205" loading=lazy } |
 |---------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
 | Variante Schema 1                                                            | Variante Schema 2                                                            |
 
-Lo schema si crea facendo clic sulle celle. Uno schema può avere più varianti che danno tutte un bingo valido (in modo analogo, ad esempio, a un Bingo con linea orizzontale, dove ogni linea orizzontale dà un Bingo). Nel riproduttore dei quiz e nell'app mobile le varianti vengono mostrate ai giocatori in un'animazione.
+Crei lo schema facendo clic sulle celle. Uno schema può avere più varianti che danno tutte un bingo valido (in modo analogo, ad esempio, a un Bingo con linea orizzontale, dove ogni linea orizzontale dà un Bingo). Nel riproduttore dei quiz e nell'app mobile le varianti vengono mostrate ai giocatori in un'animazione.
 
 ### Celle vuote per riga
 
-Per attivare le celle vuote, aprire la vista delle proprietà in Studio (VISTA → Proprietà sulla barra multifunzione), selezionare la diapositiva Bingo e individuare la proprietà denominata ‘Celle Vuote per Riga’:
+Per attivare le celle vuote, apri la vista delle proprietà in Studio (VISTA → Proprietà sulla barra multifunzione), seleziona la diapositiva Bingo e cerca la proprietà ‘Celle Vuote per Riga’:
 
 ![](../../assets/images/image117.webp){ width="605" loading=lazy }
 
-Questo valore indica il numero di celle vuote per riga sulla cartella. Può essere un valore compreso tra 0 e 4. Specificando un valore di 2, la cartella Bingo sul dispositivo mobile avrà questo aspetto:
+Questo valore indica il numero di celle vuote per riga sulla cartella. Può essere un valore compreso tra 0 e 4. Con un valore di 2, la cartella Bingo sul dispositivo mobile avrà questo aspetto:
 
 ![](../../assets/images/image118.webp){ width="128" loading=lazy }
 
@@ -114,7 +114,7 @@ Quando si attiva l’opzione ‘Annunciatore Virtuale’, per impostazione prede
 
 ![](../../assets/images/image119.webp){ width="604" loading=lazy }
 
-È possibile indicare cosa deve accadere quando viene effettuata una dichiarazione di Bingo falsa. Le opzioni sono:
+Puoi indicare cosa deve accadere quando un giocatore dichiara un Bingo falso. Le opzioni sono:
 
 - ‘Continua a Giocare’ – il giocatore che ha effettuato una dichiarazione falsa può dichiarare un altro bingo per lo stesso schema.
 
@@ -144,7 +144,7 @@ Esistono alcuni vincoli nella creazione di un round di Bingo. Ad esempio, è imp
 
 ![](../../assets/images/image121.webp){ width="475" loading=lazy }
 
-Lo fa automaticamente per le domande di testo. Per le celle con immagine bisogna controllare personalmente; assicurarsi di non includere due domande con la stessa immagine.
+Lo fa automaticamente per le domande di testo. Per le celle con immagine devi controllare tu: assicurati di non includere due domande con la stessa immagine.
 
 ## Giocare una partita di Bingo
 
@@ -162,7 +162,7 @@ L'Emoji Bingo è sostanzialmente uguale al Bingo Numerico, solo che al posto di 
 
 ![](../../assets/images/image124.webp){ width="422" loading=lazy }**Trivia Bingo**
 
-Quando si gioca a Trivia Bingo, le domande vengono mostrate sul grande schermo insieme allo schema corrente e al conto alla rovescia. La risposta, che sia un testo o un'immagine, deve essere trovata sulla cartella (se le domande sono più dei numeri sulla cartella, può darsi che la risposta \*non\* sia su una cartella).
+Quando giochi a Trivia Bingo, le domande vengono mostrate sul grande schermo insieme allo schema corrente e al conto alla rovescia. La risposta, che sia un testo o un'immagine, deve essere trovata sulla cartella (se le domande sono più dei numeri sulla cartella, può darsi che la risposta \*non\* sia su una cartella).
 
 **Music Bingo**
 
@@ -205,19 +205,19 @@ La gestione di più dichiarazioni si presenta così:
 
 ![](../../assets/images/image129.webp){ loading=lazy }
 
-Quando un giocatore si disconnette dal quiz o perde la connessione alla sessione, la cartella del Bingo e le celle segnate non vanno perse. Quando rientra nella partita, la cartella verrà presentata com'era al momento della disconnessione. Inoltre, se il riproduttore dei quiz dovesse bloccarsi, è possibile riavviare il quiz, ripristinare l'istantanea salvata e proseguire il round di Bingo.
+Quando un giocatore si disconnette dal quiz o perde la connessione alla sessione, la cartella del Bingo e le celle segnate non vanno perse. Quando rientra nella partita, la cartella verrà presentata com'era al momento della disconnessione. Inoltre, se il riproduttore dei quiz dovesse bloccarsi, puoi riavviare il quiz, ripristinare l'istantanea salvata e proseguire il round di Bingo.
 
 ### Vista in tempo reale delle cartelle
 
 In QuizXpress Director, nella scheda ‘Giocatori / Squadre’, è presente un'opzione per visualizzare la cartella del Bingo attuale del giocatore selezionato. La cartella mostra anche quali celle sono già state giocate, contrassegnate in verde.
 
-Per mostrare la cartella di un giocatore, selezionare il giocatore e premere il pulsante ‘Mostra Cartella Bingo’. In caso di contestazione, è quindi sempre possibile ricontrollare.
+Per mostrare la cartella di un giocatore, seleziona il giocatore e premi il pulsante ‘Mostra Cartella Bingo’. Così, in caso di contestazione, puoi sempre ricontrollare.
 
 ![](../../assets/images/image130.webp){ loading=lazy }
 
 ### Modificare gli schemi di Bingo durante una sessione di Bingo
 
-In QuizXpress Director è ora possibile modificare gli schemi di un round di Bingo, insieme ad alcune altre impostazioni del Bingo, durante un quiz (prima dell'avvio del round). A tale scopo, fare doppio clic sulla diapositiva Bingo nella scheda ‘Domande’ per aprire le impostazioni di un round Bingo.
+In QuizXpress Director puoi modificare gli schemi di un round di Bingo, insieme ad alcune altre impostazioni del Bingo, durante un quiz (prima dell'avvio del round). Per farlo, fai doppio clic sulla diapositiva Bingo nella scheda ‘Domande’ per aprire le impostazioni di un round Bingo.
 
 ![](../../assets/images/image131.webp){ width="605" loading=lazy }
 

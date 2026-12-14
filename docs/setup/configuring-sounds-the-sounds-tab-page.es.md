@@ -6,9 +6,9 @@ Al seleccionar la categoría ‘buzzer sounds’, puede asignar en la lista un s
 
 Al seleccionar la categoría ‘Respuesta correcta’, la lista del lado derecho se rellena con sonidos que se reproducen de forma aleatoria durante el quiz cuando un equipo da una respuesta correcta. Puede incluir o excluir un sonido marcando o desmarcando la casilla que aparece junto a él. Lo mismo se aplica a los sonidos de ‘Respuesta incorrecta’.
 
-‘Reproducir’ reproduce el sonido seleccionado, ‘Añadir...’ añade a la categoría un archivo de sonido propio y ‘Reset...’ devuelve la categoría a los sonidos instalados con QuizXpress.
+‘Reproducir’ reproduce el sonido seleccionado, ‘Añadir...’ añade a la categoría un archivo de sonido propio y ‘Restablecer...’ devuelve la categoría a los sonidos instalados con QuizXpress.
 
-En la categoría ‘Buzzer’ también puedes marcar ‘Deshabilitar los sonidos de los pulsadores’: el ordenador no reproduce entonces ningún sonido cuando un equipo pulsa. Con los pulsadores QuizXpress seleccionados en la pestaña Buzzers, ‘Desactivar el sonido en los pulsadores (hardware)’ silencia el sonido que emiten los propios pulsadores.
+En la categoría ‘Pulsador’ también puedes marcar ‘Deshabilitar los sonidos de los pulsadores’: el ordenador no reproduce entonces ningún sonido cuando un equipo pulsa. Con los pulsadores QuizXpress seleccionados en la pestaña Buzzers, ‘Desactivar el sonido en los pulsadores (hardware)’ silencia el sonido que emiten los propios pulsadores.
 
 Al instalar QuizXpress se instala un conjunto de sonidos predeterminados entre los que puede elegir.
 

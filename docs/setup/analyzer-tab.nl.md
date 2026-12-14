@@ -8,6 +8,6 @@ Tijdens en aan het einde van elke quiz slaat QuizXpress Live de resultaten (spel
 
 **Bestandsprefix** – tekst die voor de naam van elk resultatenbestand wordt gezet. De naam bestaat uit de prefix, de naam van de quiz en de datum en tijd, dus met een prefix zoals ‘Pubquiz-’ of de naam van een locatie zijn de bestanden gemakkelijk uit elkaar te houden.
 
-**Analyzer metadata** – drie vrije velden, ‘Veld 1’ tot en met ‘Veld 3’, die in elk resultatenbestand worden opgeslagen. Gebruik ze voor informatie die niet uit de scores blijkt, bijvoorbeeld het evenement, de locatie of de klant.
+**Analyzer-metadata** – drie vrije velden, ‘Veld 1’ tot en met ‘Veld 3’, die in elk resultatenbestand worden opgeslagen. Gebruik ze voor informatie die niet uit de scores blijkt, bijvoorbeeld het evenement, de locatie of de klant.
 
 **Voeg geolocatie toe (waar de quiz werd gespeeld)** – slaat de locatie van de computer op in het resultatenbestand. Hiervoor zijn de Windows-locatieservices nodig: wanneer die zijn uitgeschakeld, meldt Quiz Setup dat zodra u de optie aanvinkt.

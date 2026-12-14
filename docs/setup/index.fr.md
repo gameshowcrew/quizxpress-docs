@@ -8,7 +8,7 @@ Quiz Setup permet de gérer plusieurs fichiers de paramètres. Dans la liste à 
 
 ![Quiz Setup avec l'onglet Buzzers ouvert](../assets/images/setup-buzzers-keypads-tab.webp){ width="605" loading=lazy }
 
-En cliquant sur ‘Reset’, le système revient à la configuration par défaut. Notez que vous devrez toujours sélectionner un système de buzzers avant de pouvoir utiliser une fonctionnalité.
+En cliquant sur ‘Réinitialiser’, le système revient à la configuration par défaut. Notez que vous devrez toujours sélectionner un système de buzzers avant de pouvoir utiliser une fonctionnalité.
 
 En cliquant sur le bouton Save, le fichier de paramètres actuel est enregistré sur le disque.
 

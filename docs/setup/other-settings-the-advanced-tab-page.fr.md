@@ -76,7 +76,7 @@ Lorsque vous cochez cette option, les joueurs peuvent modifier leur réponse tan
 
 Par défaut, le système affiche les points gagnés ou perdus pour les questions de type doigt le plus rapide. Pour créer plus de suspense, vous pouvez activer cette option afin que les points d'un joueur ne soient connus qu'à l'affichage du classement.
 
-## Utilisez le? bouton de la télécommande présentateur pour passer avec Microsoft PowerPoint
+## Utiliser le bouton ? de la télécommande pour basculer avec Microsoft PowerPoint
 
 Pour les utilisateurs qui souhaitent mélanger QuizXpress et des présentations PowerPoint, cette fonction permet de basculer entre l'écran PowerPoint et QuizXpress à l'aide du bouton ‘?’ de la télécommande de présentation.
 

@@ -12,4 +12,4 @@ También puede utilizar Buzzer Test para comprobar el nivel de batería de los p
 
 En el formulario de opciones también puedes probar los pulsadores tal como los usa una pregunta: ‘Bloqueo, botón grande’ funciona como una pregunta de fastest finger respondida con el botón grande (el primer pulsador bloquea a los demás), ‘Bloqueo con los botones ABCD’ como una pregunta de fastest finger respondida con los botones de opción múltiple, y ‘Todos responden con los botones ABCD’ como una pregunta de votación, en la que todos los pulsadores pueden responder.
 
-Para comprobar las pilas, pulsa el botón **Check battery level** en el formulario de opciones y, a continuación, enciende cada pulsador presionando el botón grande en forma de cúpula. El nivel de batería se mostrará en la cuadrícula de pulsadores.
+Para comprobar las pilas, pulsa el botón **Comprobar el nivel de batería** en el formulario de opciones y, a continuación, enciende cada pulsador presionando el botón grande en forma de cúpula. El nivel de batería se mostrará en la cuadrícula de pulsadores.

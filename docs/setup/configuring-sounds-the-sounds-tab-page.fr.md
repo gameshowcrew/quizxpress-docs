@@ -8,7 +8,7 @@ Lorsque vous sélectionnez la catégorie « Bonne réponse », la liste de droit
 
 « Jouer » joue le son sélectionné, « Ajouter... » ajoute à la catégorie un fichier son de votre choix, et « Réinitialiser... » rétablit dans la catégorie les sons installés avec QuizXpress.
 
-Dans la catégorie « Buzzer », vous pouvez aussi cocher « Désactive les Sons des Buzzers » : l'ordinateur ne joue alors aucun son lorsqu'une équipe buzze. Lorsque les buzzers QuizXpress sont sélectionnés dans l'onglet Buzzers, « Désactiver le son sur les buzzers (matériel) » coupe le son émis par les buzzers eux-mêmes.
+Dans la catégorie « Buzzer », vous pouvez aussi cocher « Désactiver les sons des buzzers » : l'ordinateur ne joue alors aucun son lorsqu'une équipe buzze. Lorsque les buzzers QuizXpress sont sélectionnés dans l'onglet Buzzers, « Désactiver le son sur les buzzers (matériel) » coupe le son émis par les buzzers eux-mêmes.
 
 Lors de l'installation de QuizXpress, un ensemble de sons par défaut est installé pour que vous puissiez faire votre choix.
 
@@ -28,7 +28,7 @@ Les sons/musiques suivants peuvent être définis :
 
 > ![La partie inférieure de l'onglet Son](../assets/images/setup-sounds-tab-lower.webp){ width="605" loading=lazy }
 
-- *Son pour fin le compte à rebours* – le son joué à la fin du compte à rebours.
+- *Son de fin du compte à rebours (temps écoulé)* – le son joué à la fin du compte à rebours.
 
 - *Dossier racine pour jingles* – désigne un dossier contenant des extraits sonores que les joueurs peuvent sélectionner après s'être connectés au quiz, de sorte que chaque joueur ait son propre « jingle ». Les jingles sont utilisés pour :
 

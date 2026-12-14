@@ -12,7 +12,7 @@ Vink ‘Gebruik aangepaste einde vraag acties’ aan, zet acties aan of uit in d
 
 Deze actie markeert het juiste antwoord op de dia en toont een indicator, meestal een vinkje. Dit kan verschillen per stijl van uw dia. U kunt deze actie overslaan als u het juiste antwoord op een andere manier wilt tonen (bijvoorbeeld met een vorm of een tekstelement op de dia).
 
-**Toon winnaar bonus punten**
+**Toon bonuspunten**
 
 Toont het bonuspuntenscherm voor de spelers die bij deze vraag bonuspunten hebben verdiend. Wordt overgeslagen wanneer niemand bonuspunten heeft verdiend.
 
@@ -22,7 +22,7 @@ Toont de antwoordgrafiek in de infobalk bovenaan.
 
 ![](../assets/images/image346.webp){ width="457" loading=lazy }
 
-**Toon tussen scores**
+**Toon tussenscores**
 
 Opent de ranglijst (overzicht van de top 20, normaal geopend met de toets ‘S’)
 

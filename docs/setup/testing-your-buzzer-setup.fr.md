@@ -12,4 +12,4 @@ Vous pouvez également utiliser Buzzer Test pour vérifier le niveau de batterie
 
 Dans le formulaire d'options, vous pouvez aussi tester les buzzers de la manière dont une question les utilise : ‘Verrouillage, gros bouton’ fonctionne comme une question fastest finger à laquelle on répond avec le gros bouton (le premier buzzer bloque les autres), ‘Verrouillage avec boutons ABCD’ comme une question fastest finger à laquelle on répond avec les boutons à choix multiples, et ‘Tout le monde répond avec les boutons ABCD’ comme une question de vote, où chaque buzzer peut répondre.
 
-Pour vérifier les piles, appuyez sur le bouton **Check battery level** dans le formulaire d'options, puis allumez chaque buzzer en appuyant sur le gros bouton en dôme. Le niveau de batterie s'affichera dans la grille des buzzers.
+Pour vérifier les piles, appuyez sur le bouton **Vérifier le niveau de batterie** dans le formulaire d'options, puis allumez chaque buzzer en appuyant sur le gros bouton en dôme. Le niveau de batterie s'affichera dans la grille des buzzers.

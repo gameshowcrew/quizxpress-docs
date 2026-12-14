@@ -6,7 +6,7 @@ En esta pestaña puede definir las acciones que se ejecutan (y en qué orden) cu
 
 Normalmente, si no se modifican las acciones, se ejecuta una secuencia estándar de acciones, como resaltar la respuesta correcta y mostrar estadísticas en el panel de información, etc. Cuando se anulan las acciones estándar, las acciones configuradas se ejecutan una por una en el orden establecido cada vez que se pulsa el botón OK del mando a distancia del presentador del quiz, se pulsa la barra espaciadora en Live o se hace clic en el botón ‘Next’ en Director.
 
-Marca ‘Anular las acciones de fin de pregunta’, activa o desactiva acciones en la columna ‘On/Off’ y cambia su orden con los botones de flecha. Estas son las acciones disponibles:
+Marca ‘Anular las acciones de fin de pregunta’, activa o desactiva acciones en la columna ‘Activa’ y cambia su orden con los botones de flecha. Estas son las acciones disponibles:
 
 **Mostrar la respuesta correcta**
 

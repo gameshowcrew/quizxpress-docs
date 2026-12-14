@@ -8,7 +8,7 @@ Quiz Setup permite gestionar varios archivos de configuración. En la vista de l
 
 ![Quiz Setup con la pestaña Buzzers abierta](../assets/images/setup-buzzers-keypads-tab.webp){ width="605" loading=lazy }
 
-Al hacer clic en ‘Reset’, el sistema vuelve a la configuración predeterminada. Tenga en cuenta que siempre tendrá que seleccionar un sistema de pulsadores antes de poder utilizar cualquier funcionalidad.
+Al hacer clic en ‘Restablecer’, el sistema vuelve a la configuración predeterminada. Tenga en cuenta que siempre tendrá que seleccionar un sistema de pulsadores antes de poder utilizar cualquier funcionalidad.
 
 Al hacer clic en el botón Save, el archivo de configuración actual se guarda en el disco.
 

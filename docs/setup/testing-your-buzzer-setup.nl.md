@@ -12,4 +12,4 @@ U kunt Buzzer Test ook gebruiken om het batterijniveau van de buzzers te control
 
 In het optiesvenster kunt u de buzzers ook testen zoals een vraag ze gebruikt: ‘Lockout met buzzer knop’ werkt als een vraag met de snelste vinger die met de grote knop wordt beantwoord (de eerste buzzer blokkeert de andere), ‘Lockout met ABCD-knoppen’ als een vraag met de snelste vinger die met de meerkeuzeknoppen wordt beantwoord, en ‘Iedereen antwoordt met ABCD-knoppen’ als een stemvraag, waarbij elke buzzer kan antwoorden.
 
-Om de batterijen te controleren, drukt u in het optiesvenster op de knop **Check battery level** en schakelt u vervolgens elke buzzer in door op de grote bolle knop te drukken. Het batterijniveau wordt getoond in het buzzerraster.
+Om de batterijen te controleren, drukt u in het optiesvenster op de knop **Batterijniveau controleren** en schakelt u vervolgens elke buzzer in door op de grote bolle knop te drukken. Het batterijniveau wordt getoond in het buzzerraster.

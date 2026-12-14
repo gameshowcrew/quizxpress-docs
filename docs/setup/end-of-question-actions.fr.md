@@ -12,7 +12,7 @@ Cochez ‘Outrepasser les actions de fin de question’, activez ou désactivez 
 
 Cette action met en évidence la bonne réponse sur la diapositive et affiche un indicateur — généralement une coche, bien que cela puisse varier selon le style de votre diapositive. Vous pouvez ignorer cette action si vous souhaitez afficher la bonne réponse d'une autre manière (par exemple, avec une forme ou un élément de texte sur la diapositive).
 
-**Révéler le gagnant des points bonus**
+**Révéler les points bonus**
 
 Affiche l'écran des points bonus pour les joueurs qui ont gagné des points bonus sur cette question. Cette action est ignorée lorsque personne n'en a gagné.
 
@@ -26,7 +26,7 @@ Affiche le graphique des réponses dans la barre d'informations supérieure.
 
 Ouvre le classement (aperçu du top 20, normalement ouvert avec la touche ‘S’)
 
-**Montrer la grille de réponse**
+**Montrer le graphique des réponses**
 
 Affiche l'écran du graphique à barres des réponses.
 

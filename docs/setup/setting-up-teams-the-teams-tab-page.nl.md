@@ -77,7 +77,7 @@ De opties voor stemvragen zijn:
 
 #### Groepsantwoorden realtime tonen tijdens de quiz
 
-Wanneer u de instelling ‘Groepsantwoorden realtime tonen’ inschakelt, worden de antwoorden van elke groep tijdens de quizshow realtime op het scherm getoond.
+Wanneer u de instelling ‘Toon live groeps antwoordstatistieken’ inschakelt, worden de antwoorden van elke groep tijdens de quizshow realtime op het scherm getoond.
 
 ![](../assets/images/image333.webp){ width="442" loading=lazy }
 

@@ -31,7 +31,7 @@ Choisissez l'un des deux tableaux des scores finaux :
 
 **Vitesse de défilement automatique** – la vitesse de défilement de la liste (‘Lent’, ‘Normal’ ou ‘Rapide’).
 
-**Après la révélation de la première place, appuyez sur la barre d'espace pour faire défiler jusqu'à** – une fois le vainqueur révélé, l'appui suivant sur Suivant fait défiler la liste vers le bas pour montrer le reste du classement : jusqu'à la ‘Dernière place’, ou jusqu'à la place que vous saisissez à ‘Position’.
+**Après la révélation de la première place, appuyez sur Suivant pour faire défiler jusqu'à** – une fois le vainqueur révélé, l'appui suivant sur Suivant fait défiler la liste vers le bas pour montrer le reste du classement : jusqu'à la ‘Dernière place’, ou jusqu'à la place que vous saisissez à ‘Position’.
 
 **Afficher le top 3 en plein écran à la fin** – le top 3 est révélé sur un podium en plein écran plutôt que dans la liste.
 

@@ -14,7 +14,7 @@ L'onglet Teams utilisé lorsque des buzzers Sony sont sélectionnés se trouve c
 
 - Prise d'une photo d'équipe : ‘Webcam’ ouvre une fenêtre webcam ; cliquez sur ‘Prendre une photo’ puis sur ‘OK’ pour enregistrer la photo dans le dossier d'avatars, afin de pouvoir la choisir comme avatar de l'équipe.
 
-- ‘Réinitialiser le déroulement’ décoche la case ‘Déroulements’ de chaque équipe.
+- ‘Réinitialiser Participe’ décoche la case ‘Participe’ de chaque équipe.
 
 En haut de la page, vous voyez combien de jeux de buzzers sont nécessaires compte tenu du nombre d'équipes participantes dans la liste.
 

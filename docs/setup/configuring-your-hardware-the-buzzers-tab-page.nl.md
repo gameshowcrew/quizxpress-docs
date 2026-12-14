@@ -98,7 +98,7 @@ QuizXpress werkt met Reply® Mini Model CRS5000 en draadloze Reply Worldwide-key
 
 Elke Reply Systems-buzzer heeft een vooraf geprogrammeerde unieke id (in tegenstelling tot Sony-buzzers). Wanneer u Reply Systems-buzzers gebruikt, voegt u de id’s van de buzzers die voor de quiz worden gebruikt toe aan het invoerveld ‘Keypads:’. Als u bijvoorbeeld keypads 1 tot 10 gebruikt, voert u het bereik ‘1-10’ in. Als u keypads 1, 2, 4 en 6 gebruikt, voert u de tekst ‘1,2,4,6’ in. Stel ook het kanaal van het basisstation in door het juiste kanaal te kiezen in de vervolgkeuzelijst ‘Kanaal’.
 
-Als er in de zaal een wifinetwerk actief is, gebruikt u ‘Wifi Avoidance’ om het Reply-systeem weg te houden van de wifikanalen die in gebruik zijn: kies het wifikanaal of de wifikanalen (1, 6, 11 of een combinatie) die het netwerk gebruikt, of ‘Geen’.
+Als er in de zaal een wifinetwerk actief is, gebruikt u ‘Wifi-vermijding’ om het Reply-systeem weg te houden van de wifikanalen die in gebruik zijn: kies het wifikanaal of de wifikanalen (1, 6, 11 of een combinatie) die het netwerk gebruikt, of ‘Geen’.
 
 ![De CRS940-instellingen voor Fleetwood Reply-buzzers](../assets/images/setup-buzzers-reply-settings.webp){ width="450" loading=lazy }
 

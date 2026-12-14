@@ -4,15 +4,15 @@ QuizXpress è progettato per funzionare con diversi tipi di dispositivi di input
 
 È inoltre possibile utilizzare dispositivi mobili con QuizXpress. I dispositivi mobili possono essere usati come estensione del sistema di buzzer o pulsantiere esistente. Per maggiori informazioni sul supporto delle pulsantiere mobili, consultare [Configurare il supporto delle pulsantiere mobili](setting-up-mobile-keypad-support.md).
 
-Al primo avvio di Quiz Setup dopo l'installazione di QuizXpress, come sistema di buzzer è selezionato «None». Prima di eseguire un quiz in QuizXpress Live, è necessario scegliere un sistema di buzzer in Quiz Setup. Ciò è indicato anche dal suggerimento mostrato al primo avvio di Quiz Setup, come illustrato di seguito.
+Al primo avvio di Quiz Setup dopo l'installazione di QuizXpress, come sistema di buzzer è selezionato «Nessuno». Prima di eseguire un quiz in QuizXpress Live, è necessario scegliere un sistema di buzzer in Quiz Setup. Quiz Setup te lo ricorda al primo avvio, come illustrato di seguito.
 
 ![](../assets/images/image308.webp){ width="460" loading=lazy }
 
-Il suggerimento indica inoltre che i «Quizmaster hints» vengono mostrati per impostazione predefinita quando si esegue un quiz show in QuizXpress Live. Si tratta di una funzione di apprendimento che va disattivata quando si esegue uno show in produzione.
+Mentre impari a usare QuizXpress, durante un quiz può essere mostrato il menu del Quizmaster (l'elenco dei comandi disponibili). Si imposta con ‘Mostra i suggerimenti per il Quizmaster dopo 5 secondi’ nella [scheda Avanzate](other-settings-the-advanced-tab-page.md#mostra-i-suggerimenti-per-il-quizmaster-dopo-5-secondi).
 
 !!! note
 
-    dopo aver selezionato la configurazione hardware, è possibile fare clic sul pulsante «Test» per verificare la connettività dei dispositivi collegati. Se la connessione riesce, viene mostrato un segno di spunta verde per ogni dispositivo connesso correttamente.*
+    Dopo aver selezionato la configurazione hardware, è possibile fare clic sul pulsante «Test» per verificare la connettività dei dispositivi collegati. Se la connessione riesce, viene mostrato un segno di spunta verde per ogni dispositivo connesso correttamente.
 
 ## Sistemi di buzzer a scelta multipla
 
@@ -34,7 +34,7 @@ Per maggiori informazioni sull'installazione del sistema di pulsantiere QuizXpre
 
 !!! note
 
-    durante il quiz non è necessario utilizzare tutte le pulsantiere indicate in Quiz Setup. Prima di avviare il quiz viene mostrata una schermata di registrazione delle pulsantiere. I giocatori partecipanti si fanno riconoscere premendo un tasto sulla propria pulsantiera durante questa schermata di registrazione.*
+    Durante il quiz non è necessario utilizzare tutte le pulsantiere indicate in Quiz Setup. Prima di avviare il quiz viene mostrata una schermata di registrazione delle pulsantiere. I giocatori partecipanti si fanno riconoscere premendo un tasto sulla propria pulsantiera durante questa schermata di registrazione.
 
 ### Pulsantiere QuizXpress Plus { #keypad-quizxpress-plus }
 
@@ -47,6 +47,8 @@ Il sistema di pulsantiere QuizXpress Plus è simile alle pulsantiere QuizXpress 
 ![](../assets/images/image310.webp){ width="154" loading=lazy }
 
 Con i Buzzer QuizXpress Dome si ottiene la combinazione di un grande pulsante da battere e 4 pulsanti a scelta multipla. Il pulsante ha una luce che lampeggia quando il buzzer è il primo a essere premuto. I buzzer sono wireless e hanno una portata di 60 metri. Sono alimentati da 2 batterie Duracell D.
+
+Anche i buzzer emettono un suono proprio. Se vuoi sentire solo i suoni del computer, spunta ‘Disattiva il suono sui buzzer (hardware)’ nella [scheda Audio](configuring-sounds-the-sounds-tab-page.md).
 
 ### Buzzer QuizXpress Galaxy { #buzzer-quizxpress-galaxy-rgb }
 
@@ -94,13 +96,17 @@ Fleetwood Reply Systems offre una varietà di strumenti portatili e interattivi 
 
 QuizXpress funziona con le pulsantiere wireless Reply® Mini Model CRS5000 e Reply Worldwide, insieme a una base CRS940/CRS941. La base è collegata al PC tramite un cavo USB. È possibile giocare a QuizXpress con un massimo di 250 pulsantiere contemporaneamente.
 
-Ogni buzzer Reply Systems ha un id univoco preprogrammato (a differenza dei buzzer Sony). Quando si usano i buzzer Reply System, aggiungere gli id dei buzzer utilizzati per il quiz nel campo «Keypads:». Ad esempio, se si usano le pulsantiere da 1 a 10, inserire l'intervallo «1-10». Se si usano le pulsantiere 1, 2, 4 e 6, inserire il testo «1,2,4,6». Impostare inoltre il canale della base selezionando il canale corretto dall'elenco a discesa «Channel».
+Ogni buzzer Reply Systems ha un id univoco preprogrammato (a differenza dei buzzer Sony). Quando si usano i buzzer Reply System, aggiungere gli id dei buzzer utilizzati per il quiz nel campo «Keypads:». Ad esempio, se si usano le pulsantiere da 1 a 10, inserire l'intervallo «1-10». Se si usano le pulsantiere 1, 2, 4 e 6, inserire il testo «1,2,4,6». Impostare inoltre il canale della base selezionando il canale corretto dall'elenco a discesa «Canale:».
+
+Se nella sala è attiva una rete Wi-Fi, usa ‘Evita Wifi:’ per tenere il sistema Reply lontano dai canali Wi-Fi in uso: scegli il canale o i canali Wi-Fi (1, 6, 11 o una combinazione) usati dalla rete, oppure ‘Nessuno’.
+
+![Le impostazioni CRS940 per i buzzer Fleetwood Reply](../assets/images/setup-buzzers-reply-settings.webp){ width="450" loading=lazy }
 
 Per maggiori informazioni sull'installazione del sistema Reply, fare riferimento a [Buzzer Fleetwood Reply](../hardware-installation/fleetwood-reply-buzzers.md).
 
 !!! note
 
-    durante il quiz non è necessario utilizzare tutti i buzzer indicati in Quiz Setup. Prima di avviare il quiz viene mostrata una schermata di registrazione dei buzzer. I giocatori partecipanti si fanno riconoscere premendo un tasto sul proprio buzzer durante questa schermata di registrazione.*
+    Durante il quiz non è necessario utilizzare tutti i buzzer indicati in Quiz Setup. Prima di avviare il quiz viene mostrata una schermata di registrazione dei buzzer. I giocatori partecipanti si fanno riconoscere premendo un tasto sul proprio buzzer durante questa schermata di registrazione.
 
 ### Pulsantiere virtuali { #keypad-virtuali }
 
@@ -110,7 +116,7 @@ QuizXpress include una pulsantiera virtuale software che può essere eseguito su
 
 !!! note
 
-    quando si avvia Live con pulsantiere virtuali configurate, Windows può chiedere conferma per aprire una porta sul firewall locale.*
+    Quando si avvia Live con pulsantiere virtuali configurate, Windows può chiedere conferma per aprire una porta sul firewall locale.
 
 Con la pulsantiera virtuale è molto semplice testare il proprio quiz, anche senza alcun hardware reale.
 

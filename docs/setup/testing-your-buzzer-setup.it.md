@@ -10,4 +10,6 @@ Per uscire dall'applicazione Buzzer Test, premere il tasto *Escape* oppure utili
 
 ![](../assets/images/image348.webp){ width="315" loading=lazy }
 
-Nel modulo delle opzioni, premere il pulsante 'Controlla Livello Batteria', quindi accendere ogni buzzer premendo il grande pulsante a cupola. Il livello della batteria verrà mostrato nella griglia dei buzzer.
+Nel modulo delle opzioni puoi anche provare i buzzer come li usa una domanda: ‘Più Veloce con tasto Buzzer’ funziona come una domanda Dito più Veloce a cui si risponde con il pulsante grande (il primo buzzer esclude gli altri), ‘Più Veloce con tasti ABCD’ come una domanda Dito più Veloce a cui si risponde con i pulsanti a scelta multipla, e ‘Tutti Possono Rispondere con i tasti ABCD’ come una domanda di votazione, in cui ogni buzzer può rispondere.
+
+Per controllare le batterie, premi il pulsante ‘Controlla Livello Batteria’ nel modulo delle opzioni, quindi accendi ogni buzzer premendo il grande pulsante a cupola. Il livello della batteria verrà mostrato nella griglia dei buzzer.

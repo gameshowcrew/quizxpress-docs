@@ -22,15 +22,17 @@ Sono disponibili diverse opzioni:
 
 - **Enable waiting room** – quando è attiva, tutti i giocatori mobili vengono impostati immediatamente su ‘disabled’ dopo la registrazione e non possono partecipare al quiz, anche se il loro dispositivo mostra le domande. Il Quizmaster deve prima abilitare ogni giocatore in Director. Utilizzarla, ad esempio, quando i giocatori devono pagare una quota d'ingresso prima di poter partecipare.
 
-- **Abilita Moderazione Nomi Squadre – quando è abilitata, il server buzzerpad analizza i nomi dei giocatori alla ricerca di parolacce da un elenco predefinito (attualmente solo in olandese, inglese e francese) e le sostituisce con ‘#####’**
+- **Abilita Moderazione Nomi Squadre** – quando è abilitata, il server buzzerpad analizza i nomi dei giocatori alla ricerca di parolacce da un elenco predefinito (attualmente solo in olandese, inglese e francese) e le sostituisce con ‘#####’.
 
-- **Consenti Immagini Profilo – consente ai giocatori di caricare le proprie immagini del profilo nel quiz in modo che compaiano nelle classifiche e in altri elementi visivi. Raccolta dati con i campi personalizzati**
+- **Consenti Immagini Profilo** – i giocatori possono aggiungere un'immagine del profilo quando entrano nel quiz. Quiz Show la mostra nelle classifiche, nel pannello del Dito più Veloce e nella schermata dei punti bonus.
+
+## Raccolta dati con i campi personalizzati
 
 Il sistema supporta la raccolta di dati dai singoli utenti in una schermata che compare dopo la connessione al quiz. I campi da raccogliere possono essere configurati qui in Quiz Setup e i dati acquisiti saranno disponibili dopo il quiz nel file di output di Analyzer.
 
 ![](../assets/images/image325.webp){ width="449" loading=lazy }
 
-Per aggiungere un campo, fare clic su Add e inserire i dettagli nel popup del campo personalizzato:
+Fai clic su ‘Modifica i campi di raccolta dati’ per aprire l'elenco dei campi. Per aggiungere un campo, fai clic su ‘Aggiungi’ e inserisci i dettagli nel popup del campo personalizzato. Con ‘Modifica’, ‘Rimuovi’, ‘Su’ e ‘Giù’ modifichi l'elenco.
 
 ![](../assets/images/image326.webp){ width="296" loading=lazy }
 
@@ -38,11 +40,17 @@ Quando l'utente si connette, gli viene presentata una schermata di inserimento d
 
 ![](../assets/images/image327.webp){ width="211" loading=lazy }
 
-Quando si utilizza la modalità *Server Remoto*, è possibile selezionare il server usato per ospitare la sessione del quiz facendo clic sul pulsante *Configura Proxy / Server*. Il server predefinito è [www.buzzerpad.com](http://www.buzzerpad.com). Questo server si trova negli Stati Uniti centro-meridionali. Se ci si trova in Europa, può essere preferibile passare a [www.buzzerpad.eu](http://www.buzzerpad.eu) per una latenza inferiore.
+## Server e test della connettività
+
+Quando si utilizza la modalità ‘Server Remoto’, è possibile selezionare il server usato per ospitare la sessione del quiz facendo clic sul pulsante ‘Configura Proxy / Server’. Il server predefinito è [www.buzzerpad.com](http://www.buzzerpad.com). Questo server si trova negli Stati Uniti centro-meridionali. Se ci si trova in Europa, può essere preferibile passare a [www.buzzerpad.eu](http://www.buzzerpad.eu) per una latenza inferiore.
+
+Nella stessa finestra puoi spuntare ‘Connessione via Server Proxy’ se la tua rete raggiunge Internet solo attraverso un proxy, e inserirne l'URL, il nome utente e la password.
+
+Fai clic su ‘Test Connettività’ per verificare la connessione con il server prima dell'inizio del quiz. Il test mostra il server, lo stato della connessione, la latenza e l'ultimo errore, se c'è. Un grafico scorrevole mostra i tempi di ping dell'ultimo minuto; il periodo in cui la connessione era assente è segnato in rosso. Lascia aperto il test per un po' per vedere se la connessione è stabile.
 
 ## Sezione Mobile keypad
 
-Qui si configura l'intervallo di pulsantiere che possono connettersi al quiz. Per impostazione predefinita, quando si abilita il supporto per le pulsantiere mobili, il campo ‘Nr. Dispositivi Mobili’ viene compilato con gli ID da 1 fino al numero massimo di giocatori consentito dalla licenza.
+Qui si configura l'intervallo di pulsantiere che possono connettersi al quiz. Puoi cambiare l'intervallo anche durante il quiz, nella scheda Mobile di [QuizXpress Director](../live/quizxpress-director/the-mobile-tab.md). Per impostazione predefinita, quando si abilita il supporto per le pulsantiere mobili, il campo ‘Nr. Dispositivi Mobili’ viene compilato con gli ID da 1 fino al numero massimo di giocatori consentito dalla licenza.
 
 Se si dispone già di un kit di buzzer o pulsantiere, è possibile estenderlo con giocatori che giocano su pulsantiere mobili. In questo caso, quando si abilita il supporto per le pulsantiere mobili, compare un campo ‘Nr. Dispositivi Mobili’ che parte dal più alto ID di pulsantiera o buzzer definito nella scheda Buzzers. Il numero massimo in questo caso è quello consentito dalla licenza.
 
@@ -56,17 +64,15 @@ Facendo clic sul pulsante ‘Gruppi’ compare un modulo in cui è possibile con
 
 ![](../assets/images/image328.webp){ width="298" loading=lazy }
 
-Nella sezione inferiore si definisce il comportamento per le domande di tipo Dito più Veloce e per quelle di votazione.
+Aggiungi e rimuovi i gruppi con ‘Aggiungi Gruppo’ e ‘Rimuovi Gruppo’, oppure fai clic su ‘Importa Gruppi’ per leggere i nomi dei gruppi da un file Excel (prima colonna del primo foglio) o da un file di testo (un nome per riga). Nella sezione inferiore si definisce il comportamento per le domande di tipo Dito più Veloce e per quelle di votazione (le opzioni sono descritte in [Raggruppare le pulsantiere](setting-up-teams-the-teams-tab-page.md#raggruppare-i-keypad)). Con ‘Permetti ai giocatori di cambiare gruppo’ spuntato, un giocatore che rientra dopo l'inizio del quiz può scegliere un altro gruppo; togli la spunta per tenere i giocatori nel gruppo scelto prima della prima domanda. ‘Mostra la risposta del Gruppo in tempo reale’ mostra sullo schermo le risposte di ogni gruppo mentre l'orologio scorre.
 
 ### Personalizzare il marchio dell'app mobile
 
-Quando si gioca con l'app QuizXpress Smart Buzzer, è possibile impostare il proprio marchio con il Branding Designer, modificando i colori, il logo e l'immagine di benvenuto dell'app:
+Quando giochi con l'app QuizXpress Smart Buzzer, fai clic su ‘Personalizza’ per impostare il tuo marchio: i colori, l'immagine di benvenuto (mostrata mentre i giocatori aspettano la prima domanda), l'immagine di sfondo dietro le domande e il logo nel footer. ‘Esporta’ salva la personalizzazione in un file e ‘Importa’ la rilegge, ad esempio su un altro computer; ‘Ripristina’ torna alla personalizzazione di QuizXpress:
 
 ![](../assets/images/image329.webp){ width="549" loading=lazy }
 
-Giocare con gruppi predefiniti
-
-**Sezione Controller Mobile Quizmaster**
+## Sezione Controller Mobile Quizmaster
 
 In questa sezione viene presentato il codice QR utilizzato per collegare l'app di controllo remoto al computer.
 
@@ -80,9 +86,11 @@ Nell'app Mobile remote è possibile registrare più computer da controllare. Que
 
 Per collegare il telecomando Mobile presenter al computer, aprire l'app Virtual remote e fare clic sul pulsante ‘più’. Sul dispositivo mobile si apre uno scanner di codici QR. Scansionare il codice QR mostrato nella sezione Mobile remote e il nome inserito nel campo ‘Nome Postazione’ verrà aggiunto all'elenco dei computer nell'app Mobile remote.
 
+‘Nuovo Codice’ sostituisce il codice QR con uno nuovo. Fallo quando il codice è stato scansionato da qualcuno che non deve più controllare il tuo quiz: tutte le app di controllo remoto registrate con il vecchio codice devono scansionare quello nuovo.
+
 !!! warning
 
-    si noti che l'app dispone di un'impostazione del server che deve corrispondere al server selezionato in Quiz Setup. Inoltre, se si utilizza il Wi-Fi, è necessario impostare l'app su ‘Wi-Fi’.**
+    Si noti che l'app dispone di un'impostazione del server che deve corrispondere al server selezionato in Quiz Setup. Inoltre, se si utilizza il Wi-Fi, è necessario impostare l'app su ‘Wi-Fi’.
 
 ## Altre opzioni – Waiting room
 

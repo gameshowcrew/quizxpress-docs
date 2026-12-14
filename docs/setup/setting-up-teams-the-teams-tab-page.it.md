@@ -10,7 +10,11 @@ Di seguito è riportata la scheda Teams utilizzata quando sono selezionati i buz
 
 - Indicazione se una squadra partecipa o meno al quiz.
 
-- Assegnazione di avatar alle squadre. In fondo alla pagina delle impostazioni delle squadre è possibile indicare in quale cartella si trovano gli avatar utilizzati.
+- Assegnazione di avatar alle squadre. In fondo alla pagina delle impostazioni delle squadre, fai clic su ‘Seleziona Directory Avatar...’ per scegliere la cartella con le immagini degli avatar.
+
+- Foto della squadra: ‘Webcam’ apre la finestra della webcam; fai clic su ‘Scatta’ e poi su ‘OK’ per salvare la foto nella cartella degli avatar, così puoi sceglierla come avatar della squadra.
+
+- ‘Reset Giocatori’ toglie a tutte le squadre la spunta di partecipazione al gioco.
 
 In alto nella pagina è possibile vedere quanti set di buzzer sono necessari in base al numero di squadre partecipanti presenti nell'elenco.
 
@@ -28,7 +32,7 @@ Come spiegato sopra, per cambiare il numero di squadre è necessario modificare 
 
 !!! note
 
-    è possibile utilizzare gli avatar in combinazione con i buzzer Reply/QuizXpress. Per farlo, creare immagini (.jpg o .gif) nella cartella predefinita degli avatar (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) con i nomi delle squadre. Ad esempio, per Team A, creare un'immagine denominata ‘Team A.jpg’.
+    È possibile utilizzare gli avatar in combinazione con i buzzer Reply/QuizXpress. Per farlo, creare immagini (.jpg o .gif) nella cartella predefinita degli avatar (c:\program files\game show crew\QuizXpress\Data\IQ\Avatars) con i nomi delle squadre. Ad esempio, per Team A, creare un'immagine denominata ‘Team A.jpg’. I giocatori con pulsantiere mobili possono invece aggiungere una propria immagine del profilo (vedi [Configurare il supporto per le pulsantiere mobili](setting-up-mobile-keypad-support.md#modalita-server)).
 
 Come si può vedere nell'immagine seguente, sono disponibili vari altri comandi:
 

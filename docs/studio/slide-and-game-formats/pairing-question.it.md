@@ -51,6 +51,7 @@ Quando un'immagine ha più di un'area, la proprietà ‘Valutazione aree interat
 
 - **‘Corrispondenza parziale’** (predefinita): i giocatori ricevono punti per la parte delle aree che hanno trovato. Con quattro aree e 100 punti, trovarne due vale 50 punti. Un'area conta una sola volta, indipendentemente dal numero di indicatori che contiene.
 - **‘Corrispondenza esatta’**: i giocatori ricevono i punti solo se trovano tutte le aree, senza alcun indicatore altrove. Qualsiasi altro risultato non dà punti.
+- **‘Giuste meno sbagliate’**: i giocatori ricevono punti per le aree che hanno trovato, e ogni indicatore sbagliato annulla un'area trovata. Con quattro aree e 100 punti, tre aree trovate e un indicatore sbagliato valgono 50 punti. Tralasciare una risposta dubbia non costa nulla, tirare a indovinare sì. Un secondo indicatore nella stessa area conta come sbagliato.
 
 La procedura guidata del quiz offre la stessa scelta nella pagina hotspot, non appena vengono disegnate due o più aree.
 
@@ -58,4 +59,8 @@ La procedura guidata del quiz offre la stessa scelta nella pagina hotspot, non a
 
     Con ‘Corrispondenza parziale’, un giocatore che inserisce più indicatori di quante siano le aree ottiene un punteggio più basso (per evitare risposte tirate a caso con molti indicatori).
 
-Con una sola area, i giocatori inseriscono un solo indicatore e le due impostazioni lo valutano allo stesso modo.
+!!! tip
+
+    Per una domanda come “tocca tutti i 4 mammiferi” con dieci immagini, usare ‘Giuste meno sbagliate’. Con ‘Corrispondenza parziale’ un giocatore che contrassegna tutte e dieci le immagini ottiene comunque 40 dei 100 punti; con ‘Giuste meno sbagliate’ non ottiene nulla.
+
+Con una sola area, i giocatori inseriscono un solo indicatore e tutte le impostazioni lo valutano allo stesso modo.

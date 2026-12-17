@@ -51,6 +51,7 @@ When a picture has more than one hotspot, the ‘Hotspot evaluation’ property 
 
 - **‘Partial match’** (the default): players get points for the part of the hotspots they found. With four hotspots and 100 points, finding two of them gives 50 points. A hotspot counts only once, however many markers are placed in it.
 - **‘Exact match’**: players get the points only when they find every hotspot, without a marker anywhere else. Anything less gives no points.
+- **‘Right minus wrong’**: players get points for the hotspots they found, and every wrong marker takes one found hotspot away again. With four hotspots and 100 points, three found and one wrong marker gives 50 points. Leaving out a doubtful answer costs nothing, guessing does. A second marker in the same hotspot counts as wrong.
 
 The Quiz Wizard offers the same choice on its hotspot page, as soon as two or more hotspots are drawn.
 
@@ -58,4 +59,8 @@ The Quiz Wizard offers the same choice on its hotspot page, as soon as two or mo
 
     With ‘Partial match’, a player who places more markers than there are hotspots gets a lower score (to prevent wild guessing with a lot of markers).
 
-With a single hotspot, players place one marker and both settings judge it the same way.
+!!! tip
+
+    For a question such as “tap all 4 mammals” with ten pictures, use ‘Right minus wrong’. With ‘Partial match’ a player who marks all ten pictures still gets 40 of the 100 points; with ‘Right minus wrong’ that gives nothing.
+
+With a single hotspot, players place one marker and all settings judge it the same way.

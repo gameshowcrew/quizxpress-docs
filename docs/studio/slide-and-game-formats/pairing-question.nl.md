@@ -51,6 +51,7 @@ Wanneer een afbeelding meer dan één hotspot heeft, bepaalt de eigenschap ‘Ho
 
 - **‘Gedeeltelijke overeenkomst’** (de standaard): spelers krijgen punten voor het deel van de hotspots dat ze hebben gevonden. Bij vier hotspots en 100 punten levert het vinden van twee hotspots 50 punten op. Een hotspot telt maar één keer, hoeveel markeringen er ook in staan.
 - **‘Exacte overeenkomst’**: spelers krijgen de punten alleen wanneer ze alle hotspots vinden, zonder een markering ergens anders. Al het andere levert geen punten op.
+- **‘Goed min fout’**: spelers krijgen punten voor de hotspots die ze hebben gevonden, en elke foute markering heft één gevonden hotspot weer op. Bij vier hotspots en 100 punten leveren drie gevonden hotspots en één foute markering 50 punten op. Een twijfelgeval weglaten kost niets, gokken wel. Een tweede markering in dezelfde hotspot telt als fout.
 
 De Quiz Wizard biedt dezelfde keuze op de hotspotpagina, zodra er twee of meer hotspots zijn getekend.
 
@@ -58,4 +59,8 @@ De Quiz Wizard biedt dezelfde keuze op de hotspotpagina, zodra er twee of meer h
 
     Bij ‘Gedeeltelijke overeenkomst’ krijgt een speler die meer markeringen plaatst dan er hotspots zijn een lagere score (om wild gokken met veel markeringen te voorkomen).
 
-Bij één hotspot plaatsen spelers één markering en beoordelen beide instellingen die op dezelfde manier.
+!!! tip
+
+    Gebruik ‘Goed min fout’ voor een vraag als “tik op alle 4 zoogdieren” met tien afbeeldingen. Bij ‘Gedeeltelijke overeenkomst’ krijgt een speler die alle tien afbeeldingen markeert nog steeds 40 van de 100 punten; bij ‘Goed min fout’ levert dat niets op.
+
+Bij één hotspot plaatsen spelers één markering en beoordelen alle instellingen die op dezelfde manier.

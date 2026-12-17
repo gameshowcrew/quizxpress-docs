@@ -51,6 +51,7 @@ Cuando una imagen tiene más de una zona activa, la propiedad 'Evaluación de zo
 
 - **'Coincidencia parcial'** (el valor predeterminado): los jugadores reciben puntos por la parte de las zonas que han encontrado. Con cuatro zonas y 100 puntos, encontrar dos de ellas da 50 puntos. Una zona cuenta una sola vez, por muchos marcadores que contenga.
 - **'Coincidencia exacta'**: los jugadores reciben los puntos solo si encuentran todas las zonas, sin ningún marcador en otro lugar. Cualquier otro resultado no da puntos.
+- **'Aciertos menos errores'**: los jugadores reciben puntos por las zonas que han encontrado, y cada marcador erróneo anula una zona encontrada. Con cuatro zonas y 100 puntos, tres zonas encontradas y un marcador erróneo dan 50 puntos. Dejar fuera una respuesta dudosa no cuesta nada, adivinar sí. Un segundo marcador en la misma zona cuenta como erróneo.
 
 El asistente de quiz ofrece la misma opción en su página de zonas activas, en cuanto se dibujan dos o más zonas.
 
@@ -58,4 +59,8 @@ El asistente de quiz ofrece la misma opción en su página de zonas activas, en 
 
     Con 'Coincidencia parcial', un jugador que coloca más marcadores que zonas activas obtiene una puntuación menor (para evitar que se adivine al azar con muchos marcadores).
 
-Con una sola zona activa, los jugadores colocan un solo marcador y ambas opciones lo evalúan de la misma manera.
+!!! tip
+
+    Para una pregunta como "toca los 4 mamíferos" con diez imágenes, use 'Aciertos menos errores'. Con 'Coincidencia parcial', un jugador que marca las diez imágenes obtiene igualmente 40 de los 100 puntos; con 'Aciertos menos errores' eso no da nada.
+
+Con una sola zona activa, los jugadores colocan un solo marcador y todas las opciones lo evalúan de la misma manera.

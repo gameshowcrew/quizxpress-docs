@@ -45,6 +45,17 @@ En la pantalla del quiz, la imagen revelará la respuesta correcta de la siguien
 
 ![](../../assets/images/image57.webp){ loading=lazy }
 
+### Puntuación con varias zonas activas
+
+Cuando una imagen tiene más de una zona activa, la propiedad 'Evaluación de zonas activas' de la diapositiva establece cómo se evalúan los marcadores de un jugador:
+
+- **'Coincidencia parcial'** (el valor predeterminado): los jugadores reciben puntos por la parte de las zonas que han encontrado. Con cuatro zonas y 100 puntos, encontrar dos de ellas da 50 puntos. Una zona cuenta una sola vez, por muchos marcadores que contenga.
+- **'Coincidencia exacta'**: los jugadores reciben los puntos solo si encuentran todas las zonas, sin ningún marcador en otro lugar. Cualquier otro resultado no da puntos.
+
+El asistente de quiz ofrece la misma opción en su página de zonas activas, en cuanto se dibujan dos o más zonas.
+
 !!! note
 
-    cuando se utilizan varias regiones y el usuario marca más puntos que regiones correctas, su puntuación disminuirá (para evitar que se adivine al azar con muchos marcadores).
+    Con 'Coincidencia parcial', un jugador que coloca más marcadores que zonas activas obtiene una puntuación menor (para evitar que se adivine al azar con muchos marcadores).
+
+Con una sola zona activa, los jugadores colocan un solo marcador y ambas opciones lo evalúan de la misma manera.

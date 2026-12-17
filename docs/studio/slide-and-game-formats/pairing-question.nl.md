@@ -45,6 +45,17 @@ Op het quizscherm onthult de afbeelding het juiste antwoord zo:
 
 ![](../../assets/images/image57.webp){ loading=lazy }
 
+### Puntentelling bij meerdere hotspots
+
+Wanneer een afbeelding meer dan één hotspot heeft, bepaalt de eigenschap ‘Hotspot evaluatie’ van de slide hoe de markeringen van een speler worden beoordeeld:
+
+- **‘Gedeeltelijke overeenkomst’** (de standaard): spelers krijgen punten voor het deel van de hotspots dat ze hebben gevonden. Bij vier hotspots en 100 punten levert het vinden van twee hotspots 50 punten op. Een hotspot telt maar één keer, hoeveel markeringen er ook in staan.
+- **‘Exacte overeenkomst’**: spelers krijgen de punten alleen wanneer ze alle hotspots vinden, zonder een markering ergens anders. Al het andere levert geen punten op.
+
+De Quiz Wizard biedt dezelfde keuze op de hotspotpagina, zodra er twee of meer hotspots zijn getekend.
+
 !!! note
 
-    wanneer u meerdere gebieden gebruikt en de gebruiker meer plekken markeert dan er juiste gebieden zijn, gaat zijn score omlaag (om wild gokken met veel markeringen te voorkomen).
+    Bij ‘Gedeeltelijke overeenkomst’ krijgt een speler die meer markeringen plaatst dan er hotspots zijn een lagere score (om wild gokken met veel markeringen te voorkomen).
+
+Bij één hotspot plaatsen spelers één markering en beoordelen beide instellingen die op dezelfde manier.

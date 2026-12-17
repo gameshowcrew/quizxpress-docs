@@ -45,6 +45,17 @@ Sur l'écran du quiz, l'image révélera la bonne réponse de cette manière :
 
 ![](../../assets/images/image57.webp){ loading=lazy }
 
+### Calcul des points avec plusieurs zones
+
+Lorsqu'une image comporte plus d'une zone, la propriété « Évaluation des zones cliquables » de la diapositive définit comment les marqueurs d'un joueur sont évalués :
+
+- **« Correspondance partielle »** (par défaut) : les joueurs reçoivent des points pour la partie des zones qu'ils ont trouvées. Avec quatre zones et 100 points, en trouver deux rapporte 50 points. Une zone ne compte qu'une fois, quel que soit le nombre de marqueurs qui s'y trouvent.
+- **« Correspondance exacte »** : les joueurs ne reçoivent les points que s'ils trouvent toutes les zones, sans aucun marqueur ailleurs. Tout autre résultat ne rapporte aucun point.
+
+L'assistant de quiz propose le même choix sur sa page hotspot, dès que deux zones ou plus sont dessinées.
+
 !!! note
 
-    lorsque plusieurs zones sont utilisées et que l'utilisateur marque plus de points qu'il n'y a de zones correctes, son score diminue (afin d'éviter les réponses au hasard avec de nombreux marqueurs).
+    Avec « Correspondance partielle », un joueur qui place plus de marqueurs qu'il n'y a de zones obtient un score plus faible (afin d'éviter les réponses au hasard avec de nombreux marqueurs).
+
+Avec une seule zone, les joueurs placent un seul marqueur et les deux réglages l'évaluent de la même manière.

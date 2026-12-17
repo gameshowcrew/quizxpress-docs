@@ -45,6 +45,17 @@ Sullo schermo del quiz l'immagine rivelerà la risposta corretta in questo modo:
 
 ![](../../assets/images/image57.webp){ loading=lazy }
 
+### Punteggio con più aree
+
+Quando un'immagine ha più di un'area, la proprietà ‘Valutazione aree interattive’ della diapositiva stabilisce come vengono valutati gli indicatori di un giocatore:
+
+- **‘Corrispondenza parziale’** (predefinita): i giocatori ricevono punti per la parte delle aree che hanno trovato. Con quattro aree e 100 punti, trovarne due vale 50 punti. Un'area conta una sola volta, indipendentemente dal numero di indicatori che contiene.
+- **‘Corrispondenza esatta’**: i giocatori ricevono i punti solo se trovano tutte le aree, senza alcun indicatore altrove. Qualsiasi altro risultato non dà punti.
+
+La procedura guidata del quiz offre la stessa scelta nella pagina hotspot, non appena vengono disegnate due o più aree.
+
 !!! note
 
-    Quando si usano più aree e l'utente contrassegna più punti di quante siano le aree corrette, il suo punteggio diminuisce (per evitare risposte tirate a caso con molti indicatori).
+    Con ‘Corrispondenza parziale’, un giocatore che inserisce più indicatori di quante siano le aree ottiene un punteggio più basso (per evitare risposte tirate a caso con molti indicatori).
+
+Con una sola area, i giocatori inseriscono un solo indicatore e le due impostazioni lo valutano allo stesso modo.

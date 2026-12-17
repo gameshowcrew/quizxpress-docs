@@ -45,6 +45,17 @@ On the quiz screen the picture will reveal the correct answer like:
 
 ![](../../assets/images/image57.webp){ loading=lazy }
 
+### Scoring with multiple hotspots
+
+When a picture has more than one hotspot, the ‘Hotspot evaluation’ property of the slide sets how the markers of a player are judged:
+
+- **‘Partial match’** (the default): players get points for the part of the hotspots they found. With four hotspots and 100 points, finding two of them gives 50 points. A hotspot counts only once, however many markers are placed in it.
+- **‘Exact match’**: players get the points only when they find every hotspot, without a marker anywhere else. Anything less gives no points.
+
+The Quiz Wizard offers the same choice on its hotspot page, as soon as two or more hotspots are drawn.
+
 !!! note
 
-    when using multiple regions and the user marks more spots than there are correct regions, their score will go down (to prevent wild guessing with a lot of markers).
+    With ‘Partial match’, a player who places more markers than there are hotspots gets a lower score (to prevent wild guessing with a lot of markers).
+
+With a single hotspot, players place one marker and both settings judge it the same way.

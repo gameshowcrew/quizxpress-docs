@@ -9,8 +9,22 @@ Il file di snapshot viene rimosso se l'applicazione termina *normalmente*. Se il
 Se rispondi ‘Sì’, il sistema ricarica lo snapshot e puoi riprendere da dove ti eri interrotto. Se rispondi ‘No’, il sistema si avvia normalmente e lo snapshot viene eliminato. ‘Annulla’ chiude QuizXpress Live e conserva lo snapshot, così puoi decidere in seguito. Se il quiz usa pulsantiere mobili, la domanda mostra anche il PIN e il server della sessione che verrà ripresa. Qualunque cosa accada, quindi, non occorre disturbare il pubblico rigiocando una parte del quiz.
 
 !!! note
+    La modalità di ripristino non è attiva quando provi il quiz da QuizXpress Studio (‘Test’ o ‘Test da Domanda Attuale’): un test non scrive alcuno snapshot. Davanti a un pubblico reale, avvia il quiz con ‘Avvia Produzione’ in QuizXpress Studio, con un doppio clic sul file .qx, oppure avviando QuizXpress Live e selezionando il file.
 
-    questa modalità di ripristino non è attiva quando si avvia il quiz da QuizXpress Studio in modalità test. Quando si presenta il quiz a un pubblico reale, si consiglia quindi di avviarlo facendo doppio clic sul file .qx, avviando Quiz Show.exe e selezionando manualmente un file, oppure avviando il quiz con ‘Avvia Produzione’ da QuizXpress Studio.
+## Senza la domanda { #without-the-question }
+
+Due [opzioni della riga di comando](../live/command-line-options.md) cambiano questo comportamento:
+
+- `-nosnapshot` non scrive lo snapshot e non ne cerca uno, quindi la domanda non compare mai.
+- `-suppressdialogs` non pone la domanda e avvia il quiz dall'inizio.
+
+Anche uno skin personalizzato può rispondere al posto tuo, con l'impostazione `load-snapshot` del suo elemento `behaviour`: `Prompt` pone la domanda (impostazione predefinita), `Restore` riprende sempre dallo snapshot e `Discard` parte sempre dall'inizio ed elimina lo snapshot. Ad esempio:
+
+```xml
+<behaviour load-snapshot="Restore" />
+```
+
+Per creare uno skin personalizzato, vedi [Skinning](skinning/index.md).
 
 ## Continuare su un altro computer con una chiavetta USB
 
@@ -32,7 +46,7 @@ Da fare prima dell'evento:
 
 - Installa la stessa versione di QuizXpress e assicurati che sia [attivata](../installation/licensing.md).
 - Copia il file del quiz. Deve essere una copia esatta, con **esattamente lo stesso nome di file**, perché lo snapshot viene cercato in base al nome del quiz. Se il quiz usa suoni o video collegati, copia anche quelli, oppure usa un [quiz impacchettato](../studio/other-functionality/packing-and-unpacking-a-quiz.md) su entrambi i computer.
-- Trasferisci le impostazioni con i pulsanti ‘Esporta’ e ‘Importa’ di [QuizXpress Setup](../setup/index.md).
+- Trasferisci le impostazioni con i pulsanti ‘Esporta’ e ‘Importa’ di [Quiz Setup](../setup/index.md).
 
 Sulla chiavetta USB viene copiato solo lo snapshot, non il quiz. Naturalmente puoi mettere una copia del quiz sulla stessa chiavetta.
 

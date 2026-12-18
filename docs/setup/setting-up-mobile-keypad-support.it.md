@@ -42,7 +42,7 @@ Quando il giocatore si connette, gli viene presentata una schermata di inserimen
 
 ## Server e test della connettività
 
-Quando usi la modalità ‘Server Remoto’, puoi scegliere il server che ospita la sessione del quiz con il pulsante ‘Configura Proxy / Server’. Il server predefinito è [www.buzzerpad.com](http://www.buzzerpad.com). Questo server si trova negli Stati Uniti centro-meridionali. Se ti trovi in Europa, è meglio passare a [www.buzzerpad.eu](http://www.buzzerpad.eu) per una latenza inferiore.
+Quando usi la modalità ‘Server Remoto’, puoi scegliere il server che ospita la sessione del quiz con il pulsante ‘Configura Proxy / Server’. Il server predefinito è [www.buzzerpad.com](http://www.buzzerpad.com). Questo server si trova negli Stati Uniti. Per una latenza inferiore scegli [www.buzzerpad.eu](https://www.buzzerpad.eu) in Europa o [www.buzzerpad.au](https://www.buzzerpad.au) in Australia e nell'area Asia-Pacifico.
 
 Nella stessa finestra puoi spuntare ‘Connessione via Server Proxy’ se la tua rete raggiunge Internet solo attraverso un proxy, e inserirne l'URL, il nome utente e la password.
 
@@ -68,7 +68,7 @@ Aggiungi e rimuovi i gruppi con ‘Aggiungi Gruppo’ e ‘Rimuovi Gruppo’, op
 
 ### Personalizzare il marchio dell'app mobile
 
-Quando giochi con l'app QuizXpress Smart Buzzer, fai clic su ‘Personalizza’ per impostare il tuo marchio: i colori, l'immagine di benvenuto (mostrata mentre i giocatori aspettano la prima domanda), l'immagine di sfondo dietro le domande e il logo nel footer. ‘Esporta’ salva la personalizzazione in un file e ‘Importa’ la rilegge, ad esempio su un altro computer; ‘Ripristina’ torna alla personalizzazione di QuizXpress:
+Quando giochi con l'app QuizXpress Smart Buzzer, fai clic su ‘Personalizza’ per impostare il tuo marchio: l'immagine di benvenuto (mostrata mentre i giocatori aspettano la prima domanda), l'immagine di sfondo dietro le domande e il logo nel footer. ‘Esporta’ salva la personalizzazione in un file e ‘Importa’ la rilegge, ad esempio su un altro computer; ‘Ripristina’ torna alla personalizzazione di QuizXpress:
 
 ![](../assets/images/image329.webp){ width="549" loading=lazy }
 

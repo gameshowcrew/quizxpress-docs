@@ -146,9 +146,6 @@ La scheda Controlli permette di gestire il quiz. Contiene questi pulsanti:
 - **Corretta/Errata**: giudica la risposta data a voce a una domanda Dito più Veloce.
 - **Volume**: cambia il volume di riproduzione di Quiz Show.
 
-!!! note
-    I pulsanti E, R e T e il controllo del volume sono disponibili nell'app per Android.
-
 Quando connetti l'app a Quiz Center, puoi filtrare l'elenco dei quiz.
 
 ### Moduli { #minigames }

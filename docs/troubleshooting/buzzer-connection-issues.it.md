@@ -2,7 +2,7 @@
 
 Se nella schermata di benvenuto di QuizXpress Live compare un buzzer/telecomando lampeggiante, significa che i buzzer non sono collegati correttamente. Per risolvere il problema:
 
-- Aprire l’applicazione Quiz Setup e verificare che il tipo di buzzer selezionato nella pagina ‘Buzzers’ corrisponda ai buzzer effettivamente utilizzati. Per i buzzer Fleetwood Reply, assicurarsi di impostare il canale corretto della stazione base e gli ID dei telecomandi utilizzati.
+- Aprire l’applicazione Quiz Setup e verificare che il tipo di buzzer selezionato nella scheda ‘Buzzer’ corrisponda ai buzzer effettivamente utilizzati. Per i buzzer Fleetwood Reply, assicurarsi di impostare il canale corretto della stazione base e gli ID dei telecomandi utilizzati.
 
 Come già indicato, è possibile usare l’applicazione Buzzer Test, disponibile nel menu Start di QuizXpress, per verificare che i buzzer siano stati configurati correttamente. Questa applicazione è utile anche per testare la portata dei buzzer quando ci si trova sul luogo di produzione.
 

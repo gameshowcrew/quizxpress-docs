@@ -1,172 +1,130 @@
 # Controllare il quiz
 
-In diverse fasi di un quiz, il Quizmaster deve eseguire (o può scegliere di eseguire) varie azioni, ad esempio:
+Durante un quiz, il Quizmaster dà dei comandi a QuizXpress Live, ad esempio per:
 
-- Mostrare un grafico
+- mostrare un grafico;
+- mostrare i punteggi e scorrerli;
+- passare alla domanda successiva;
+- giudicare le risposte date (corrette o errate).
 
-- Mostrare una panoramica dei punteggi/scorrere i punteggi
+Puoi dare questi comandi con la tastiera, con un telecomando wireless (la pulsantiera Master di QuizXpress o un presentatore per PowerPoint), da [QuizXpress Director](quizxpress-director/index.md) oppure dall'app QuizXpress Director.
 
-- Passare alla domanda successiva
-
-- Giudicare le risposte date (corrette/errate)
-
-Queste istruzioni possono essere impartite a QuizXpress Live in diversi modi: tramite la tastiera oppure con un telecomando wireless, come un presentatore wireless per PowerPoint o la pulsantiera Master QuizXpress.
-
-Come funzione di apprendimento, dopo ogni domanda possono essere mostrati dei suggerimenti per il Quizmaster, da configurare in Quiz Setup. Per saperne di più sui suggerimenti per il Quizmaster, consultare [Menu di aiuto del Quizmaster](#menu-di-aiuto-del-conduttore-del-quiz).
+Per imparare i comandi, puoi farli mostrare sullo schermo da QuizXpress Live nel [menu di aiuto del Quizmaster](#menu-di-aiuto-del-conduttore-del-quiz).
 
 ## Usare la tastiera
 
-QuizXpress Live può essere utilizzato con la tastiera. Sono disponibili i seguenti comandi da tastiera:
+### Sempre
 
-<table>
-<colgroup>
-<col style="width: 52%" />
-<col style="width: 47%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th>Funzione</th>
-<th>Tasto</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Domanda/schermata successiva</td>
-<td>Space</td>
-</tr>
-<tr class="even">
-<td><p>Schermata di assegnazione dei buzzer: accesso automatico di tutti i buzzer; solo buzzer Reply/QuizXpress.</p>
-<p>Nella schermata del quiz, F1 mostra il menu di aiuto del Quizmaster (solo quando il conto alla rovescia è inattivo).</p></td>
-<td>F1</td>
-</tr>
-<tr class="odd">
-<td>Schermata di assegnazione dei buzzer: accesso automatico di tutti i buzzer definiti nella stringa delle pulsantiere in Quiz Setup; solo buzzer Reply/QuizXpress</td>
-<td>F2</td>
-</tr>
-<tr class="even">
-<td>Schermata di assegnazione dei buzzer: reset; solo buzzer Sony</td>
-<td>Escape</td>
-</tr>
-<tr class="odd">
-<td>Giudicare la risposta data a una domanda aperta: corretta</td>
-<td>Y/J</td>
-</tr>
-<tr class="even">
-<td>Giudicare la risposta data a una domanda aperta: errata</td>
-<td>N</td>
-</tr>
-<tr class="odd">
-<td>Mostrare la classifica</td>
-<td>S o Shift+S (per l’ordine di classifica invertito), usare i tasti freccia o PageUp/PageDown per scorrere</td>
-</tr>
-<tr class="even">
-<td>Mostrare i punteggi del round</td>
-<td>Ctrl-S o Shift-Ctrl-S (per l’ordine invertito), usare i tasti freccia o PageUp/PageDown per scorrere</td>
-</tr>
-<tr class="odd">
-<td>Mostrare i vincitori del round</td>
-<td>Ctrl-E</td>
-</tr>
-<tr class="even">
-<td>Mostrare il grafico delle risposte</td>
-<td>C (premere di nuovo per chiudere il grafico)</td>
-</tr>
-<tr class="odd">
-<td>Mostrare il grafico dei punteggi per gruppo demografico</td>
-<td>G (premere di nuovo per chiudere il grafico)</td>
-</tr>
-<tr class="even">
-<td>Mostrare la griglia giuste/sbagliate per le domande a scelta multipla in cui rispondono tutti</td>
-<td>A o F6</td>
-</tr>
-<tr class="odd">
-<td>Selezionare il partecipante da eliminare nella schermata di fine round</td>
-<td>Tasti freccia su/giù</td>
-</tr>
-<tr class="even">
-<td>Confermare il partecipante da eliminare nella schermata di fine round</td>
-<td>Space</td>
-</tr>
-<tr class="odd">
-<td>Annullare l’eliminazione di un partecipante nella schermata di fine round (nessuno verrà eliminato)</td>
-<td>Escape</td>
-</tr>
-<tr class="even">
-<td>Chiudere QuizXpress Live (nota: non verrà richiesta alcuna conferma!)</td>
-<td>Alt – F4</td>
-</tr>
-<tr class="odd">
-<td>Mettere in pausa il conto alla rovescia</td>
-<td>P (in pausa, è possibile saltare la domanda passando alla domanda successiva con la barra spaziatrice)</td>
-</tr>
-<tr class="even">
-<td>Mostrare le schermate di controllo dei punteggi</td>
-<td>E o F7, R o F8, T, W (‘Escape’ per annullare le modifiche, ‘Enter’ per confermarle) usare ‘+’ e ‘-‘ per aumentare/diminuire i punteggi della squadra selezionata. Premere il tasto ‘Control’ con il tasto ‘+’ o ‘-‘ per aumentare/diminuire di 10 punti, oppure ‘Alt’ per aumentare/diminuire di 100 punti. Premere la schermata di pausa quando una squadra è selezionata per escluderla dal gioco.</td>
-</tr>
-<tr class="odd">
-<td>Passare dalla modalità schermo intero esclusiva alla modalità finestra e viceversa</td>
-<td>F</td>
-</tr>
-<tr class="even">
-<td>Passare da ingrandita a normale quando si è in modalità finestra</td>
-<td>M</td>
-</tr>
-<tr class="odd">
-<td>Reimpostare e ricollegare il sistema di buzzer. Usare questa funzione dopo aver scollegato accidentalmente il sistema di buzzer, o in caso di malfunzionamento generale dell’hardware</td>
-<td>F12</td>
-</tr>
-</tbody>
-</table>
+| Tasto | Che cosa fa |
+|---|---|
+| Spazio | Prossimo: passa alla schermata o alla domanda successiva. Se è in corso l'[animazione di entrata](../studio/other-functionality/entrance-animations.md) di una diapositiva, la prima pressione mostra la diapositiva completa. |
+| D | Apre QuizXpress Director o lo porta in primo piano. |
+| M o F | Passa dallo schermo intero a una finestra normale e viceversa. Quando Director è aperto, M funziona come il suo pulsante ‘Abilita Schermo Intero (M)’. |
+| Q | Mostra o nasconde il codice QR e il PIN con cui i giocatori partecipano (con le pulsantiere mobili). |
+| F12 | Reimposta e ricollega il sistema di buzzer, ad esempio se il ricevitore è stato scollegato per sbaglio. |
+| Alt+F4 | Chiude QuizXpress Live. |
+
+Puoi anche fare clic con il pulsante destro del mouse sulla finestra di QuizXpress Live per aprire un menu con alcuni di questi comandi (vedi [Il menu contestuale](starting-a-quiz/the-welcome-screen.md#the-context-menu)). Se chiudi la finestra con ‘Esci’ in quel menu, o con il pulsante di chiusura della finestra, ti viene prima chiesta conferma.
+
+### Schermata di registrazione
+
+| Tasto | Che cosa fa |
+|---|---|
+| Spazio, Invio, B o PagGiù | Avvia il quiz. |
+| Esc o F5 | Azzera la registrazione. |
+| F1 | Registra in una sola volta tutte le pulsantiere configurate in Quiz Setup. |
+
+Vedi [La schermata di assegnazione delle pulsantiere](starting-a-quiz/the-keypad-and-buzzer-registration-screen.md).
+
+### Durante una domanda
+
+| Tasto | Che cosa fa |
+|---|---|
+| P | Mette in pausa o riprende il countdown. In pausa, la barra spaziatrice passa alla domanda successiva. |
+| + / - del tastierino numerico | In pausa: aggiunge o toglie un secondo al countdown (non oltre il tempo della domanda). |
+| Y o J | Giudica corretta la risposta data. |
+| N | Giudica errata la risposta data. |
+| Da A a F | Mentre giudichi una risposta data a voce a una domanda a scelta multipla con valutazione manuale: mostra la risposta scelta dal giocatore (vedi [Valutazione automatica o manuale](starting-a-quiz/the-quiz-screen-voting-everybody-answers.md#automatic-or-manual-judging)). |
+| L | Mostra il Trivia Ladder a schermo intero, o torna alla vista normale. |
+| F1 | Mostra il [menu di aiuto del Quizmaster](#menu-di-aiuto-del-conduttore-del-quiz) (quando il countdown non è in corso: prima che parta, in pausa o dopo la domanda). |
+
+### Dopo una domanda
+
+| Tasto | Che cosa fa |
+|---|---|
+| S | Mostra o nasconde la [classifica](starting-a-quiz/the-leaderboard.md). Maiusc+S parte dalle ultime posizioni. |
+| Ctrl+S | Mostra i punteggi del round. Maiusc+Ctrl+S parte dalle ultime posizioni. |
+| F5 | Mostra la classifica. |
+| Ctrl+E | Mostra i [vincitori dei round](starting-a-quiz/round-winners-screen.md) (per gruppo, se i giocatori sono divisi in gruppi). |
+| C o F9 | Mostra o nasconde il [grafico delle risposte](starting-a-quiz/chart-screen.md). |
+| G o F10 | Mostra o nasconde il [grafico dei gruppi](starting-a-quiz/chart-screen.md#group-chart). |
+| A o F6 | Mostra o nasconde la [griglia delle risposte](starting-a-quiz/chart-screen.md#response-grid). |
+| E o F7, R o F8, T, W | Apre una [schermata di controllo dei punteggi](starting-a-quiz/the-leaderboard.md#schermate-di-controllo-dei-punteggi). |
+| Esc | Chiude il grafico, la classifica, la griglia delle risposte, il pannello dei bonus o il menu del Quizmaster. |
+
+### Classifica e schermate di controllo dei punteggi
+
+| Tasto | Che cosa fa |
+|---|---|
+| Freccia su / giù | Scorre l'elenco. |
+| PagSu / PagGiù | Scorre di una pagina. |
+| Home / Fine | Va alla prima o all'ultima squadra (Fine anche nella classifica). |
+| + / - del tastierino numerico | Aggiunge o toglie 1 punto alla squadra selezionata; con Ctrl 10 punti, con Alt 100 punti. |
+| Pausa | Avvia o ferma lo scorrimento automatico dell'elenco. |
+| Invio | Chiude la schermata di controllo dei punteggi e conserva le modifiche. |
+| Esc | Chiude la schermata di controllo dei punteggi e annulla le modifiche. |
+
+### Fine Round: eliminare i giocatori
+
+| Tasto | Che cosa fa |
+|---|---|
+| Freccia su / giù | Seleziona il giocatore da eliminare. |
+| Spazio o Invio | Elimina il giocatore selezionato. |
+| Esc | Annulla: nessuno viene eliminato. |
+
+Vedi [Fine Round](starting-a-quiz/the-quiz-screen-voting-everybody-answers.md#end-of-round).
+
+### Tasti in QuizXpress Director
+
+Quando la finestra di Director è attiva, funzionano anche questi tasti: Spazio (prossimo), P (pausa o ripresa), C (grafico), A o F6 (griglia delle risposte), G (grafico dei gruppi), Y (corretta), N (errata), S e Ctrl+S (punteggi e punteggi del round), E, R, T e W (schermate di controllo dei punteggi), M (schermo intero), F1 (registra tutte le pulsantiere nella schermata di registrazione) e F12 (reimposta il sistema di buzzer). Mentre giudichi una risposta data a voce a una domanda a scelta multipla con valutazione manuale, i tasti da A a F mostrano la risposta data, come nella schermata del quiz.
 
 ## Usare il telefono cellulare o il tablet
 
-Se si possiede una licenza per l’uso delle app mobili con QuizXpress, è possibile usare l’app Mobile Director per controllare il quiz dal proprio smartphone o tablet. Per maggiori dettagli, consultare [QuizXpress Director App](using-mobile-keypads/using-the-mobile-apps.md#app-telecomando-mobile-director).
+Se hai una licenza per le app mobili, puoi controllare il quiz dal tuo smartphone o tablet con l'app QuizXpress Director. Vedi [QuizXpress Director App](using-mobile-keypads/using-the-mobile-apps.md#app-telecomando-mobile-director).
 
 ## Usare la pulsantiera Master { #usare-il-telecomando }
 
-Il sistema hardware QuizXpress include la pulsantiera Master, una speciale pulsantiera wireless per il Quizmaster che consente di impartire i comandi più importanti.
-
-La seguente immagine mostra i comandi disponibili dalla pulsantiera Master:
+Il sistema hardware QuizXpress include la pulsantiera Master, una pulsantiera wireless per il Quizmaster con i comandi più importanti:
 
 ![](../assets/images/image437.webp){ width="397" loading=lazy }
 
-*Si noti che la portata della pulsantiera Master è diversa da quella delle pulsantiere ed è limitata a circa 10 metri.*
+!!! note
+    La portata della pulsantiera Master è diversa da quella delle altre pulsantiere ed è di circa 10 metri.
 
-In alternativa, se non si usa l’hardware QuizXpress ma, ad esempio, i buzzer Sony, è possibile usare anche un presentatore generico per PowerPoint — come un presentatore wireless Labtec® 2,4 GHz per notebook, un Logitech R400 o un dispositivo simile — con le seguenti funzioni:
+Se non usi l'hardware QuizXpress ma, ad esempio, i buzzer Sony, puoi usare anche un presentatore generico per PowerPoint, come un presentatore wireless Labtec® a 2,4 GHz o un Logitech R400, con le seguenti funzioni:
 
 | ![](../assets/images/image438.webp){ loading=lazy } | ![](../assets/images/image439.webp){ width="328" loading=lazy } |
-|------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+|---|---|
+
+<a id="quizmaster-help-menu"></a>
 
 ## Menu di aiuto del Quizmaster { #menu-di-aiuto-del-conduttore-del-quiz }
 
-Durante lo svolgimento di uno show di quiz in QuizXpress Live sono disponibili più comandi nelle diverse fasi — ad esempio mostrare grafici, passare alla diapositiva successiva, mostrare panoramiche dei punteggi o giudicare le domande. Come visto nelle sezioni precedenti, tutti questi comandi hanno tasti di scelta rapida sulla tastiera e alcuni possono essere comandati anche con la pulsantiera Master.
-
-Per guidare gli utenti alle prime armi, durante un quiz possono essere mostrati dei suggerimenti per il Quizmaster, che visualizzano tutti i comandi disponibili man mano che diventano applicabili. Quando il Quizmaster ha acquisito sicurezza con il sistema, può disattivare questa impostazione in modo che il pubblico non veda più i suggerimenti.
-
-Per impostazione predefinita, i suggerimenti per il Quizmaster sono attivati (‘on’) nella scheda ‘Advanced’ dell’applicazione Quiz Setup.
-
-Di seguito sono riportati due esempi di suggerimenti per il Quizmaster come appaiono in QuizXpress Live durante un quiz.
+Il menu di aiuto del Quizmaster mostra ad anello, sullo schermo, i comandi disponibili in quel momento con i relativi tasti. Serve a imparare a usare il sistema.
 
 ![](../assets/images/image440.webp){ loading=lazy }
 
-Nella schermata dei suggerimenti per il Quizmaster qui sopra, mostrata ad esempio al termine di una domanda, vediamo i seguenti pulsanti con i diversi comandi e le relative ‘scorciatoie da tastiera’ facoltative:
+Il menu compare da solo quando in Quiz Setup, nella [scheda Avanzate](../setup/other-settings-the-advanced-tab-page.md#mostra-i-suggerimenti-per-il-quizmaster-dopo-5-secondi), è spuntata l'opzione ‘Mostra i suggerimenti per il Quizmaster dopo 5 secondi’. Per impostazione predefinita l'opzione è disattivata. Dato che anche il pubblico vedrebbe il menu, questo compare da solo soltanto in un test avviato da QuizXpress Studio: in uno show reale il [controllo di avvio](starting-a-quiz/the-launch-checker.md) ti avvisa e lo disattiva per quello show.
 
-- **Advance \[Space\]: passare alla diapositiva successiva**
+Puoi sempre aprire il menu con F1 quando il countdown non è in corso (prima che parta, in pausa o dopo la domanda). Esc lo chiude.
 
-- **Skip to End:** andare alla fine del quiz (la schermata dei punteggi finali)
+Il menu contiene questi comandi:
 
-- **Team Control \[E, R, T\]: mostrare le panoramiche dei punteggi delle squadre. In queste panoramiche è possibile modificare i punti delle squadre ed escludere le squadre.**
-
-- **Exit \[Alt-F4\]: uscire da QuizXpress Live**
-
-- **Disconnect/Reconnect Base: scollegare/ricollegare la stazione base wireless (ricevitore)**
-
-- **Chart \[C\]: mostrare un grafico di tutte le risposte date (qui disattivato, perché la domanda era di tipo Dito più Veloce)**
-
-- **Demographic Chart \[G\]: mostrare le percentuali di risposta per tutti i gruppi (applicabile solo se sono presenti gruppi demografici)**
-
-- **Scores \[S\]: mostrare la schermata dei punteggi intermedi (top 20)**
-
-!!! note
-
-    Quando QuizXpress è ‘idle’ (in pausa, fine della domanda o in attesa del conto alla rovescia), il menu Quizmaster Hints può sempre essere mostrato premendo ‘F1’.
+- ‘Avanza [Spazio]’: passa alla diapositiva successiva.
+- ‘Vai alla Fine’: va alla fine del quiz (la schermata Classifica Finale).
+- ‘Controllo Giocatori [E,R,T]’: mostra le schermate di controllo dei punteggi, dove puoi modificare i punti ed escludere le squadre.
+- ‘Esci [Alt+F4]’: chiude QuizXpress Live.
+- ‘Sconnetti Base’ / ‘Riconnetti Base’: scollega o ricollega il ricevitore wireless.
+- ‘Grafico [C]’: mostra un grafico di tutte le risposte (nell'esempio è disattivato, perché la domanda era di tipo Dito più Veloce).
+- ‘Grafico Demografico [G]’: mostra i risultati di ogni gruppo (solo se i giocatori sono divisi in gruppi).
+- ‘Punteggi [S]’: mostra la classifica.

@@ -1,46 +1,62 @@
 # La schermata di assegnazione delle pulsantiere
 
-Lo scopo della schermata di registrazione è quello di verificare quali pulsantiere/buzzer partecipano all'evento quiz. Registrando esplicitamente i dispositivi, il software consentirà di sapere quanti dispositivi sono presenti. Esistono tre diverse tipologie di schermata di assegnazione:
+La schermata di registrazione serve a sapere quali pulsantiere o buzzer partecipano al quiz. Ogni giocatore preme un tasto per registrarsi, così QuizXpress Live conosce il numero dei giocatori. Questo numero gli serve per chiudere una domanda appena tutti hanno risposto.
 
-- Schermata di assegnazione buzzer Sony
+Esistono tre versioni della schermata di registrazione:
 
-- Schermata di assegnazione fino a 100 partecipanti
+- La griglia, fino a 150 pulsantiere.
+- Il contatore, con più di 150 pulsantiere.
+- Il carosello di assegnazione dei buzzer Sony.
 
-- Schermata di assegnazione con più di 100 partecipanti
+I giocatori con telefono o tablet vengono registrati quando entrano nel quiz; se hanno un'immagine del profilo, compare nel loro riquadro.
 
-## Schermata di assegnazione buzzer Sony { #schermata-sony-buzzer-assignment }
+<a id="schermata-buzzer-assignment-meno-di-100-partecipanti"></a>
 
-Quando si utilizzano i buzzer Sony, i nomi di ogni partecipante/Squadra possono essere inseriti con l’applicazione Quiz Setup. Dato che i buzzer Sony non hanno un numero di identificazione univoco, non è possibile collegare il nome della squadra ad un buzzer specifico in QuizXpress Setup. La schermata di Assegnazione Buzzer risolve esattamente questo. Essa mostra i nomi delle squadre uno per volta. Quando una squadra vede comparire il proprio nome sul fronte del ‘Carosello di assegnazione', deve premere il proprio buzzer per registrarsi ed avere diritto di partecipare al quiz. Qui sotto è possibile vedere uno screenshot della schermata di Assegnazione Buzzer Sony.
+## La griglia: fino a 150 pulsantiere { #the-grid-up-to-150-keypads }
 
-![](../../assets/images/image403.webp){ width="605" loading=lazy }
+Ogni pulsantiera ha un proprio numero, con cui QuizXpress Live identifica il giocatore (ad esempio pulsantiera 1: Squadra 1). Se nella [scheda Buzzer](../../setup/configuring-your-hardware-the-buzzers-tab-page.md) di Quiz Setup sono configurate fino a 150 pulsantiere, compare una griglia con tutti i numeri.
 
-In basso sono visibili due pulsanti: quello a sinistra (freccia circolare) resetta l'assegnazione dai buzzer consentendo di ripetere l’operazione di assegnazione da capo. Può accadere infatti che qualche partecipante prema erroneamente il buzzer durante l'assegnazione mentre non è il proprio turno. Il pulsante più a destra invece, è il tasto 'Start', che avvia il quiz.
+Quando si preme un tasto di una pulsantiera, nella griglia compare un segno di spunta accanto al suo numero.
 
-## La schermata di assegnazione fino a 100 partecipanti { #schermata-buzzer-assignment-meno-di-100-partecipanti }
-
-Ogni pulsantiera/buzzer QuizXpress ha un identificativo univoco, utilizzato anche nel software QuizXpress Live per identificare un partecipante (ad esempio, buzzer con ID 1 = Squadra 1). Quando partecipano al quiz meno di 100 buzzer (come stabilito dall'impostazione «Keypads» inserita in Quiz Setup), viene mostrata una griglia con tutti gli identificativi dei buzzer.
-
-Quando viene premuto un tasto della pulsantiera/buzzer, questa viene registrata come attiva nel sistema QuizXpress Live. Nella griglia compare un segno di spunta in corrispondenza del numero relativo all'ID del buzzer premuto.
-
-Non è strettamente necessario che i buzzer si registrino esplicitamente. Tuttavia, il software QuizXpress Live deve sapere esattamente quante squadre partecipano, in modo da stabilire quando tutte le squadre hanno risposto a una domanda e interrompere il conto alla rovescia.
-
-Il pulsante mostrato in basso è il pulsante «Start», che avvia il quiz. Di seguito sono riportate due schermate di esempio: una mostra la schermata prima che i partecipanti effettuino la registrazione l'altra mostra lo stato dello schermo una volta che tutti i partecipanti hanno eseguito la registrazione.
+Il pulsante in basso avvia il quiz. Le immagini mostrano la schermata prima che qualcuno si registri e dopo che si sono registrati tutti.
 
 | ![](../../assets/images/image404.webp){ loading=lazy } | ![](../../assets/images/image405.webp){ loading=lazy } |
-|--------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
+|---|---|
 
-!!! note
+<a id="schermata-buzzer-assignment-piu-di-100-partecipanti"></a>
 
-    In alternativa, è possibile assegnare 100 pulsantiere in una sola volta premendo il tasto F1 o tutte le pulsantiere configurate in Quiz Setup con il tasto F2*
+## Il contatore: più di 150 pulsantiere { #the-counter-more-than-150-keypads }
 
-## La schermata di assegnazione con più di 100 partecipanti { #schermata-buzzer-assignment-piu-di-100-partecipanti }
-
-Quando vengono utilizzati più di 100 buzzer, l’utilizzo di una griglia comprometterebbe la sua buona visione e la sua lettura. In questo caso, QuizXpress Live! propone un'altra schermata di assegnazione pulsantiere. Si veda sotto uno screenshot della schermata
+Con più di 150 pulsantiere una griglia diventa difficile da leggere. QuizXpress Live mostra allora un contatore con il numero di pulsantiere registrate. Il pulsante in basso avvia il quiz.
 
 ![](../../assets/images/buzzer-assignment-more-than-100.webp){ width="605" loading=lazy }
 
-Il pulsante visualizzato nella parte inferiore destra dello schermo è il pulsante 'Start', che avvia il quiz.
+<a id="sony-buzzer-assignment-screen"></a>
 
-!!! note
+## Schermata di assegnazione buzzer Sony { #schermata-sony-buzzer-assignment }
 
-    nessuna schermata di assegnazione viene visualizzata quando si utilizza una Tastiera o Pulsantiere tipo Game Port, in quanto questi sistemi hanno una assegnazione fissa.
+Un buzzer Sony non ha un numero proprio, quindi i nomi delle squadre inseriti in Quiz Setup non si possono collegare in anticipo a un buzzer. La schermata di assegnazione risolve il problema: mostra i nomi delle squadre uno alla volta in un carosello e, quando una squadra vede il proprio nome davanti, preme il buzzer per registrarsi.
+
+![](../../assets/images/image403.webp){ width="605" loading=lazy }
+
+In basso ci sono due pulsanti: la freccia circolare azzera l'assegnazione, per ricominciare da capo, e il pulsante a destra avvia il quiz.
+
+Se nella [scheda Giocatori/Squadre](../../setup/setting-up-teams-the-teams-tab-page.md) di Quiz Setup è spuntato ‘Giocatori/Squadre Anonime’, con i buzzer Sony si usa invece la griglia o il contatore.
+
+## Tasti { #keys }
+
+| Tasto | Che cosa fa |
+|---|---|
+| Spazio, Invio, B o PagGiù | Avvia il quiz. |
+| Esc o F5 | Azzera la registrazione, così tutti possono registrarsi di nuovo. |
+| F1 | Registra in una sola volta tutte le pulsantiere configurate in Quiz Setup: utile per i test. |
+
+## Quando la schermata di registrazione viene saltata { #when-the-registration-screen-is-skipped }
+
+La schermata di registrazione non compare:
+
+- se nella [scheda Avanzate](../../setup/other-settings-the-advanced-tab-page.md#registra-automaticamente-tutte-le-pulsantiere-configurate-saltando-la-schermata-di-registrazione) di Quiz Setup è spuntato ‘Registra automaticamente tutte le pulsantiere configurate saltando la schermata di registrazione’;
+- con i sistemi di buzzer Tastiera e Game Port, che hanno un'assegnazione fissa;
+- in modalità headless e con uno skin per quiz su carta.
+
+In questi casi tutte le pulsantiere configurate vengono registrate automaticamente.

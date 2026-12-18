@@ -1,7 +1,9 @@
 # La scheda Punteggi Round
 
-Se il quiz utilizza i round (ovvero se è presente una diapositiva di fine round da qualche parte), la scheda ‘Punteggi Round’ sarà visibile in Director.
+Se il quiz è diviso in round (cioè contiene almeno una diapositiva Fine Round), in Director compare la scheda ‘Punteggi Round’.
 
-La scheda Punteggi Round mostra il punteggio totale per round. È possibile mostrare/nascondere i punteggi di ciascun round espandendo/comprimendo i nodi dei round.
+La scheda mostra il punteggio totale di ogni round. Puoi mostrare o nascondere i punteggi di un round espandendo o comprimendo la sua voce.
 
 ![](../../assets/images/image451.webp){ loading=lazy }
+
+Se i giocatori giocano in gruppi, la barra degli strumenti ha due pulsanti: ‘Punteggi Gruppo’ mostra i punteggi dei gruppi (impostazione predefinita) e ‘Punteggi Individuali’ quelli dei singoli giocatori. Senza gruppi la barra degli strumenti non compare.

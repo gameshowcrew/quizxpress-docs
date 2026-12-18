@@ -1,70 +1,65 @@
 # La schermata Classifica Generale
 
-Quando una domanda è stata conclusa, o quando qualcuno ha risposto correttamente (Dito più Veloce), o tutte le persone hanno dato le loro risposte (Votazione), o il contatore conto alla rovescia raggiunge lo zero, premendo il tasto 'S' della tastiera può essere visualizzata la schermata della “Classifica Generale”. Inizialmente la classifica mostra le prime 20 squadre (inutile dire che se ci sono meno squadre/giocatori, verranno mostrati meno pannelli), tuttavia è possibile scorrere su e giù utilizzando i tasti freccia sulla tastiera oppure i tasti su/giù della pulsantiera del quizmaster.
+Quando una domanda è conclusa (qualcuno ha risposto correttamente a una domanda Dito più Veloce, tutti hanno risposto a una Votazione oppure il tempo è scaduto), premi S per mostrare la classifica. Premi di nuovo S, o Esc, per nasconderla.
 
-È possibile aprire questa schermata anche con i tasti Shift-S: in questo caso la classifica visualizzerà inizialmente le posizioni più basse, creando maggiore suspense. Quando esistono dei round all’interno di un quiz (sono presenti diapositive di tipo Fine Round), premendo i tasti Ctrl-S mostrerà i punteggi dei giocatori del round attuale. La combinazione Shift-Ctrl-S mostrerà i punteggi del round in ordine inverso (il più basso al più alto). Premendo Ctrl-E viene visualizzato il vincitore di ogni round.
+La classifica mostra tutti i giocatori che entrano nello schermo, su due colonne a partire da 10 giocatori (a meno che lo skin non usi una sola colonna). Scorrila con i tasti freccia, con PagSu/PagGiù o con i pulsanti su/giù della pulsantiera Master. Fine va in fondo all'elenco.
 
-Premendo di nuovo ‘S’ la classifica viene nascosta.
+| Tasto | Mostra |
+|---|---|
+| S | I punteggi di tutto il quiz, dal più alto. |
+| Maiusc+S | Gli stessi punteggi a partire dalle ultime posizioni, per creare suspense. |
+| Ctrl+S | I punteggi del round attuale (se il quiz contiene diapositive Fine Round). |
+| Maiusc+Ctrl+S | I punteggi del round, dal più basso. |
+| Ctrl+E | I [vincitori dei round](round-winners-screen.md). |
 
-## Schermate di controllo Punteggi { #schermate-di-controllo-dei-punteggi }
+Altre informazioni sulla classifica:
 
-La schermata “Classifica Generale” può essere utilizzata esclusivamente per visualizzare le informazioni delle squadre e del loro punteggio, senza potere effettuare alcuna modifica. In alcune particolari situazioni, potrebbe essere necessario aggiornare anche i punteggi. Un esempio è quando i partecipanti sono coinvolti in una prova/sfida al di fuori di QuizXpress. Una volta completata la prova/sfida esterna, sarebbe bello se i risultati potessero essere registrati in QuizXpress. A tal fine, sono disponibili quattro schermate aggiuntive, accessibili attraverso i tasti 'E', 'R', 'T' e 'W'. Queste chiavi in sostanza, attivano la stessa schermata ma il layout è differente per ogni tasto premuto. (Nota: un modo più conveniente per aggiornare i punteggi è quello di utilizzare la scheda Giocatori/Squadre in QuizXpress Director). Le schermate di controllo punteggi (ad eccezione delle schermate tipo “E” e "W") mostrano anche altre informazioni oltre ai punteggi.
+- **Differenze di posizione.** Se nella [scheda Classifiche](../../setup/scoreboards-tab.md#generale) di Quiz Setup è spuntato ‘Mostra le differenze di posizione nelle classifiche intermedie’, la classifica indica per ogni giocatore quante posizioni ha guadagnato o perso rispetto alla classifica precedente.
+- **Gruppi.** Se i giocatori sono divisi in gruppi, la classifica mostra i totali dei gruppi.
+- **I giocatori con telefono o tablet** vedono la classifica anche sul proprio schermo e, se hanno un'immagine del profilo, compaiono con quella. Se la diapositiva non ha un proprio suono, viene riprodotto il jingle di chi è in testa.
 
-Le schermate di controllo dei punteggi (tranne la schermata «W») mostrano anche più informazioni dei soli punteggi.
+![La classifica con le differenze di posizione](../../assets/images/leaderboard-rank-differences.webp){ width="605" loading=lazy }
 
-I differenti layout di schermata sono raffigurati di seguito:
+<a id="score-control-screens"></a>
 
-<table>
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 49%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th><img src="../../../assets/images/image421.webp" alt="" width="300" loading="lazy"></th>
-<th><img src="../../../assets/images/image422.webp" alt="" width="296" loading="lazy"></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p><strong>Schermata del punteggio «T»</strong></p>
-<p>Questa schermata mostra l'ultima risposta, l'ora in cui la risposta è stata ricevuta, il punteggio totale e i punti dell'ultima domanda.</p></td>
-<td><p><strong>Schermata del punteggio «R»</strong></p>
-<p>Questa schermata mostra l'ultima risposta, l'ora in cui la risposta è stata ricevuta e i punti dell'ultima domanda.</p></td>
-</tr>
-<tr class="even">
-<td><img src="../../../assets/images/image423.webp" alt="" width="287" loading="lazy"></td>
-<td><img src="../../../assets/images/image424.webp" alt="" width="288" loading="lazy"></td>
-</tr>
-<tr class="odd">
-<td><p><strong>Schermata del punteggio «E»</strong></p>
-<p>Questa schermata mostra solo il punteggio di ogni squadra.</p></td>
-<td><p><strong>Schermata del punteggio «W»</strong></p>
-<p>Questa schermata mostra il punteggio di un massimo di 50 squadre alla volta (nota: qui i punteggi non possono essere modificati).</p></td>
-</tr>
-</tbody>
-</table>
+## Schermate di controllo dei punteggi { #schermate-di-controllo-dei-punteggi }
 
-Per scorrere l'elenco dei gruppi, è possibile:
+La classifica mostra soltanto le informazioni. Per modificare i punteggi, ad esempio dopo una prova che si svolge al di fuori di QuizXpress, usa le schermate di controllo dei punteggi, che si aprono con E, R, T e W. Funzionano tutte allo stesso modo, ma ognuna mostra informazioni diverse. Un modo più comodo per modificare i punteggi è la [scheda Giocatori / Squadre](../quizxpress-director/the-teams-view.md) di QuizXpress Director.
 
-- Utilizzare la rotellina del mouse
+| | |
+|---|---|
+| ![](../../assets/images/image421.webp){ width="300" loading=lazy } | ![](../../assets/images/image422.webp){ width="296" loading=lazy } |
+| **Schermata ‘T’**: l'ultima risposta, l'ora in cui è stata ricevuta, il punteggio totale e i punti dell'ultima domanda. | **Schermata ‘R’** (o F8): l'ultima risposta, l'ora in cui è stata ricevuta e i punti dell'ultima domanda. |
+| ![](../../assets/images/image423.webp){ width="287" loading=lazy } | ![](../../assets/images/image424.webp){ width="288" loading=lazy } |
+| **Schermata ‘E’** (o F7): solo il punteggio di ogni squadra. | **Schermata ‘W’**: i punteggi di un massimo di 50 squadre alla volta. Qui i punteggi non si possono modificare. |
 
-- Utilizzare i tasti freccia Su/Giù
+Per scorrere le squadre, usa la rotellina del mouse, i tasti freccia su/giù o PagSu/PagGiù. Home e Fine vanno alla prima e all'ultima squadra.
 
-- Usare i tasti pagina su/pagina giù.
+### Modificare i punteggi con la tastiera { #changing-scores-with-the-keyboard }
 
-La barra degli strumenti nella parte superiore della schermata consente di apportare modifiche per la squadra selezionata. Sono disponibili le seguenti funzionalità:
+| Tasto | Che cosa fa |
+|---|---|
+| + e - del tastierino numerico | Aggiunge o toglie 1 punto alla squadra selezionata. |
+| Ctrl con + o - | Aggiunge o toglie 10 punti. |
+| Alt con + o - | Aggiunge o toglie 100 punti. |
+| Pausa | Avvia o ferma lo scorrimento automatico dell'elenco. |
+| Invio | Chiude la schermata e conserva le modifiche. |
+| Esc | Chiude la schermata e annulla le modifiche. |
 
-| ![](../../assets/images/image425.webp){ .inline-icon width="38" } | Disattiva (mette in pausa) la squadra/il giocatore. Quando un giocatore è disattivato, non può più rispondere alle domande |
-|---------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![](../../assets/images/image426.webp){ .inline-icon width="39" } | Riabilita la partecipazione del giocatore/della squadra |
-| ![](../../assets/images/image427.webp){ .inline-icon width="38" } | Decrementa il punteggio di un punto |
-| ![](../../assets/images/image428.webp){ .inline-icon width="39" } | Incrementa il punteggio di un punto |
-| ![](../../assets/images/image429.webp){ .inline-icon width="40" } | Azzera tutti i punteggi a 0 |
-| ![](../../assets/images/image430.webp){ .inline-icon width="38" } | Attiva/disattiva lo scorrimento automatico della classifica (utile se il quiz prevede una pausa e si desidera mostrare continuamente i punteggi di tutti i giocatori) |
-| ![](../../assets/images/image431.webp){ .inline-icon width="39" } | Chiude la schermata e conferma le modifiche (equivale a premere il tasto «Invio»). Se sono stati modificati i punteggi, le modifiche verranno applicate. |
-| ![](../../assets/images/image432.webp){ .inline-icon width="40" } | Chiude la schermata e annulla le modifiche (equivale a premere il tasto «Esc»). |
+### La barra degli strumenti { #the-toolbar }
+
+La barra degli strumenti in alto agisce sulla squadra selezionata:
+
+| | |
+|---|---|
+| ![](../../assets/images/image425.webp){ .inline-icon width="38" } | Disabilita (mette in pausa) la squadra. Una squadra disabilitata non può più rispondere alle domande. |
+| ![](../../assets/images/image426.webp){ .inline-icon width="39" } | Fa giocare di nuovo la squadra. |
+| ![](../../assets/images/image427.webp){ .inline-icon width="38" } | Toglie un punto. |
+| ![](../../assets/images/image428.webp){ .inline-icon width="39" } | Aggiunge un punto. |
+| ![](../../assets/images/image429.webp){ .inline-icon width="40" } | Azzera tutti i punteggi. |
+| ![](../../assets/images/image430.webp){ .inline-icon width="38" } | Scorre automaticamente l'elenco, ad esempio per mostrare i punteggi di tutti i giocatori durante una pausa. |
+| ![](../../assets/images/image431.webp){ .inline-icon width="39" } | Chiude la schermata e conserva le modifiche (come Invio). |
+| ![](../../assets/images/image432.webp){ .inline-icon width="40" } | Chiude la schermata e annulla le modifiche (come Esc). |
 
 !!! note
-
-    un modo più pratico per modificare i punti e abilitare/disabilitare le squadre è l'utilizzo di QuizXpress Director da PC o dell’app QuizXpress Director da dispositivo mobile.
+    Modificare i punti e abilitare o disabilitare le squadre è più facile in QuizXpress Director o nell'app QuizXpress Director.

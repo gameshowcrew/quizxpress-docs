@@ -1,22 +1,26 @@
-# Configurare i suoni – la scheda Sounds
+# Configurare i suoni – la scheda Audio
 
-Nella pagina delle impostazioni audio è possibile definire varie impostazioni per i suoni riprodotti durante un quiz. Sul lato sinistro, nel riquadro «Category», scegliere prima la categoria di suoni che si desidera modificare. L'«elenco dei suoni» sul lato destro verrà quindi popolato con i suoni della categoria scelta.
+Nella scheda ‘Audio’ definisci le impostazioni dei suoni riprodotti durante un quiz. Sul lato sinistro, nel riquadro ‘Categoria’, scegli prima la categoria di suoni che vuoi modificare. L'elenco dei suoni sul lato destro si riempie allora con i suoni della categoria scelta.
 
-Selezionando la categoria «buzzer sounds», è possibile assegnare un suono al buzzer di una squadra specifica nell'elenco. È anche possibile aggiungere suoni personali e assegnarli a giocatori/squadre. Questo non vale però quando si usano i telefoni cellulari: per questi si applica il meccanismo dei «jingle», spiegato più avanti.
+Se scegli la categoria ‘Buzzer’, puoi assegnare un suono al buzzer di una specifica squadra dell'elenco. Puoi anche aggiungere suoni tuoi e assegnarli a giocatori/squadre. Questo però non vale per i telefoni cellulari: per questi si usa il meccanismo dei jingle, spiegato più avanti.
 
-Selezionando la categoria «Right Answer», l'elenco sul lato destro viene popolato con i suoni riprodotti in modo casuale durante il quiz quando una squadra dà una risposta corretta. Un suono può essere incluso o escluso inserendo o rimuovendo il segno di spunta accanto ad esso. Lo stesso vale per i suoni «Risposta Sbagliata».
+Se scegli la categoria ‘Risposta Corretta’, l'elenco sul lato destro si riempie con i suoni riprodotti a caso durante il quiz quando una squadra dà una risposta corretta. Per includere o escludere un suono, metti o togli il segno di spunta accanto. Lo stesso vale per i suoni ‘Risposta Sbagliata’.
 
-Durante l'installazione di QuizXpress viene installato un insieme di suoni predefiniti tra cui scegliere.
+‘Riproduci’ fa ascoltare il suono selezionato, ‘Aggiungi...’ aggiunge alla categoria un tuo file audio e ‘Ripristina...’ riporta la categoria ai suoni installati con QuizXpress.
+
+Nella categoria ‘Buzzer’ puoi anche spuntare ‘Disabilita Suoni Buzzer’: il computer non riproduce più alcun suono quando una squadra si prenota. Se nella scheda Buzzer hai scelto i buzzer QuizXpress, ‘Disattiva il suono sui buzzer (hardware)’ spegne il suono emesso dai buzzer stessi.
+
+Con QuizXpress viene installato un insieme di suoni predefiniti tra cui scegliere.
 
 ![](../assets/images/image337.webp){ width="605" loading=lazy }
 
-È possibile impostare i seguenti suoni/brani musicali:
+Puoi impostare i seguenti suoni e brani musicali:
 
-- *Audio Schermata di Benvenuto* - la musica riprodotta all'avvio del quiz.
+- *Audio Schermata di Benvenuto* – la musica riprodotta all'avvio del quiz.
 
-- *Audio Schermata Registrazione* – la musica riprodotta quando viene mostrata la schermata di registrazione delle pulsantiere (questa schermata non viene mostrata per impostazione predefinita quando si usano i telefoni cellulari)
+- *Audio Schermata Registrazione* – la musica riprodotta quando viene mostrata la schermata di registrazione delle pulsantiere (con i telefoni cellulari questa schermata, per impostazione predefinita, non viene mostrata).
 
-- *Audio Classifica Finale* - la musica riprodotta quando vengono mostrati i punteggi finali.
+- *Audio Classifica Finale* – la musica riprodotta quando vengono mostrati i punteggi finali.
 
 - *Audio Countdown* – il suono riprodotto durante il conto alla rovescia.
 
@@ -24,18 +28,20 @@ Durante l'installazione di QuizXpress viene installato un insieme di suoni prede
 
 > ![](../assets/images/image338.webp){ width="605" loading=lazy }
 
-- *End of countdown music* – il suono riprodotto al termine del conto alla rovescia.
+- *Audio alla fine del Countdown* – il suono riprodotto al termine del conto alla rovescia.
 
-- *Root folder of jingles* – indica una cartella contenente brevi estratti sonori che i giocatori possono selezionare dopo essersi connessi al quiz, in modo che ogni giocatore abbia il proprio «jingle». I jingle vengono utilizzati per:
+- *Cartella Principale Jingles* – indica una cartella con brevi estratti sonori che i giocatori possono scegliere dopo essersi connessi al quiz, così ogni giocatore ha il proprio jingle. I jingle si usano per:
 
-  - Bonus points - il suono del giocatore che è stato il primo a dare la risposta corretta viene riprodotto quando viene mostrata la schermata dei punti bonus.
+  - Punti bonus – il suono del giocatore che per primo ha dato la risposta corretta viene riprodotto quando viene mostrata la schermata dei punti bonus.
 
-  - Dito più Veloce – viene riprodotto il suono del giocatore che ha premuto per primo, mentre il nome del giocatore compare sullo schermo nel quiz player.
+  - Dito più Veloce – viene riprodotto il suono del giocatore che si è prenotato per primo, mentre il suo nome compare sullo schermo nel riproduttore dei quiz.
 
-  - Intermediate score overviews – il suono del giocatore al primo posto viene riprodotto quando si mostra la classifica.
+  - Classifiche intermedie – il suono del giocatore al primo posto viene riprodotto quando mostri la classifica.
 
-- *Root folder of sound pad jingles (for mobile remote control) – indica una cartella contenente musica o effetti sonori che verranno mostrati nella scheda «Soundboard» dell'app QuizXpress Director. Ciò consente al Quizmaster di riprodurre musica o frammenti sonori in qualsiasi momento desiderato.*
+- *Cartella Principale Jingle Sound Pad (per l'app QuizXpress Director)* – indica una cartella con musica o effetti sonori che compaiono nella scheda «Soundboard» dell'app QuizXpress Director. Così puoi riprodurre musica o frammenti sonori nel momento che preferisci.
 
-- *Music during ‘Thumbs Up/Thumbs Down’ poll* – dopo che un giocatore è stato il primo a rispondere a una domanda di tipo Dito più Veloce, il Quizmaster può chiedere agli altri giocatori se concordano o meno con la risposta data, dando loro la possibilità di vincere (o perdere) anch'essi il 50% dei punti della domanda. Il suono scelto viene riprodotto mentre il sondaggio «Thumbs Up/Thumbs Down» è in corso. Un sondaggio può essere avviato dall'app QuizXpress Director o da Director sul computer.
+- *Audio durante il sondaggio 'Pollice Su/pollice Giù'.* – quando un giocatore è stato il primo a rispondere a una domanda Dito più Veloce, puoi chiedere agli altri giocatori se sono d'accordo o no con la risposta data, dando loro la possibilità di vincere (o perdere) anche loro il 50% dei punti della domanda. Il suono scelto viene riprodotto mentre il sondaggio ‘Pollice Su/Giù’ è in corso. Puoi avviare un sondaggio dall'app QuizXpress Director o da Director sul computer.
 
-Ciascuno di questi suoni può essere «cancellato» premendo il pulsante «None»; in tal caso non verrà riprodotto alcun suono.
+Puoi togliere ciascuno di questi suoni con il pulsante ‘Nessuno’: in quel caso non viene riprodotto alcun suono.
+
+Il suono riprodotto quando sulla classifica finale vengono rivelati i primi 3 si imposta nella [scheda Classifiche](scoreboards-tab.md).

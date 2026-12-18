@@ -24,7 +24,7 @@ Per una domanda a scelta multipla è possibile impostare dei punti bonus di velo
 
 Assegnare un valore maggiore di zero per ogni voce (se si desidera premiare solo il giocatore più veloce, compilare solo i punti del primo a rispondere). Durante il quiz, al termine della domanda compare sullo schermo un indicatore animato dei punti bonus che mette in evidenza i giocatori che hanno vinto i punti bonus.
 
-Verrà riprodotto anche il jingle del vincitore del primo bonus (per ulteriori informazioni sui jingle, fare riferimento a [Configurare i suoni – la scheda Sounds](../../setup/configuring-sounds-the-sounds-tab-page.md))
+Verrà riprodotto anche il jingle del vincitore del primo bonus (per ulteriori informazioni sui jingle, fare riferimento a [Configurare i suoni – la scheda Audio](../../setup/configuring-sounds-the-sounds-tab-page.md))
 
 ![](../../assets/images/image32.webp){ width="275" loading=lazy }
 

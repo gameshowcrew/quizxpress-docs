@@ -12,7 +12,7 @@ Ora è possibile configurare QuizXpress per l'uso dei buzzer QuizXpress (fare ri
 
 - Avviare Quiz Setup
 
-- Nella pagina della scheda ‘Buzzers’ di Quiz Setup, selezionare *QuizXpress Keypad*.
+- Nella scheda ‘Buzzer’ di Quiz Setup, seleziona *QuizXpress Keypad*.
 
 - Quando il ricevitore è collegato, è possibile premere il pulsante ‘Test’, dopodiché viene stabilita una connessione. In caso di esito positivo compare un segno di spunta verde.
 

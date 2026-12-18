@@ -22,7 +22,7 @@ In QuizXpress Live! le diapositive di entrambe le lingue vengono presentate cont
 
 !!! note
 
-    È comunque possibile eseguire un quiz bilingue in una sola lingua: in Quiz Setup apri la scheda «Screens» e in «Lingua mostrata» della sezione «Due lingue» scegli Principale o Secondaria (vedi [Personalizzare l'aspetto – la scheda Screens](../setup/customizing-the-look-the-screens-tab-page.md)). Il quiz player mostra allora solo quella lingua, a schermo intero.
+    È comunque possibile eseguire un quiz bilingue in una sola lingua: in Quiz Setup apri la scheda ‘Schermate’ e in ‘Lingua mostrata:’ della sezione «Due lingue» scegli Principale o Secondaria (vedi [Personalizzare l'aspetto – la scheda Screens](../setup/customizing-the-look-the-screens-tab-page.md)). Il quiz player mostra allora solo quella lingua, a schermo intero.
 
     L'argomento della riga di comando -language=0\|1\|2 di Quiz Show.exe (il lettore del quiz) funziona ancora e ha la precedenza su questa impostazione: 0 esegue il quiz in modalità bilingue, 1 nella lingua principale e 2 nella lingua secondaria, ad esempio da un collegamento di Windows.
 
